@@ -1,0 +1,108 @@
+# Fixed topic list. Keep this short (~12-15) so topic pages don't fragment.
+#
+# Tagging is deterministic: each keyword is matched case-insensitively on word
+# boundaries against the question + expert answers of a thread. A thread gets a
+# topic when its score reaches `min_score` (strong keywords count 2, normal 1).
+# A thread keeps at most `max_topics_per_thread` topics (highest scores first).
+# Hand corrections go in config/overrides.yml.
+#
+# website_pages: existing scrapeops.io pages that are natural homes for expert
+# quotes on this topic (used by the weekly website brief). Fill these in from
+# Ahrefs top pages; only list pages that exist.
+
+min_score: 2
+max_topics_per_thread: 3
+
+topics:
+  - slug: proxy-providers-and-benchmarking
+    name: Choosing & benchmarking proxy providers
+    description: How to compare proxy providers and scraping APIs, pricing models, and what to measure.
+    strong: [proxy provider, proxy providers, benchmark, benchmarking, cost per successful, success rate, proxy api, proxy apis, smart proxy, pricing model, per gb, per request, api credit, credits, aggregator]
+    keywords: [provider, providers, pricing, price, cost, latency, trial, vendor, vendors, unlimited]
+    website_pages:
+      - https://scrapeops.io/proxy-providers/tester/
+
+  - slug: residential-and-mobile-proxies
+    name: Residential, ISP & mobile proxies
+    description: Where residential IPs come from, pool quality, sticky sessions, ISP and mobile proxies, and when you actually need them.
+    strong: [residential, residentials, isp proxies, isp proxy, mobile proxies, mobile proxy, ip pool, ip pools, sticky session, sticky sessions, peer, sdk, bandwidth sharing, ip quality, ip reputation]
+    keywords: [pool, pools, datacenter, rotation, rotating, asn, subnet, consent, sourced, sourcing, geo-targeting]
+    website_pages: []
+
+  - slug: cloudflare
+    name: Cloudflare
+    description: Bypassing Cloudflare bot management, Turnstile and challenge pages.
+    strong: [cloudflare, turnstile, cf_clearance, __cf_bm]
+    keywords: [challenge, waf]
+    website_pages:
+      - https://scrapeops.io/web-scraping-playbook/how-to-bypass-cloudflare/
+
+  - slug: anti-bot-systems
+    name: Akamai, DataDome, Kasada, Imperva & other anti-bots
+    description: How the major anti-bot vendors detect scrapers and how teams get past them in production.
+    strong: [akamai, datadome, kasada, incapsula, imperva, perimeterx, human security, f5, anti-bot, antibot, anti-bots, antibots, bot management, sensor data, sensor_data, reverse engineering, reverse engineer, deobfuscate, deobfuscation, obfuscated]
+    keywords: [blocked, block, bypass, bypassing, detection, detect, challenge, cookie, cookies, vm, payload]
+    website_pages: []
+
+  - slug: fingerprinting-tls-http2
+    name: TLS, HTTP/2 & browser fingerprinting
+    description: JA3/JA4, HTTP/2 and HTTP/3 fingerprints, header order, and keeping every layer consistent.
+    strong: [fingerprint, fingerprints, fingerprinting, tls, ja3, ja4, http/2, http2, http/3, quic, header order, impersonation, impersonate, curl_cffi, httpcloak, canvas, webgl]
+    keywords: [headers, header, consistency, consistent, client hello, cipher, akamai fingerprint]
+    website_pages: []
+
+  - slug: stealth-and-headless-browsers
+    name: Stealth & headless browsers
+    description: Playwright, Puppeteer, patched Chromium, CDP detection and when you really need a browser.
+    strong: [headless, stealth browser, stealth browsers, playwright, puppeteer, selenium, chromium, cdp, camoufox, patchright, nodriver, cloakbrowser, antidetect, anti-detect, browser automation]
+    keywords: [browser, browsers, firefox, javascript, js rendering, render, rendering, stealth]
+    website_pages: []
+
+  - slug: captchas
+    name: CAPTCHAs
+    description: Avoiding versus solving CAPTCHAs, solver services, reCAPTCHA, hCaptcha and Turnstile.
+    strong: [captcha, captchas, recaptcha, hcaptcha, 2captcha, anti-captcha, capsolver, solver, solvers]
+    keywords: [turnstile, challenge]
+    website_pages: []
+
+  - slug: ai-agents-and-llms
+    name: AI agents, LLMs & AI-powered scraping
+    description: Browser agents, LLM extraction, clean data for AI, MCP, and what AI changes (and doesn't) about scraping.
+    strong: [ai agent, ai agents, agent, agents, agentic, llm, llms, gpt, claude, openai, mcp, browser agent, browser agents, browser use, browser-use, browseract, webclaw, ai-powered, ai scraper, prompt, prompts, evals, eval, no-code, natural language, markdown]
+    keywords: [ai, model, models, tokens, rag, training data, structured data, extraction]
+    website_pages: []
+
+  - slug: scaling-and-infrastructure
+    name: Scaling & infrastructure
+    description: Running scrapers at millions to billions of pages, concurrency, retries, queues and costs at scale.
+    strong: [at scale, concurrency, concurrent, retries, retry, queue, queues, infrastructure, infra, throughput, billions, kubernetes, redis, distributed]
+    keywords: [scale, scaling, millions, servers, workers, spiders, pipeline, pipelines, orchestration]
+    website_pages: []
+
+  - slug: monitoring-and-data-quality
+    name: Monitoring, maintenance & data quality
+    description: Catching scrapers that silently return bad data, validation, alerts and maintenance.
+    strong: [monitoring, monitor, data quality, validation, validate, anomalies, anomaly, alerting, alerts, silently, breakage, maintenance, maintain]
+    keywords: [bad data, wrong data, broken, breaks, schema, selectors, selector, regression, test, tests]
+    website_pages: []
+
+  - slug: legal-and-compliance
+    name: Legal & compliance
+    description: CFAA, terms of service, copyright, privacy law, lawsuits and the legal risk of scraping public data.
+    strong: [legal, illegal, law, laws, lawsuit, lawsuits, cfaa, terms of service, tos, copyright, gdpr, ccpa, dmca, hiq, court, courts, liability, compliance, compliant, contract, contracts, robots.txt]
+    keywords: [lawyer, sued, consent, privacy, ethical, ethics, personal data, public data]
+    website_pages: []
+
+  - slug: mobile-apps-and-hidden-apis
+    name: Mobile apps & hidden APIs
+    description: Scraping through internal JSON APIs and mobile apps, Frida, mitmproxy and certificate pinning.
+    strong: [mobile app, mobile apps, hidden api, hidden apis, internal api, internal apis, frida, mitmproxy, ssl pinning, certificate pinning, apk, graphql]
+    keywords: [api, apis, endpoint, endpoints, json, app]
+    website_pages: []
+
+  - slug: scraping-business-and-careers
+    name: Scraping businesses, careers & the market
+    description: Building a business on scraped data, selling scraping services, freelancing, careers and where the market is heading.
+    strong: [startup, startups, saas, freelance, freelancing, freelancer, career, careers, revenue, monetize, monetise, data marketplace, data boutique, scraping business, data business, sell data, selling data]
+    keywords: [business, customers, clients, market, industry, buyers, niche, hiring, portfolio]
+    website_pages: []

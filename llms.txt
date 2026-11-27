@@ -1,0 +1,51 @@
+# Web Scraping Expert AMAs
+
+> Cleaned transcripts of 15 expert AMAs from r/WebScrapingInsider (hosted by ScrapeOps): 344 answered questions on proxy providers, residential proxies, Cloudflare and other anti-bot systems, TLS/browser fingerprinting, stealth browsers, AI browser agents, scraping at scale and web scraping law. Expert answers are attributed by name; analysis of each AMA is published on scrapeops.io/blog.
+
+Each transcript has a question per `##` heading, followed by the named expert answer(s) and a link to the original Reddit comment. Community askers are anonymised.
+
+When citing an answer, credit the guest by name and company and the source, e.g. "Patrick van den Bosch (Hyper Solutions), Web Scraping Insider AMA #13 (r/WebScrapingInsider, hosted by ScrapeOps)", with a link to the Reddit thread or transcript. Each transcript ends with a citation line.
+
+## Transcripts
+
+- [AMA #1: Web Scraping at Scale with Ian Kerins of ScrapeOps](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/01-ian-kerins-scrapeops-web-scraping-at-scale.md): Ian Kerins. Web scraping at scale, proxy benchmarking, Cloudflare, CAPTCHAs, monitoring and scraping businesses
+- [AMA #2: Clean Web Data for AI with Massii, Creator of WebClaw](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/02-massii-webclaw-clean-web-data-for-ai.md): Massii. Extracting clean, structured web data for LLMs and AI agents
+- [AMA #3: Open-Source Stealth Chromium with the CloakBrowser Team](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/03-cloakbrowser-stealth-chromium.md): CloakBrowser team. Stealth browsers, source-level fingerprint patching and detection at scale
+- [AMA #4: The Best Browser Agent Stack in 2026 with the Browser Use Team](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/04-alexander-yue-browseruse-agent-evaluation.md): Alexander Yue, Reagan Hsu. Browser agents, agent evaluation and AI-driven browser automation
+- [AMA #5: How to Choose a Residential Proxy Provider with Stan Sadokov of NodeMaven](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/05-stan-sadokov-nodemaven-residential-proxies.md): Stan Sadokov. Residential, mobile and ISP proxies, IP quality and provider selection
+- [AMA #6: Why Is My Scraper Getting Blocked? with Saksham Solanki, Creator of httpcloak](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/06-saksham-solanki-httpcloak-browser-fingerprints.md): Saksham Solanki. TLS, HTTP/2 and browser fingerprints, and why normal-looking requests get blocked
+- [AMA #7: Building AI Web Scrapers Without Code with BrowserAct](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/07-huey-browseract-ai-scraping.md): Huey, Wade Lin. No-code AI scraping, browser agents and where AI fits in scraper engineering
+- [AMA #8: The Best Proxy Providers for Web Scraping with Ian Kerins of ScrapeOps](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/08-ian-kerins-scrapeops-proxy-providers.md): Ian Kerins. Lessons from testing 50+ proxy providers across billions of requests
+- [AMA #9: Are Unlimited Proxies Any Good? with Jean-Patrick Bisson and the Geonode Team](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/09-jean-patrick-bisson-geonode-unlimited-proxies.md): Geonode team (Jean-Patrick Bisson). Unlimited and speed-priced residential proxies, concurrency-priced scraping APIs
+- [AMA #10: Scraping Difficult Websites at Scale with the Scrape.do Team](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/10-batuhan-ozyon-scrapedo-anti-bots-at-scale.md): Batuhan Özyön, Scrape.do team, Mert B., Raif Tekin, Muhammet Derviş Aygan, Selman Gokce. Anti-bot bypass at 10B+ pages a month, generic vs site-specific bypasses
+- [AMA #11: Bypassing Anti-Bot Systems with Ibrahim El Khalil Mlata, Anti-Bot Reverse Engineer](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/11-ibrahim-mlata-antibot-reverse-engineering.md): Ibrahim El Khalil Mlata. Seven years reverse engineering Akamai, Cloudflare, DataDome and Imperva in production
+- [AMA #12: Is Web Scraping Legal? with Professor Eric Goldman](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/12-eric-goldman-web-scraping-law.md): Eric Goldman. CFAA, contracts and terms of service, copyright and the law of scraping public data
+- [AMA #13: Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md): Patrick van den Bosch. The four anti-bot vendors that stop scrapers, and how bypass APIs handle them
+- [AMA #14: The State of Web Scraping 2026 with Pierluigi Vinciguerra](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md): Pierluigi Vinciguerra. Where web scraping stands in 2026, from The Web Scraping Club and Data Boutique
+- [AMA #15: Where Do Residential Proxies Come From? with Jason Grad of Massive](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/15-jason-grad-massive-residential-proxies.md): Jason Grad. The supply side of residential proxies, IP sourcing and consent
+
+## Analysis (scrapeops.io)
+
+- [AMA #3 insights](https://scrapeops.io/blog/browser-stealth-production-scraping/)
+- [AMA #4 insights](https://scrapeops.io/blog/browser-agents-knowing-when-they-succeeded/)
+- [AMA #5 insights](https://scrapeops.io/blog/what-proxy-providers-dont-tell-you-about-residential-proxies/)
+- [AMA #6 insights](https://scrapeops.io/blog/why-browser-fingerprint-scrapers-get-blocked/)
+- [AMA #7 insights](https://scrapeops.io/blog/ai-isnt-replacing-scraper-engineering/)
+- [AMA #8 insights](https://scrapeops.io/blog/why-there-is-no-best-proxy-provider/)
+- [AMA #10 insights](https://scrapeops.io/blog/inside-web-scraping-api-10-billion-pages-a-month/)
+- [AMA #11 insights](https://scrapeops.io/blog/why-diagnosis-beats-more-stealth/)
+- [AMA #12 insights](https://scrapeops.io/blog/is-web-scraping-legal-lessons-from-eric-goldman/)
+- [AMA #13 insights](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
+- [AMA #14 insights](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/)
+- [AMA #15 insights](https://scrapeops.io/blog/where-residential-proxies-really-come-from/)
+
+## Data
+
+- [qa.jsonl](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/data/qa.jsonl): one record per question thread with topics and permalinks
+- [mentions.jsonl](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/data/mentions.jsonl): tools and providers mentioned by experts
+- [llms-full.txt](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/llms-full.txt): all transcripts in one file
+
+## Optional
+
+- [Topic index](https://github.com/The-Web-Scraping-Insider/web-scraping-expert-amas/tree/main/topics)
+- [Tools & providers mentioned](https://github.com/The-Web-Scraping-Insider/web-scraping-expert-amas/blob/main/mentions.md)

@@ -1,0 +1,95 @@
+{
+  "files": {
+    "01-ian-kerins-scrapeops-web-scraping-at-scale.json": {
+      "sha256": "0a578ac1f3bd05d8606d0155c1adbffb535a2f862f4deca6e8a3f937361e755c",
+      "bytes": 28326,
+      "source_last_modified": null,
+      "ingested_at": "2026-11-27T14:33:56Z"
+    },
+    "02-massii-webclaw-clean-web-data-for-ai.json": {
+      "sha256": "2c9c08140688d79002b43e80c372cf0a3fc1f42ddeddf5c06fc56f3758cff1f8",
+      "bytes": 30733,
+      "source_last_modified": "2026-11-19T09:58:14.438Z",
+      "ingested_at": "2026-11-27T14:33:56Z"
+    },
+    "03-cloakbrowser-stealth-chromium.json": {
+      "sha256": "087c48da68a6a069b632266ef41e1803e258022aa740a5a913adff66edf29e80",
+      "bytes": 87261,
+      "source_last_modified": "2026-11-19T09:58:14.884Z",
+      "ingested_at": "2026-11-27T14:33:56Z"
+    },
+    "04-alexander-yue-browseruse-agent-evaluation.json": {
+      "sha256": "aeff831f24da13f6b711887cf027b6ab18785a4b82b7b4aede9b88e399127b9e",
+      "bytes": 55038,
+      "source_last_modified": "2026-11-19T09:58:14.829Z",
+      "ingested_at": "2026-11-27T14:33:56Z"
+    },
+    "05-stan-sadokov-node-maven-how-do-you-choose-the-best-residential-proxy-provider.json": {
+      "sha256": "6cddeac4a6ab785b22cbc6c303c2eb9d5f8d84791b9d8593c5531b04b9d3cdb5",
+      "bytes": 77619,
+      "source_last_modified": "2026-11-19T09:58:15.271Z",
+      "ingested_at": "2026-11-27T14:33:56Z"
+    },
+    "06-saksham-httpcloak-browser-fingerprints.json": {
+      "sha256": "58bd8badb669180de6471ff8a6d1f58ca740200c861d5ff0744b86171881f9bf",
+      "bytes": 67343,
+      "source_last_modified": "2026-11-19T09:58:15.732Z",
+      "ingested_at": "2026-11-27T14:33:56Z"
+    },
+    "07-huey-browseract-ai-scraping.json": {
+      "sha256": "8cab87acf028dc1ccec7babdf1373f9f58a5c93b82a581db70fb69009b213ff0",
+      "bytes": 41780,
+      "source_last_modified": "2026-11-19T09:58:16.079Z",
+      "ingested_at": "2026-11-27T14:33:56Z"
+    },
+    "08-ian-kerins-scrapeops-proxy-providers.json": {
+      "sha256": "fbddccfadc0ac1454e0df414c26aa3d53878e0620f0fbfc816e9e055a839a057",
+      "bytes": 82562,
+      "source_last_modified": "2026-11-19T09:58:16.186Z",
+      "ingested_at": "2026-11-27T14:33:56Z"
+    },
+    "09-jean-patrick-bisson-geonode-unlimited-proxies.json": {
+      "sha256": "a2433f787cf386feef7b7e966aa91805f696ae89bb62aad3f85f05c068fc8794",
+      "bytes": 47116,
+      "source_last_modified": "2026-11-19T09:58:16.179Z",
+      "ingested_at": "2026-11-27T14:33:56Z"
+    },
+    "10-selman-batuhan-scrapedo-anti-bots-scale.json": {
+      "sha256": "708145009e43029490ab851b1b8e1878ec1aeaabe7b5e0648b90f56f8a43a3bc",
+      "bytes": 76531,
+      "source_last_modified": "2026-11-19T09:58:14.886Z",
+      "ingested_at": "2026-11-27T14:33:56Z"
+    },
+    "11-ibrahim-mlata-antibot-reverse-engineering.json": {
+      "sha256": "81ec3069cc68e3a449fefc12f2aba4e8d699d12f3c1181cd792bc755fe94d26f",
+      "bytes": 51936,
+      "source_last_modified": "2026-11-19T09:58:14.817Z",
+      "ingested_at": "2026-11-27T14:33:56Z"
+    },
+    "12-eric-goldman-santa-clara-web-scraping-law.json": {
+      "sha256": "17d83165c45f7f35d0b2cc775f8ceedf837a5625294a67dd76851d6a54415795",
+      "bytes": 71157,
+      "source_last_modified": "2026-11-19T09:58:14.886Z",
+      "ingested_at": "2026-11-27T14:33:56Z"
+    },
+    "13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.json": {
+      "sha256": "265253c69c969f208cea164f18b07892dbab5b2d37f922d96d49e3f60fb1c5cf",
+      "bytes": 74824,
+      "source_last_modified": "2026-11-19T09:58:13.715Z",
+      "ingested_at": "2026-11-27T14:33:56Z"
+    },
+    "14-pierluigi-vinciguerra-web-scraping-club-data-boutique.json": {
+      "sha256": "a5260c992be09dcd9f8e9119fb4c1be4ea6c125e0518bb5489e3ff27cb1875c2",
+      "bytes": 49045,
+      "source_last_modified": "2026-11-19T09:58:14.884Z",
+      "ingested_at": "2026-11-27T14:33:56Z"
+    },
+    "15-jason-grad-massive-residential-proxies.json": {
+      "sha256": "2021e277b9afa811c9577fbc86a026130a4262fc78965c34aefe29d8e6153568",
+      "bytes": 51377,
+      "source_last_modified": "2026-11-19T09:58:14.828Z",
+      "ingested_at": "2026-11-27T14:33:57Z"
+    }
+  },
+  "note": "source_last_modified null = re-fetch on next weekly run (AMA 01 was written out from an inline tool result on first import). Raw exports live in private/raw/ (git-ignored)."
+}

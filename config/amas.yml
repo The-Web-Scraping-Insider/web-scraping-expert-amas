@@ -1,0 +1,158 @@
+# Registry of r/WebScrapingInsider AMAs.
+#
+# One entry per AMA. `file` must match the JSON file name in data/raw/ (the same
+# name the scrapeops-marketing MCP server's list_amas returns).
+#
+# experts: Reddit accounts whose comments count as expert answers in this AMA.
+#   The host account (see `host` below) is always treated as an expert too.
+# article: the canonical AMA Insights article on scrapeops.io (the analysis).
+#   Leave empty until it is published; the build will show "coming soon".
+
+host:
+  reddit: ian_k93
+  name: Ian Kerins
+  company: ScrapeOps
+  label: Ian Kerins (ScrapeOps, host)
+
+amas:
+  - number: 1
+    file: 01-ian-kerins-scrapeops-web-scraping-at-scale.json
+    slug: 01-ian-kerins-scrapeops-web-scraping-at-scale
+    title: Web Scraping at Scale with Ian Kerins of ScrapeOps
+    subject: Web scraping at scale, proxy benchmarking, Cloudflare, CAPTCHAs, monitoring and scraping businesses
+    experts:
+      - {reddit: ian_k93, name: Ian Kerins, company: ScrapeOps, role: CEO & Co-Founder}
+    article: ""
+
+  - number: 2
+    file: 02-massii-webclaw-clean-web-data-for-ai.json
+    slug: 02-massii-webclaw-clean-web-data-for-ai
+    title: Clean Web Data for AI with Massii, Creator of WebClaw
+    subject: Extracting clean, structured web data for LLMs and AI agents
+    experts:
+      - {reddit: 0xMassii, name: Massii, company: WebClaw, role: Creator}
+    article: ""
+
+  - number: 3
+    file: 03-cloakbrowser-stealth-chromium.json
+    slug: 03-cloakbrowser-stealth-chromium
+    title: Open-Source Stealth Chromium with the CloakBrowser Team
+    subject: Stealth browsers, source-level fingerprint patching and detection at scale
+    experts:
+      - {reddit: CloakBrowser, name: CloakBrowser team, company: CloakBrowser, role: Maintainers}
+    article: https://scrapeops.io/blog/browser-stealth-production-scraping/
+
+  - number: 4
+    file: 04-alexander-yue-browseruse-agent-evaluation.json
+    slug: 04-alexander-yue-browseruse-agent-evaluation
+    title: The Best Browser Agent Stack in 2026 with the Browser Use Team
+    subject: Browser agents, agent evaluation and AI-driven browser automation
+    experts:
+      - {reddit: Kitchen_Ad_5082, name: Alexander Yue, company: Browser Use, role: Evals}
+      - {reddit: Cold_Map3082, name: Reagan Hsu, company: Browser Use, role: Founding Engineer}
+    article: https://scrapeops.io/blog/browser-agents-knowing-when-they-succeeded/
+
+  - number: 5
+    file: 05-stan-sadokov-node-maven-how-do-you-choose-the-best-residential-proxy-provider.json
+    slug: 05-stan-sadokov-nodemaven-residential-proxies
+    title: How to Choose a Residential Proxy Provider with Stan Sadokov of NodeMaven
+    subject: Residential, mobile and ISP proxies, IP quality and provider selection
+    experts:
+      - {reddit: StanSadokov, name: Stan Sadokov, company: NodeMaven, role: ""}
+    article: https://scrapeops.io/blog/what-proxy-providers-dont-tell-you-about-residential-proxies/
+
+  - number: 6
+    file: 06-saksham-httpcloak-browser-fingerprints.json
+    slug: 06-saksham-solanki-httpcloak-browser-fingerprints
+    title: Why Is My Scraper Getting Blocked? with Saksham Solanki, Creator of httpcloak
+    subject: TLS, HTTP/2 and browser fingerprints, and why normal-looking requests get blocked
+    experts:
+      - {reddit: sardanioss, name: Saksham Solanki, company: httpcloak, role: Creator}
+    article: https://scrapeops.io/blog/why-browser-fingerprint-scrapers-get-blocked/
+
+  - number: 7
+    file: 07-huey-browseract-ai-scraping.json
+    slug: 07-huey-browseract-ai-scraping
+    title: Building AI Web Scrapers Without Code with BrowserAct
+    subject: No-code AI scraping, browser agents and where AI fits in scraper engineering
+    experts:
+      - {reddit: hueyblack36, name: Huey, company: BrowserAct, role: Product Creative Director}
+      - {reddit: Big-Beautiful240, name: Wade Lin, company: BrowserAct, role: CTO}
+    article: https://scrapeops.io/blog/ai-isnt-replacing-scraper-engineering/
+
+  - number: 8
+    file: 08-ian-kerins-scrapeops-proxy-providers.json
+    slug: 08-ian-kerins-scrapeops-proxy-providers
+    title: The Best Proxy Providers for Web Scraping with Ian Kerins of ScrapeOps
+    subject: Lessons from testing 50+ proxy providers across billions of requests
+    experts:
+      - {reddit: ian_k93, name: Ian Kerins, company: ScrapeOps, role: CEO & Co-Founder}
+    article: https://scrapeops.io/blog/why-there-is-no-best-proxy-provider/
+
+  - number: 9
+    file: 09-jean-patrick-bisson-geonode-unlimited-proxies.json
+    slug: 09-jean-patrick-bisson-geonode-unlimited-proxies
+    title: Are Unlimited Proxies Any Good? with Jean-Patrick Bisson and the Geonode Team
+    subject: Unlimited and speed-priced residential proxies, concurrency-priced scraping APIs
+    experts:
+      - {reddit: Geonodeproxy, name: Geonode team (Jean-Patrick Bisson), company: Geonode, role: CEO/Founder and team}
+    article: ""
+
+  - number: 10
+    file: 10-selman-batuhan-scrapedo-anti-bots-scale.json
+    slug: 10-batuhan-ozyon-scrapedo-anti-bots-at-scale
+    title: Scraping Difficult Websites at Scale with the Scrape.do Team
+    subject: Anti-bot bypass at 10B+ pages a month, generic vs site-specific bypasses
+    experts:
+      - {reddit: batuhanzyn, name: Batuhan Özyön, company: Scrape.do, role: Founder}
+      - {reddit: scrape-do, name: Scrape.do team, company: Scrape.do, role: ""}
+      - {reddit: mertbekci, name: Mert B., company: Scrape.do, role: Lead Software Engineer}
+      - {reddit: raifpy, name: Raif Tekin, company: Scrape.do, role: R&D Engineer}
+      - {reddit: zfcsoftware, name: Muhammet Derviş Aygan, company: Scrape.do, role: R&D Engineer}
+      - {reddit: bootlegDonDraper, name: Selman Gokce, company: Scrape.do, role: Head of Marketing}
+    article: https://scrapeops.io/blog/inside-web-scraping-api-10-billion-pages-a-month/
+
+  - number: 11
+    file: 11-ibrahim-mlata-antibot-reverse-engineering.json
+    slug: 11-ibrahim-mlata-antibot-reverse-engineering
+    title: Bypassing Anti-Bot Systems with Ibrahim El Khalil Mlata, Anti-Bot Reverse Engineer
+    subject: Seven years reverse engineering Akamai, Cloudflare, DataDome and Imperva in production
+    experts:
+      - {reddit: mltibra, name: Ibrahim El Khalil Mlata, company: Freelance, role: Web scraping / anti-bot engineer}
+    article: https://scrapeops.io/blog/why-diagnosis-beats-more-stealth/
+
+  - number: 12
+    file: 12-eric-goldman-santa-clara-web-scraping-law.json
+    slug: 12-eric-goldman-web-scraping-law
+    title: Is Web Scraping Legal? with Professor Eric Goldman
+    subject: CFAA, contracts and terms of service, copyright and the law of scraping public data
+    experts:
+      - {reddit: ericgoldmanmv, name: Eric Goldman, company: Santa Clara University School of Law, role: Professor}
+    article: https://scrapeops.io/blog/is-web-scraping-legal-lessons-from-eric-goldman/
+
+  - number: 13
+    file: 13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.json
+    slug: 13-patrick-van-den-bosch-hyper-solutions-antibot-bypass
+    title: Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions
+    subject: The four anti-bot vendors that stop scrapers, and how bypass APIs handle them
+    experts:
+      - {reddit: justhyped_dev, name: Patrick van den Bosch, company: Hyper Solutions, role: Founder}
+    article: https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/
+
+  - number: 14
+    file: 14-pierluigi-vinciguerra-web-scraping-club-data-boutique.json
+    slug: 14-pierluigi-vinciguerra-state-of-web-scraping-2026
+    title: The State of Web Scraping 2026 with Pierluigi Vinciguerra
+    subject: Where web scraping stands in 2026, from The Web Scraping Club and Data Boutique
+    experts:
+      - {reddit: Pigik83, name: Pierluigi Vinciguerra, company: The Web Scraping Club / Data Boutique, role: Founder}
+    article: https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/
+
+  - number: 15
+    file: 15-jason-grad-massive-residential-proxies.json
+    slug: 15-jason-grad-massive-residential-proxies
+    title: Where Do Residential Proxies Come From? with Jason Grad of Massive
+    subject: The supply side of residential proxies, IP sourcing and consent
+    experts:
+      - {reddit: codeninja23, name: Jason Grad, company: Massive, role: Co-Founder & CEO}
+    article: https://scrapeops.io/blog/where-residential-proxies-really-come-from/

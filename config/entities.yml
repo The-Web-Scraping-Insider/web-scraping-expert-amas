@@ -1,0 +1,88 @@
+# Tools, providers, anti-bot vendors and legal concepts tracked in mentions.jsonl.
+# aliases are matched on word boundaries, case-insensitive unless case_sensitive: true.
+# Add new names here as they come up in new AMAs.
+
+entities:
+  # Proxy providers & scraping APIs
+  - {name: ScrapeOps, type: proxy-provider, aliases: [ScrapeOps]}
+  - {name: Bright Data, type: proxy-provider, aliases: [Bright Data, Brightdata, Luminati]}
+  - {name: Oxylabs, type: proxy-provider, aliases: [Oxylabs]}
+  - {name: Decodo (Smartproxy), type: proxy-provider, aliases: [Decodo, Smartproxy]}
+  - {name: IPRoyal, type: proxy-provider, aliases: [IPRoyal]}
+  - {name: NodeMaven, type: proxy-provider, aliases: [NodeMaven, Node Maven]}
+  - {name: Geonode, type: proxy-provider, aliases: [Geonode]}
+  - {name: Massive, type: proxy-provider, aliases: [Massive, joinmassive], case_sensitive: true}
+  - {name: SOAX, type: proxy-provider, aliases: [SOAX]}
+  - {name: NetNut, type: proxy-provider, aliases: [NetNut]}
+  - {name: Rayobyte, type: proxy-provider, aliases: [Rayobyte]}
+  - {name: Webshare, type: proxy-provider, aliases: [Webshare]}
+  - {name: Byteful, type: proxy-provider, aliases: [Byteful]}
+  - {name: ScraperAPI, type: scraping-api, aliases: [ScraperAPI, Scraper API]}
+  - {name: ScrapingBee, type: scraping-api, aliases: [ScrapingBee]}
+  - {name: Zyte, type: scraping-api, aliases: [Zyte]}
+  - {name: Scrape.do, type: scraping-api, aliases: [Scrape.do, ScrapeDo, scrape-do]}
+  - {name: Scrapfly, type: scraping-api, aliases: [Scrapfly]}
+  - {name: ZenRows, type: scraping-api, aliases: [ZenRows]}
+  - {name: Firecrawl, type: scraping-api, aliases: [Firecrawl]}
+  - {name: Hyper Solutions, type: scraping-api, aliases: [Hyper Solutions, hypersolutions]}
+  - {name: Tavily, type: scraping-api, aliases: [Tavily]}
+
+  # Anti-bot & CAPTCHA vendors
+  - {name: Cloudflare, type: anti-bot, aliases: [Cloudflare, Turnstile]}
+  - {name: Akamai, type: anti-bot, aliases: [Akamai]}
+  - {name: DataDome, type: anti-bot, aliases: [DataDome]}
+  - {name: Kasada, type: anti-bot, aliases: [Kasada]}
+  - {name: Imperva / Incapsula, type: anti-bot, aliases: [Imperva, Incapsula]}
+  - {name: PerimeterX / HUMAN, type: anti-bot, aliases: [PerimeterX, HUMAN Security]}
+  - {name: F5 Shape, type: anti-bot, aliases: [F5, Shape Security]}
+  - {name: AWS WAF, type: anti-bot, aliases: [AWS WAF]}
+  - {name: reCAPTCHA, type: captcha, aliases: [reCAPTCHA]}
+  - {name: hCaptcha, type: captcha, aliases: [hCaptcha]}
+  - {name: 2Captcha, type: captcha, aliases: [2Captcha]}
+  - {name: Anti-Captcha, type: captcha, aliases: [Anti-Captcha]}
+  - {name: FingerprintJS, type: anti-bot, aliases: [FingerprintJS, fingerprint.com]}
+
+  # Browsers, automation & stealth tools
+  - {name: Playwright, type: tool, aliases: [Playwright]}
+  - {name: Puppeteer, type: tool, aliases: [Puppeteer]}
+  - {name: Selenium, type: tool, aliases: [Selenium]}
+  - {name: Patchright, type: tool, aliases: [Patchright]}
+  - {name: Camoufox, type: tool, aliases: [Camoufox]}
+  - {name: nodriver / zendriver, type: tool, aliases: [nodriver, zendriver]}
+  - {name: CloakBrowser, type: tool, aliases: [CloakBrowser]}
+  - {name: Obscura, type: tool, aliases: [Obscura]}
+  - {name: rayobrowse, type: tool, aliases: [rayobrowse]}
+  - {name: chromiumfish, type: tool, aliases: [chromiumfish]}
+  - {name: Multilogin, type: tool, aliases: [Multilogin]}
+  - {name: Browser Use, type: tool, aliases: [Browser Use, browser-use, BrowserUse]}
+  - {name: BrowserAct, type: tool, aliases: [BrowserAct]}
+  - {name: Stagehand, type: tool, aliases: [Stagehand]}
+  - {name: WebClaw, type: tool, aliases: [WebClaw]}
+  - {name: Crawl4AI, type: tool, aliases: [Crawl4AI]}
+  - {name: Scrapy, type: tool, aliases: [Scrapy]}
+  - {name: curl_cffi, type: tool, aliases: [curl_cffi, curl-cffi]}
+  - {name: httpcloak, type: tool, aliases: [httpcloak, http cloak]}
+  - {name: Frida, type: tool, aliases: [Frida]}
+  - {name: mitmproxy, type: tool, aliases: [mitmproxy]}
+  - {name: Burp Suite, type: tool, aliases: [Burp, Burp Suite]}
+  - {name: Charles Proxy, type: tool, aliases: [Charles Proxy]}
+  - {name: n8n, type: tool, aliases: [n8n]}
+
+  # AI models & platforms
+  - {name: Claude / Anthropic, type: ai, aliases: [Claude, Anthropic]}
+  - {name: OpenAI / GPT, type: ai, aliases: [OpenAI, GPT, ChatGPT]}
+  - {name: Gemini, type: ai, aliases: [Gemini]}
+  - {name: Perplexity, type: ai, aliases: [Perplexity]}
+  - {name: MCP, type: ai, aliases: [MCP, Model Context Protocol]}
+
+  # Legal
+  - {name: CFAA, type: legal, aliases: [CFAA, Computer Fraud and Abuse Act]}
+  - {name: hiQ v. LinkedIn, type: legal, aliases: [hiQ]}
+  - {name: DMCA, type: legal, aliases: [DMCA]}
+  - {name: GDPR, type: legal, aliases: [GDPR]}
+
+  # Protocols / fingerprints
+  - {name: JA3 / JA4, type: fingerprint, aliases: [JA3, JA4, JA4H]}
+  - {name: HTTP/2, type: fingerprint, aliases: [HTTP/2, HTTP2]}
+  - {name: HTTP/3 / QUIC, type: fingerprint, aliases: [HTTP/3, QUIC]}
+  - {name: CDP, type: fingerprint, aliases: [CDP, Chrome DevTools Protocol]}

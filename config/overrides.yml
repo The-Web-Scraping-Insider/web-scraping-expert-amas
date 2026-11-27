@@ -1,0 +1,9 @@
+# Hand corrections applied on top of the automatic build.
+# Keys are thread ids as they appear in data/qa.jsonl (e.g. "01-oql7iio").
+#
+#   01-oql7iio:
+#     title: How do you compare proxy providers with different pricing models?
+#     topics: [proxy-providers-and-benchmarking]   # replaces auto topics
+#     exclude: true                                # drop the thread entirely
+
+threads: {}

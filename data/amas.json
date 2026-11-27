@@ -1,0 +1,741 @@
+[
+  {
+    "number": 1,
+    "slug": "01-ian-kerins-scrapeops-web-scraping-at-scale",
+    "title": "Web Scraping at Scale with Ian Kerins of ScrapeOps",
+    "subject": "Web scraping at scale, proxy benchmarking, Cloudflare, CAPTCHAs, monitoring and scraping businesses",
+    "date": "2026-06-09",
+    "guests": [
+      {
+        "reddit": "ian_k93",
+        "name": "Ian Kerins",
+        "company": "ScrapeOps",
+        "role": "CEO & Co-Founder"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/",
+    "reddit_title": "AMA This Wednesday (09:30 AM GMT)",
+    "article": null,
+    "transcript": "amas/01-ian-kerins-scrapeops-web-scraping-at-scale.md",
+    "questions_answered": 15,
+    "questions_unanswered": 0,
+    "unanswered": [],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "cloudflare",
+      "anti-bot-systems",
+      "fingerprinting-tls-http2",
+      "captchas",
+      "scaling-and-infrastructure",
+      "monitoring-and-data-quality",
+      "scraping-business-and-careers"
+    ]
+  },
+  {
+    "number": 2,
+    "slug": "02-massii-webclaw-clean-web-data-for-ai",
+    "title": "Clean Web Data for AI with Massii, Creator of WebClaw",
+    "subject": "Extracting clean, structured web data for LLMs and AI agents",
+    "date": "2026-07-14",
+    "guests": [
+      {
+        "reddit": "0xMassii",
+        "name": "Massii",
+        "company": "WebClaw",
+        "role": "Creator"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1uva6fi/",
+    "reddit_title": "AMA This Tuesday (10:00 AM CEST). Intersection of WebScraping and AI.",
+    "article": null,
+    "transcript": "amas/02-massii-webclaw-clean-web-data-for-ai.md",
+    "questions_answered": 17,
+    "questions_unanswered": 2,
+    "unanswered": [
+      {
+        "id": "02-oxg871r",
+        "title": "As someone who hasn't used scraping, how do i find use cases?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1uva6fi/comment/oxg871r/",
+        "score": 1
+      },
+      {
+        "id": "02-oxr15fk",
+        "title": "Do you treat anti-bot challenges and captchas as a separate fallback layer, or is that logic built directly into the agent/tooling?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1uva6fi/comment/oxr15fk/",
+        "score": 1
+      }
+    ],
+    "topics": [
+      "residential-and-mobile-proxies",
+      "anti-bot-systems",
+      "stealth-and-headless-browsers",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "monitoring-and-data-quality",
+      "legal-and-compliance",
+      "mobile-apps-and-hidden-apis"
+    ]
+  },
+  {
+    "number": 3,
+    "slug": "03-cloakbrowser-stealth-chromium",
+    "title": "Open-Source Stealth Chromium with the CloakBrowser Team",
+    "subject": "Stealth browsers, source-level fingerprint patching and detection at scale",
+    "date": "2026-07-27",
+    "guests": [
+      {
+        "reddit": "CloakBrowser",
+        "name": "CloakBrowser team",
+        "company": "CloakBrowser",
+        "role": "Maintainers"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1v60mr2/",
+    "reddit_title": "AMA This Wednesday (6:00-8:00 PM ET) with CloakBrowser: Open-Source Stealth Chromium for Automation",
+    "article": "https://scrapeops.io/blog/browser-stealth-production-scraping/",
+    "transcript": "amas/03-cloakbrowser-stealth-chromium.md",
+    "questions_answered": 22,
+    "questions_unanswered": 3,
+    "unanswered": [
+      {
+        "id": "03-ozmxk2j",
+        "title": "View in your timezone: [This Wednesday, July 29, from 6:00 PM to 8:00 PM ET][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1v60mr2/comment/ozmxk2j/",
+        "score": 1
+      },
+      {
+        "id": "03-p0yuikj",
+        "title": "For the ama: how do you test that a patch actually holds against a real detector and not just your own suite?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1v60mr2/comment/p0yuikj/",
+        "score": 1
+      },
+      {
+        "id": "03-p6riwrg",
+        "title": "Curious how the C++ level modifications hold up when chromium pushes major version updates.",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1v60mr2/comment/p6riwrg/",
+        "score": 1
+      }
+    ],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "cloudflare",
+      "anti-bot-systems",
+      "fingerprinting-tls-http2",
+      "stealth-and-headless-browsers",
+      "captchas",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "monitoring-and-data-quality"
+    ]
+  },
+  {
+    "number": 4,
+    "slug": "04-alexander-yue-browseruse-agent-evaluation",
+    "title": "The Best Browser Agent Stack in 2026 with the Browser Use Team",
+    "subject": "Browser agents, agent evaluation and AI-driven browser automation",
+    "date": "2026-08-04",
+    "guests": [
+      {
+        "reddit": "Kitchen_Ad_5082",
+        "name": "Alexander Yue",
+        "company": "Browser Use",
+        "role": "Evals"
+      },
+      {
+        "reddit": "Cold_Map3082",
+        "name": "Reagan Hsu",
+        "company": "Browser Use",
+        "role": "Founding Engineer"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1vcuosp/",
+    "reddit_title": "What Is the Best Browser Agent Stack in 2026? With the Creators of Browser Use",
+    "article": "https://scrapeops.io/blog/browser-agents-knowing-when-they-succeeded/",
+    "transcript": "amas/04-alexander-yue-browseruse-agent-evaluation.md",
+    "questions_answered": 28,
+    "questions_unanswered": 3,
+    "unanswered": [
+      {
+        "id": "04-p143auo",
+        "title": "View in your timezone: [This Wednesday, August 5, at 7:30 PM PDT][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1vcuosp/comment/p143auo/",
+        "score": 2
+      },
+      {
+        "id": "04-p1n3bgm",
+        "title": "This is amazing!",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1vcuosp/comment/p1n3bgm/",
+        "score": 1
+      },
+      {
+        "id": "04-p7jbgwh",
+        "title": "The persistent profiles and live view sound pretty useful if you're dealing with logins across runs.",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1vcuosp/comment/p7jbgwh/",
+        "score": 1
+      }
+    ],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "anti-bot-systems",
+      "fingerprinting-tls-http2",
+      "stealth-and-headless-browsers",
+      "captchas",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "monitoring-and-data-quality"
+    ]
+  },
+  {
+    "number": 5,
+    "slug": "05-stan-sadokov-nodemaven-residential-proxies",
+    "title": "How to Choose a Residential Proxy Provider with Stan Sadokov of NodeMaven",
+    "subject": "Residential, mobile and ISP proxies, IP quality and provider selection",
+    "date": "2026-08-19",
+    "guests": [
+      {
+        "reddit": "StanSadokov",
+        "name": "Stan Sadokov",
+        "company": "NodeMaven",
+        "role": ""
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/",
+    "reddit_title": "How Do You Choose The Best Residential Proxy Provider? AMA with Stan Sadokov from NodeMaven",
+    "article": "https://scrapeops.io/blog/what-proxy-providers-dont-tell-you-about-residential-proxies/",
+    "transcript": "amas/05-stan-sadokov-nodemaven-residential-proxies.md",
+    "questions_answered": 27,
+    "questions_unanswered": 4,
+    "unanswered": [
+      {
+        "id": "05-19snafcac6sm8",
+        "title": "When youre comparing providers what actually matters more, the pool size or the quality of individual IPs?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/comment/19snafcac6sm8/",
+        "score": 1
+      },
+      {
+        "id": "05-p3pgnnf",
+        "title": "View in your timezone: [This Thursday, August 20, at 10:30 AM GMT+3][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/comment/p3pgnnf/",
+        "score": 1
+      },
+      {
+        "id": "05-p526kss",
+        "title": "Question for stan: when you filter for quality, are you scoring the address history or the traffic pattern the customer runs through it?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/comment/p526kss/",
+        "score": 1
+      },
+      {
+        "id": "05-p6ja9b7",
+        "title": "Tbh the thing that trips most people up isnt picking a provider, its not having a proper testing framework to evaluate them against their…",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/comment/p6ja9b7/",
+        "score": 1
+      }
+    ],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "anti-bot-systems",
+      "fingerprinting-tls-http2",
+      "stealth-and-headless-browsers",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "legal-and-compliance",
+      "scraping-business-and-careers"
+    ]
+  },
+  {
+    "number": 6,
+    "slug": "06-saksham-solanki-httpcloak-browser-fingerprints",
+    "title": "Why Is My Scraper Getting Blocked? with Saksham Solanki, Creator of httpcloak",
+    "subject": "TLS, HTTP/2 and browser fingerprints, and why normal-looking requests get blocked",
+    "date": "2026-08-27",
+    "guests": [
+      {
+        "reddit": "sardanioss",
+        "name": "Saksham Solanki",
+        "company": "httpcloak",
+        "role": "Creator"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1vwtlyn/",
+    "reddit_title": "Why Is My Scraper Getting Blocked? AMA with the Creator of HTTP Cloak",
+    "article": "https://scrapeops.io/blog/why-browser-fingerprint-scrapers-get-blocked/",
+    "transcript": "amas/06-saksham-solanki-httpcloak-browser-fingerprints.md",
+    "questions_answered": 25,
+    "questions_unanswered": 1,
+    "unanswered": [
+      {
+        "id": "06-p5jn2v3",
+        "title": "View in your timezone: [This Thursday, August 27, at 10:30 AM GMT+3][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1vwtlyn/comment/p5jn2v3/",
+        "score": 2
+      }
+    ],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "anti-bot-systems",
+      "fingerprinting-tls-http2",
+      "stealth-and-headless-browsers",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "monitoring-and-data-quality"
+    ]
+  },
+  {
+    "number": 7,
+    "slug": "07-huey-browseract-ai-scraping",
+    "title": "Building AI Web Scrapers Without Code with BrowserAct",
+    "subject": "No-code AI scraping, browser agents and where AI fits in scraper engineering",
+    "date": "2026-09-03",
+    "guests": [
+      {
+        "reddit": "hueyblack36",
+        "name": "Huey",
+        "company": "BrowserAct",
+        "role": "Product Creative Director"
+      },
+      {
+        "reddit": "Big-Beautiful240",
+        "name": "Wade Lin",
+        "company": "BrowserAct",
+        "role": "CTO"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1w2ggvj/",
+    "reddit_title": "How Do You Build an AI Web Scraper Without Code? AMA with BrowserAct",
+    "article": "https://scrapeops.io/blog/ai-isnt-replacing-scraper-engineering/",
+    "transcript": "amas/07-huey-browseract-ai-scraping.md",
+    "questions_answered": 17,
+    "questions_unanswered": 4,
+    "unanswered": [
+      {
+        "id": "07-p6sy5nc",
+        "title": "I found a new way of doing my scraping, I build a mcp and give it a full computer in docker, have it copy data from a web page into excel…",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1w2ggvj/comment/p6sy5nc/",
+        "score": 2
+      },
+      {
+        "id": "07-p7jekto",
+        "title": "BrowserAct is a very interesting project, so I would love to give some space to pitch it. What exactly is BrowserAct?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1w2ggvj/comment/p7jekto/",
+        "score": 2
+      },
+      {
+        "id": "07-p7kc9f4",
+        "title": "Thanks everyone for the thoughtful questions and honest feedbhack - we've learned a lot from this AMA For those interested in trying…",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1w2ggvj/comment/p7kc9f4/",
+        "score": 1
+      },
+      {
+        "id": "07-p6s77t7",
+        "title": "View in your timezone: [This Thursday, September 3, at 10:30 AM GMT+3][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1w2ggvj/comment/p6s77t7/",
+        "score": 0
+      }
+    ],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "cloudflare",
+      "anti-bot-systems",
+      "stealth-and-headless-browsers",
+      "captchas",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "monitoring-and-data-quality",
+      "mobile-apps-and-hidden-apis",
+      "scraping-business-and-careers"
+    ]
+  },
+  {
+    "number": 8,
+    "slug": "08-ian-kerins-scrapeops-proxy-providers",
+    "title": "The Best Proxy Providers for Web Scraping with Ian Kerins of ScrapeOps",
+    "subject": "Lessons from testing 50+ proxy providers across billions of requests",
+    "date": "2026-09-11",
+    "guests": [
+      {
+        "reddit": "ian_k93",
+        "name": "Ian Kerins",
+        "company": "ScrapeOps",
+        "role": "CEO & Co-Founder"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1wbjmh4/",
+    "reddit_title": "What Are the Best Proxy Providers for Web Scraping? We've Tested 50+ Providers Across Billions of Requests. AMA with Ian Kerins",
+    "article": "https://scrapeops.io/blog/why-there-is-no-best-proxy-provider/",
+    "transcript": "amas/08-ian-kerins-scrapeops-proxy-providers.md",
+    "questions_answered": 18,
+    "questions_unanswered": 1,
+    "unanswered": [
+      {
+        "id": "08-p963hn3",
+        "title": "Is MCP the shape that fixes that, where the agent asks the aggregator what to use per target, or does it just move the cost to the token…",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1wbjmh4/comment/p963hn3/",
+        "score": 1
+      }
+    ],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "anti-bot-systems",
+      "fingerprinting-tls-http2",
+      "stealth-and-headless-browsers",
+      "captchas",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "monitoring-and-data-quality",
+      "legal-and-compliance",
+      "scraping-business-and-careers"
+    ]
+  },
+  {
+    "number": 9,
+    "slug": "09-jean-patrick-bisson-geonode-unlimited-proxies",
+    "title": "Are Unlimited Proxies Any Good? with Jean-Patrick Bisson and the Geonode Team",
+    "subject": "Unlimited and speed-priced residential proxies, concurrency-priced scraping APIs",
+    "date": "2026-09-18",
+    "guests": [
+      {
+        "reddit": "Geonodeproxy",
+        "name": "Geonode team (Jean-Patrick Bisson)",
+        "company": "Geonode",
+        "role": "CEO/Founder and team"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1wg7hbg/",
+    "reddit_title": "Are Unlimited Proxies Actually Any Good Inside GeoNode's Contrarian Approach to Residential Proxies and Web Scraping APIs | AMA with Geonode",
+    "article": null,
+    "transcript": "amas/09-jean-patrick-bisson-geonode-unlimited-proxies.md",
+    "questions_answered": 20,
+    "questions_unanswered": 4,
+    "unanswered": [
+      {
+        "id": "09-paj1s95",
+        "title": "Today, I'd like to welcome Jean-Patrick Bisson from Geonode to for our latest AMA.",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1wg7hbg/comment/paj1s95/",
+        "score": 2
+      },
+      {
+        "id": "09-paen1jn",
+        "title": "The claim I need to stand behind internally is the sourcing one",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1wg7hbg/comment/paen1jn/",
+        "score": 1
+      },
+      {
+        "id": "09-paj503n",
+        "title": "What actually stops your network from being used the same way?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1wg7hbg/comment/paj503n/",
+        "score": 1
+      },
+      {
+        "id": "09-p9ry6un",
+        "title": "View in your timezone: [Friday, September 18 at 10:30 AM GMT+3][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1wg7hbg/comment/p9ry6un/",
+        "score": 0
+      }
+    ],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "cloudflare",
+      "fingerprinting-tls-http2",
+      "stealth-and-headless-browsers",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "monitoring-and-data-quality"
+    ]
+  },
+  {
+    "number": 10,
+    "slug": "10-batuhan-ozyon-scrapedo-anti-bots-at-scale",
+    "title": "Scraping Difficult Websites at Scale with the Scrape.do Team",
+    "subject": "Anti-bot bypass at 10B+ pages a month, generic vs site-specific bypasses",
+    "date": "2026-09-22",
+    "guests": [
+      {
+        "reddit": "batuhanzyn",
+        "name": "Batuhan Özyön",
+        "company": "Scrape.do",
+        "role": "Founder"
+      },
+      {
+        "reddit": "scrape-do",
+        "name": "Scrape.do team",
+        "company": "Scrape.do",
+        "role": ""
+      },
+      {
+        "reddit": "mertbekci",
+        "name": "Mert B.",
+        "company": "Scrape.do",
+        "role": "Lead Software Engineer"
+      },
+      {
+        "reddit": "raifpy",
+        "name": "Raif Tekin",
+        "company": "Scrape.do",
+        "role": "R&D Engineer"
+      },
+      {
+        "reddit": "zfcsoftware",
+        "name": "Muhammet Derviş Aygan",
+        "company": "Scrape.do",
+        "role": "R&D Engineer"
+      },
+      {
+        "reddit": "bootlegDonDraper",
+        "name": "Selman Gokce",
+        "company": "Scrape.do",
+        "role": "Head of Marketing"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1wm6hz9/",
+    "reddit_title": "How to Scrape Difficult Websites at Scale: Inside a Web Scraping API Processing 10B+ Pages a Month | AMA with Batuhan from Scrape.do",
+    "article": "https://scrapeops.io/blog/inside-web-scraping-api-10-billion-pages-a-month/",
+    "transcript": "amas/10-batuhan-ozyon-scrapedo-anti-bots-at-scale.md",
+    "questions_answered": 29,
+    "questions_unanswered": 3,
+    "unanswered": [
+      {
+        "id": "10-pbbllud",
+        "title": "And I think to myself...",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1wm6hz9/comment/pbbllud/",
+        "score": 2
+      },
+      {
+        "id": "10-pb4ft2q",
+        "title": "View in your timezone: [Wednesday, September 23 at 10:30 AM GMT+3][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1wm6hz9/comment/pb4ft2q/",
+        "score": 1
+      },
+      {
+        "id": "10-pbksb7t",
+        "title": "How you bypass linux environment detections at scale and when the bot captcha provider enforces gpu based detection, I have written gpu…",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1wm6hz9/comment/pbksb7t/",
+        "score": 1
+      }
+    ],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "cloudflare",
+      "anti-bot-systems",
+      "fingerprinting-tls-http2",
+      "stealth-and-headless-browsers",
+      "captchas",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "monitoring-and-data-quality",
+      "legal-and-compliance",
+      "mobile-apps-and-hidden-apis"
+    ]
+  },
+  {
+    "number": 11,
+    "slug": "11-ibrahim-mlata-antibot-reverse-engineering",
+    "title": "Bypassing Anti-Bot Systems with Ibrahim El Khalil Mlata, Anti-Bot Reverse Engineer",
+    "subject": "Seven years reverse engineering Akamai, Cloudflare, DataDome and Imperva in production",
+    "date": "2026-10-01",
+    "guests": [
+      {
+        "reddit": "mltibra",
+        "name": "Ibrahim El Khalil Mlata",
+        "company": "Freelance",
+        "role": "Web scraping / anti-bot engineer"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1wp6d08/",
+    "reddit_title": "How to Bypass Anti-Bot Systems When Web Scraping: Lessons From 7 Years of Reverse Engineering Their Defenses | AMA with Ibrahim",
+    "article": "https://scrapeops.io/blog/why-diagnosis-beats-more-stealth/",
+    "transcript": "amas/11-ibrahim-mlata-antibot-reverse-engineering.md",
+    "questions_answered": 30,
+    "questions_unanswered": 1,
+    "unanswered": [
+      {
+        "id": "11-pbso3qk",
+        "title": "View in your timezone: [This Thursday, October 1, at 10:30 AM GMT+3][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1wp6d08/comment/pbso3qk/",
+        "score": 1
+      }
+    ],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "cloudflare",
+      "anti-bot-systems",
+      "fingerprinting-tls-http2",
+      "stealth-and-headless-browsers",
+      "captchas",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "monitoring-and-data-quality",
+      "mobile-apps-and-hidden-apis",
+      "scraping-business-and-careers"
+    ]
+  },
+  {
+    "number": 12,
+    "slug": "12-eric-goldman-web-scraping-law",
+    "title": "Is Web Scraping Legal? with Professor Eric Goldman",
+    "subject": "CFAA, contracts and terms of service, copyright and the law of scraping public data",
+    "date": "2026-10-09",
+    "guests": [
+      {
+        "reddit": "ericgoldmanmv",
+        "name": "Eric Goldman",
+        "company": "Santa Clara University School of Law",
+        "role": "Professor"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1wy07fq/",
+    "reddit_title": "Is Web Scraping Legal? An Internet Law Professor’s Insights on Public Data, CFAA, Copyright and Terms of Service | AMA with Eric Goldman",
+    "article": "https://scrapeops.io/blog/is-web-scraping-legal-lessons-from-eric-goldman/",
+    "transcript": "amas/12-eric-goldman-web-scraping-law.md",
+    "questions_answered": 25,
+    "questions_unanswered": 3,
+    "unanswered": [
+      {
+        "id": "12-pdygt2v",
+        "title": "View in your timezone: [This Friday, October 9, at 11:00 AM PT][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1wy07fq/comment/pdygt2v/",
+        "score": 1
+      },
+      {
+        "id": "12-pew7wdl",
+        "title": "Could you introduce yourself to the community?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1wy07fq/comment/pew7wdl/",
+        "score": 1
+      },
+      {
+        "id": "12-peyovmv",
+        "title": "For example my town puts recordings of their city council meetings online via a third party service (sometimes… Can those recordings be scraped?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1wy07fq/comment/peyovmv/",
+        "score": 1
+      }
+    ],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "anti-bot-systems",
+      "stealth-and-headless-browsers",
+      "captchas",
+      "ai-agents-and-llms",
+      "legal-and-compliance",
+      "scraping-business-and-careers"
+    ]
+  },
+  {
+    "number": 13,
+    "slug": "13-patrick-van-den-bosch-hyper-solutions-antibot-bypass",
+    "title": "Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions",
+    "subject": "The four anti-bot vendors that stop scrapers, and how bypass APIs handle them",
+    "date": "2026-10-16",
+    "guests": [
+      {
+        "reddit": "justhyped_dev",
+        "name": "Patrick van den Bosch",
+        "company": "Hyper Solutions",
+        "role": "Founder"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1x4ptqj/",
+    "reddit_title": "How to Bypass DataDome, Akamai, Incapsula & Kasada: AMA with Hyper Solutions' Founder - Patrick van den Bosch",
+    "article": "https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/",
+    "transcript": "amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md",
+    "questions_answered": 28,
+    "questions_unanswered": 1,
+    "unanswered": [
+      {
+        "id": "13-pgfnbkn",
+        "title": "View in your timezone: [This Friday, October 16, at 11:00 AM CEST][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1x4ptqj/comment/pgfnbkn/",
+        "score": 1
+      }
+    ],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "cloudflare",
+      "anti-bot-systems",
+      "fingerprinting-tls-http2",
+      "stealth-and-headless-browsers",
+      "captchas",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "monitoring-and-data-quality",
+      "legal-and-compliance"
+    ]
+  },
+  {
+    "number": 14,
+    "slug": "14-pierluigi-vinciguerra-state-of-web-scraping-2026",
+    "title": "The State of Web Scraping 2026 with Pierluigi Vinciguerra",
+    "subject": "Where web scraping stands in 2026, from The Web Scraping Club and Data Boutique",
+    "date": "2026-10-22",
+    "guests": [
+      {
+        "reddit": "Pigik83",
+        "name": "Pierluigi Vinciguerra",
+        "company": "The Web Scraping Club / Data Boutique",
+        "role": "Founder"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1x9qz6c/",
+    "reddit_title": "The State of Web Scraping 2026: AMA with Pierluigi Vinciguerra of The Web Scraping Club",
+    "article": "https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/",
+    "transcript": "amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md",
+    "questions_answered": 21,
+    "questions_unanswered": 1,
+    "unanswered": [
+      {
+        "id": "14-phnm10v",
+        "title": "View in your timezone: [This Thursday, October 22, at 11:00 AM CEST][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1x9qz6c/comment/phnm10v/",
+        "score": 1
+      }
+    ],
+    "topics": [
+      "anti-bot-systems",
+      "stealth-and-headless-browsers",
+      "captchas",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "monitoring-and-data-quality",
+      "scraping-business-and-careers"
+    ]
+  },
+  {
+    "number": 15,
+    "slug": "15-jason-grad-massive-residential-proxies",
+    "title": "Where Do Residential Proxies Come From? with Jason Grad of Massive",
+    "subject": "The supply side of residential proxies, IP sourcing and consent",
+    "date": "2026-10-29",
+    "guests": [
+      {
+        "reddit": "codeninja23",
+        "name": "Jason Grad",
+        "company": "Massive",
+        "role": "Co-Founder & CEO"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1xf9hdj/",
+    "reddit_title": "Where Do Residential Proxies Really Come From? AMA with Jason Grad, CEO of Massive",
+    "article": "https://scrapeops.io/blog/where-residential-proxies-really-come-from/",
+    "transcript": "amas/15-jason-grad-massive-residential-proxies.md",
+    "questions_answered": 22,
+    "questions_unanswered": 0,
+    "unanswered": [],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "legal-and-compliance",
+      "scraping-business-and-careers"
+    ]
+  }
+]
