@@ -637,7 +637,7 @@ def write_readme(qa, amas):
            "",
            "## The AMAs", "",
            "| # | AMA | Guests | Date | Q&As | Transcript | Analysis |", "|---|---|---|---|---|---|---|"]
-    for a in amas:
+    for a in sorted(amas, key=lambda x: x["number"], reverse=True):  # newest first
         g = ", ".join(e["name"] for e in a["guests"])
         art = f"[Article]({a['article']})" if a.get("article") else "Coming soon"
         out.append(f"| {a['number']} | {a['title']} | {g} | {a['date']} | {a['questions_answered']} | "
