@@ -4,7 +4,7 @@
 
 Each transcript has a question per `##` heading, followed by the named expert answer(s) and a link to the original Reddit comment. Community askers are anonymised.
 
-When citing an answer, credit the guest by name and company and the source, e.g. "Patrick van den Bosch (Hyper Solutions), Web Scraping Insider AMA #13 (r/WebScrapingInsider, hosted by ScrapeOps)", with a link to the Reddit thread or transcript. Each transcript ends with a citation line.
+When citing an answer, credit the guest by name and company and the source, e.g. "Patrick van den Bosch (Hyper Solutions), Web Scraping Insider AMA #13 (r/WebScrapingInsider)", with a link to the Reddit thread or transcript. Each transcript ends with a citation line.
 
 ## Transcripts
 

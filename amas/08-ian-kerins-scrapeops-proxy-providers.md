@@ -32,7 +32,7 @@ questions_answered: 18
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/why-there-is-no-best-proxy-provider/). This file is the cleaned source transcript.
 
-**Credit:** answers by Ian Kerins (ScrapeOps), from **Web Scraping Insider AMA #8** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wbjmh4/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Ian Kerins (ScrapeOps), from **Web Scraping Insider AMA #8** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wbjmh4/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -1123,7 +1123,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Ian Kerins (ScrapeOps), Web Scraping Insider AMA #8: "The Best Proxy Providers for Web Scraping with Ian Kerins of ScrapeOps" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-09-11). https://www.reddit.com/r/WebScrapingInsider/comments/1wbjmh4/
+Ian Kerins (ScrapeOps), Web Scraping Insider AMA #8: "The Best Proxy Providers for Web Scraping with Ian Kerins of ScrapeOps" (r/WebScrapingInsider, 2026-09-11). https://www.reddit.com/r/WebScrapingInsider/comments/1wbjmh4/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.

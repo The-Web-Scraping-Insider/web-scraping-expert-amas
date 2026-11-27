@@ -27,7 +27,7 @@ questions_answered: 22
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/where-residential-proxies-really-come-from/). This file is the cleaned source transcript.
 
-**Credit:** answers by Jason Grad (Massive), from **Web Scraping Insider AMA #15** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1xf9hdj/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Jason Grad (Massive), from **Web Scraping Insider AMA #15** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1xf9hdj/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -799,7 +799,7 @@ What I can say:
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Jason Grad (Massive), Web Scraping Insider AMA #15: "Where Do Residential Proxies Come From? with Jason Grad of Massive" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-10-29). https://www.reddit.com/r/WebScrapingInsider/comments/1xf9hdj/
+Jason Grad (Massive), Web Scraping Insider AMA #15: "Where Do Residential Proxies Come From? with Jason Grad of Massive" (r/WebScrapingInsider, 2026-10-29). https://www.reddit.com/r/WebScrapingInsider/comments/1xf9hdj/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.

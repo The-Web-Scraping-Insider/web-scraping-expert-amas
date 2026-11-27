@@ -28,7 +28,7 @@ questions_answered: 21
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/). This file is the cleaned source transcript.
 
-**Credit:** answers by Pierluigi Vinciguerra (The Web Scraping Club / Data Boutique), from **Web Scraping Insider AMA #14** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1x9qz6c/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Pierluigi Vinciguerra (The Web Scraping Club / Data Boutique), from **Web Scraping Insider AMA #14** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1x9qz6c/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -603,7 +603,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Pierluigi Vinciguerra (The Web Scraping Club / Data Boutique), Web Scraping Insider AMA #14: "The State of Web Scraping 2026 with Pierluigi Vinciguerra" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-10-22). https://www.reddit.com/r/WebScrapingInsider/comments/1x9qz6c/
+Pierluigi Vinciguerra (The Web Scraping Club / Data Boutique), Web Scraping Insider AMA #14: "The State of Web Scraping 2026 with Pierluigi Vinciguerra" (r/WebScrapingInsider, 2026-10-22). https://www.reddit.com/r/WebScrapingInsider/comments/1x9qz6c/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.

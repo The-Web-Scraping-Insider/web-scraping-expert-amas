@@ -29,7 +29,7 @@ questions_answered: 17
 
 > This file is the cleaned source transcript. The AMA Insights analysis on [scrapeops.io/blog](https://scrapeops.io/blog/) is coming soon.
 
-**Credit:** answers by Massii (WebClaw), from **Web Scraping Insider AMA #2** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1uva6fi/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Massii (WebClaw), from **Web Scraping Insider AMA #2** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1uva6fi/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -482,7 +482,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Massii (WebClaw), Web Scraping Insider AMA #2: "Clean Web Data for AI with Massii, Creator of WebClaw" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-07-14). https://www.reddit.com/r/WebScrapingInsider/comments/1uva6fi/
+Massii (WebClaw), Web Scraping Insider AMA #2: "Clean Web Data for AI with Massii, Creator of WebClaw" (r/WebScrapingInsider, 2026-07-14). https://www.reddit.com/r/WebScrapingInsider/comments/1uva6fi/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.

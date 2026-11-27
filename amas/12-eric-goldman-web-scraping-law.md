@@ -29,7 +29,7 @@ questions_answered: 25
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/is-web-scraping-legal-lessons-from-eric-goldman/). This file is the cleaned source transcript.
 
-**Credit:** answers by Eric Goldman (Santa Clara University School of Law), from **Web Scraping Insider AMA #12** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wy07fq/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Eric Goldman (Santa Clara University School of Law), from **Web Scraping Insider AMA #12** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wy07fq/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -804,7 +804,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Eric Goldman (Santa Clara University School of Law), Web Scraping Insider AMA #12: "Is Web Scraping Legal? with Professor Eric Goldman" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-10-09). https://www.reddit.com/r/WebScrapingInsider/comments/1wy07fq/
+Eric Goldman (Santa Clara University School of Law), Web Scraping Insider AMA #12: "Is Web Scraping Legal? with Professor Eric Goldman" (r/WebScrapingInsider, 2026-10-09). https://www.reddit.com/r/WebScrapingInsider/comments/1wy07fq/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.

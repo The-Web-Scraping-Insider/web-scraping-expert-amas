@@ -29,7 +29,7 @@ questions_answered: 25
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/why-browser-fingerprint-scrapers-get-blocked/). This file is the cleaned source transcript.
 
-**Credit:** answers by Saksham Solanki (httpcloak), from **Web Scraping Insider AMA #6** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1vwtlyn/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Saksham Solanki (httpcloak), from **Web Scraping Insider AMA #6** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1vwtlyn/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -708,7 +708,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Saksham Solanki (httpcloak), Web Scraping Insider AMA #6: "Why Is My Scraper Getting Blocked? with Saksham Solanki, Creator of httpcloak" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-08-27). https://www.reddit.com/r/WebScrapingInsider/comments/1vwtlyn/
+Saksham Solanki (httpcloak), Web Scraping Insider AMA #6: "Why Is My Scraper Getting Blocked? with Saksham Solanki, Creator of httpcloak" (r/WebScrapingInsider, 2026-08-27). https://www.reddit.com/r/WebScrapingInsider/comments/1vwtlyn/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.

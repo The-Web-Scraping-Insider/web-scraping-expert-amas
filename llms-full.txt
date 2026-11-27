@@ -1,7 +1,7 @@
 # Web Scraping Expert AMAs: full transcripts (15 AMAs, 344 answered questions)
 # Source: https://github.com/The-Web-Scraping-Insider/web-scraping-expert-amas
-# Credit: answers belong to the named guests of the Web Scraping Insider AMAs on r/WebScrapingInsider,
-# hosted by ScrapeOps. Credit the guest by name and cite the AMA number with a link.
+# Credit: answers belong to the named guests of the Web Scraping Insider AMAs on r/WebScrapingInsider.
+# Credit the guest by name and cite the AMA number with a link.
 
 ---
 ama: 1
@@ -35,7 +35,7 @@ questions_answered: 15
 
 > This file is the cleaned source transcript. The AMA Insights analysis on [scrapeops.io/blog](https://scrapeops.io/blog/) is coming soon.
 
-**Credit:** answers by Ian Kerins (ScrapeOps), from **Web Scraping Insider AMA #1** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Ian Kerins (ScrapeOps), from **Web Scraping Insider AMA #1** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -506,7 +506,7 @@ Our production system is built on Golang, with heavy use of Redis and then a Pos
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Ian Kerins (ScrapeOps), Web Scraping Insider AMA #1: "Web Scraping at Scale with Ian Kerins of ScrapeOps" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-06-09). https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/
+Ian Kerins (ScrapeOps), Web Scraping Insider AMA #1: "Web Scraping at Scale with Ian Kerins of ScrapeOps" (r/WebScrapingInsider, 2026-06-09). https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
@@ -544,7 +544,7 @@ questions_answered: 17
 
 > This file is the cleaned source transcript. The AMA Insights analysis on [scrapeops.io/blog](https://scrapeops.io/blog/) is coming soon.
 
-**Credit:** answers by Massii (WebClaw), from **Web Scraping Insider AMA #2** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1uva6fi/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Massii (WebClaw), from **Web Scraping Insider AMA #2** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1uva6fi/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -997,7 +997,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Massii (WebClaw), Web Scraping Insider AMA #2: "Clean Web Data for AI with Massii, Creator of WebClaw" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-07-14). https://www.reddit.com/r/WebScrapingInsider/comments/1uva6fi/
+Massii (WebClaw), Web Scraping Insider AMA #2: "Clean Web Data for AI with Massii, Creator of WebClaw" (r/WebScrapingInsider, 2026-07-14). https://www.reddit.com/r/WebScrapingInsider/comments/1uva6fi/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
@@ -1037,7 +1037,7 @@ questions_answered: 22
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/browser-stealth-production-scraping/). This file is the cleaned source transcript.
 
-**Credit:** answers by CloakBrowser team (CloakBrowser), from **Web Scraping Insider AMA #3** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1v60mr2/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by CloakBrowser team (CloakBrowser), from **Web Scraping Insider AMA #3** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1v60mr2/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -2032,7 +2032,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-CloakBrowser team (CloakBrowser), Web Scraping Insider AMA #3: "Open-Source Stealth Chromium with the CloakBrowser Team" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-07-27). https://www.reddit.com/r/WebScrapingInsider/comments/1v60mr2/
+CloakBrowser team (CloakBrowser), Web Scraping Insider AMA #3: "Open-Source Stealth Chromium with the CloakBrowser Team" (r/WebScrapingInsider, 2026-07-27). https://www.reddit.com/r/WebScrapingInsider/comments/1v60mr2/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
@@ -2075,7 +2075,7 @@ questions_answered: 28
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/browser-agents-knowing-when-they-succeeded/). This file is the cleaned source transcript.
 
-**Credit:** answers by Alexander Yue (Browser Use) and Reagan Hsu (Browser Use), from **Web Scraping Insider AMA #4** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1vcuosp/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Alexander Yue (Browser Use) and Reagan Hsu (Browser Use), from **Web Scraping Insider AMA #4** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1vcuosp/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -2848,7 +2848,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Alexander Yue (Browser Use) and Reagan Hsu (Browser Use), Web Scraping Insider AMA #4: "The Best Browser Agent Stack in 2026 with the Browser Use Team" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-08-04). https://www.reddit.com/r/WebScrapingInsider/comments/1vcuosp/
+Alexander Yue (Browser Use) and Reagan Hsu (Browser Use), Web Scraping Insider AMA #4: "The Best Browser Agent Stack in 2026 with the Browser Use Team" (r/WebScrapingInsider, 2026-08-04). https://www.reddit.com/r/WebScrapingInsider/comments/1vcuosp/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
@@ -2886,7 +2886,7 @@ questions_answered: 27
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/what-proxy-providers-dont-tell-you-about-residential-proxies/). This file is the cleaned source transcript.
 
-**Credit:** answers by Stan Sadokov (NodeMaven), from **Web Scraping Insider AMA #5** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Stan Sadokov (NodeMaven), from **Web Scraping Insider AMA #5** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -3681,7 +3681,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Stan Sadokov (NodeMaven), Web Scraping Insider AMA #5: "How to Choose a Residential Proxy Provider with Stan Sadokov of NodeMaven" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-08-19). https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/
+Stan Sadokov (NodeMaven), Web Scraping Insider AMA #5: "How to Choose a Residential Proxy Provider with Stan Sadokov of NodeMaven" (r/WebScrapingInsider, 2026-08-19). https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
@@ -3719,7 +3719,7 @@ questions_answered: 25
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/why-browser-fingerprint-scrapers-get-blocked/). This file is the cleaned source transcript.
 
-**Credit:** answers by Saksham Solanki (httpcloak), from **Web Scraping Insider AMA #6** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1vwtlyn/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Saksham Solanki (httpcloak), from **Web Scraping Insider AMA #6** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1vwtlyn/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -4398,7 +4398,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Saksham Solanki (httpcloak), Web Scraping Insider AMA #6: "Why Is My Scraper Getting Blocked? with Saksham Solanki, Creator of httpcloak" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-08-27). https://www.reddit.com/r/WebScrapingInsider/comments/1vwtlyn/
+Saksham Solanki (httpcloak), Web Scraping Insider AMA #6: "Why Is My Scraper Getting Blocked? with Saksham Solanki, Creator of httpcloak" (r/WebScrapingInsider, 2026-08-27). https://www.reddit.com/r/WebScrapingInsider/comments/1vwtlyn/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
@@ -4442,7 +4442,7 @@ questions_answered: 17
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/ai-isnt-replacing-scraper-engineering/). This file is the cleaned source transcript.
 
-**Credit:** answers by Huey (BrowserAct) and Wade Lin (BrowserAct), from **Web Scraping Insider AMA #7** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1w2ggvj/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Huey (BrowserAct) and Wade Lin (BrowserAct), from **Web Scraping Insider AMA #7** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1w2ggvj/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -4924,7 +4924,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Huey (BrowserAct) and Wade Lin (BrowserAct), Web Scraping Insider AMA #7: "Building AI Web Scrapers Without Code with BrowserAct" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-09-03). https://www.reddit.com/r/WebScrapingInsider/comments/1w2ggvj/
+Huey (BrowserAct) and Wade Lin (BrowserAct), Web Scraping Insider AMA #7: "Building AI Web Scrapers Without Code with BrowserAct" (r/WebScrapingInsider, 2026-09-03). https://www.reddit.com/r/WebScrapingInsider/comments/1w2ggvj/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
@@ -4965,7 +4965,7 @@ questions_answered: 18
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/why-there-is-no-best-proxy-provider/). This file is the cleaned source transcript.
 
-**Credit:** answers by Ian Kerins (ScrapeOps), from **Web Scraping Insider AMA #8** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wbjmh4/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Ian Kerins (ScrapeOps), from **Web Scraping Insider AMA #8** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wbjmh4/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -6056,7 +6056,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Ian Kerins (ScrapeOps), Web Scraping Insider AMA #8: "The Best Proxy Providers for Web Scraping with Ian Kerins of ScrapeOps" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-09-11). https://www.reddit.com/r/WebScrapingInsider/comments/1wbjmh4/
+Ian Kerins (ScrapeOps), Web Scraping Insider AMA #8: "The Best Proxy Providers for Web Scraping with Ian Kerins of ScrapeOps" (r/WebScrapingInsider, 2026-09-11). https://www.reddit.com/r/WebScrapingInsider/comments/1wbjmh4/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
@@ -6094,7 +6094,7 @@ questions_answered: 20
 
 > This file is the cleaned source transcript. The AMA Insights analysis on [scrapeops.io/blog](https://scrapeops.io/blog/) is coming soon.
 
-**Credit:** answers by Geonode team (Jean-Patrick Bisson) (Geonode), from **Web Scraping Insider AMA #9** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wg7hbg/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Geonode team (Jean-Patrick Bisson) (Geonode), from **Web Scraping Insider AMA #9** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wg7hbg/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -6627,7 +6627,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Geonode team (Jean-Patrick Bisson) (Geonode), Web Scraping Insider AMA #9: "Are Unlimited Proxies Any Good? with Jean-Patrick Bisson and the Geonode Team" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-09-18). https://www.reddit.com/r/WebScrapingInsider/comments/1wg7hbg/
+Geonode team (Jean-Patrick Bisson) (Geonode), Web Scraping Insider AMA #9: "Are Unlimited Proxies Any Good? with Jean-Patrick Bisson and the Geonode Team" (r/WebScrapingInsider, 2026-09-18). https://www.reddit.com/r/WebScrapingInsider/comments/1wg7hbg/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
@@ -6688,7 +6688,7 @@ questions_answered: 29
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/inside-web-scraping-api-10-billion-pages-a-month/). This file is the cleaned source transcript.
 
-**Credit:** answers by Batuhan Özyön (Scrape.do), Scrape.do team (Scrape.do), Mert B. (Scrape.do), Raif Tekin (Scrape.do), Muhammet Derviş Aygan (Scrape.do) and Selman Gokce (Scrape.do), from **Web Scraping Insider AMA #10** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wm6hz9/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Batuhan Özyön (Scrape.do), Scrape.do team (Scrape.do), Mert B. (Scrape.do), Raif Tekin (Scrape.do), Muhammet Derviş Aygan (Scrape.do) and Selman Gokce (Scrape.do), from **Web Scraping Insider AMA #10** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wm6hz9/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -7667,7 +7667,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Batuhan Özyön (Scrape.do), Scrape.do team (Scrape.do), Mert B. (Scrape.do), Raif Tekin (Scrape.do), Muhammet Derviş Aygan (Scrape.do) and Selman Gokce (Scrape.do), Web Scraping Insider AMA #10: "Scraping Difficult Websites at Scale with the Scrape.do Team" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-09-22). https://www.reddit.com/r/WebScrapingInsider/comments/1wm6hz9/
+Batuhan Özyön (Scrape.do), Scrape.do team (Scrape.do), Mert B. (Scrape.do), Raif Tekin (Scrape.do), Muhammet Derviş Aygan (Scrape.do) and Selman Gokce (Scrape.do), Web Scraping Insider AMA #10: "Scraping Difficult Websites at Scale with the Scrape.do Team" (r/WebScrapingInsider, 2026-09-22). https://www.reddit.com/r/WebScrapingInsider/comments/1wm6hz9/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
@@ -7709,7 +7709,7 @@ questions_answered: 30
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/why-diagnosis-beats-more-stealth/). This file is the cleaned source transcript.
 
-**Credit:** answers by Ibrahim El Khalil Mlata, from **Web Scraping Insider AMA #11** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wp6d08/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Ibrahim El Khalil Mlata, from **Web Scraping Insider AMA #11** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wp6d08/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -8396,7 +8396,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Ibrahim El Khalil Mlata, Web Scraping Insider AMA #11: "Bypassing Anti-Bot Systems with Ibrahim El Khalil Mlata, Anti-Bot Reverse Engineer" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-10-01). https://www.reddit.com/r/WebScrapingInsider/comments/1wp6d08/
+Ibrahim El Khalil Mlata, Web Scraping Insider AMA #11: "Bypassing Anti-Bot Systems with Ibrahim El Khalil Mlata, Anti-Bot Reverse Engineer" (r/WebScrapingInsider, 2026-10-01). https://www.reddit.com/r/WebScrapingInsider/comments/1wp6d08/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
@@ -8434,7 +8434,7 @@ questions_answered: 25
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/is-web-scraping-legal-lessons-from-eric-goldman/). This file is the cleaned source transcript.
 
-**Credit:** answers by Eric Goldman (Santa Clara University School of Law), from **Web Scraping Insider AMA #12** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wy07fq/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Eric Goldman (Santa Clara University School of Law), from **Web Scraping Insider AMA #12** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wy07fq/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -9209,7 +9209,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Eric Goldman (Santa Clara University School of Law), Web Scraping Insider AMA #12: "Is Web Scraping Legal? with Professor Eric Goldman" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-10-09). https://www.reddit.com/r/WebScrapingInsider/comments/1wy07fq/
+Eric Goldman (Santa Clara University School of Law), Web Scraping Insider AMA #12: "Is Web Scraping Legal? with Professor Eric Goldman" (r/WebScrapingInsider, 2026-10-09). https://www.reddit.com/r/WebScrapingInsider/comments/1wy07fq/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
@@ -9251,7 +9251,7 @@ questions_answered: 28
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/). This file is the cleaned source transcript.
 
-**Credit:** answers by Patrick van den Bosch (Hyper Solutions), from **Web Scraping Insider AMA #13** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1x4ptqj/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Patrick van den Bosch (Hyper Solutions), from **Web Scraping Insider AMA #13** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1x4ptqj/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -10124,7 +10124,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Patrick van den Bosch (Hyper Solutions), Web Scraping Insider AMA #13: "Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-10-16). https://www.reddit.com/r/WebScrapingInsider/comments/1x4ptqj/
+Patrick van den Bosch (Hyper Solutions), Web Scraping Insider AMA #13: "Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions" (r/WebScrapingInsider, 2026-10-16). https://www.reddit.com/r/WebScrapingInsider/comments/1x4ptqj/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
@@ -10161,7 +10161,7 @@ questions_answered: 21
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/). This file is the cleaned source transcript.
 
-**Credit:** answers by Pierluigi Vinciguerra (The Web Scraping Club / Data Boutique), from **Web Scraping Insider AMA #14** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1x9qz6c/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Pierluigi Vinciguerra (The Web Scraping Club / Data Boutique), from **Web Scraping Insider AMA #14** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1x9qz6c/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -10736,7 +10736,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Pierluigi Vinciguerra (The Web Scraping Club / Data Boutique), Web Scraping Insider AMA #14: "The State of Web Scraping 2026 with Pierluigi Vinciguerra" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-10-22). https://www.reddit.com/r/WebScrapingInsider/comments/1x9qz6c/
+Pierluigi Vinciguerra (The Web Scraping Club / Data Boutique), Web Scraping Insider AMA #14: "The State of Web Scraping 2026 with Pierluigi Vinciguerra" (r/WebScrapingInsider, 2026-10-22). https://www.reddit.com/r/WebScrapingInsider/comments/1x9qz6c/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
@@ -10772,7 +10772,7 @@ questions_answered: 22
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/where-residential-proxies-really-come-from/). This file is the cleaned source transcript.
 
-**Credit:** answers by Jason Grad (Massive), from **Web Scraping Insider AMA #15** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1xf9hdj/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Jason Grad (Massive), from **Web Scraping Insider AMA #15** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1xf9hdj/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -11544,7 +11544,7 @@ What I can say:
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Jason Grad (Massive), Web Scraping Insider AMA #15: "Where Do Residential Proxies Come From? with Jason Grad of Massive" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-10-29). https://www.reddit.com/r/WebScrapingInsider/comments/1xf9hdj/
+Jason Grad (Massive), Web Scraping Insider AMA #15: "Where Do Residential Proxies Come From? with Jason Grad of Massive" (r/WebScrapingInsider, 2026-10-29). https://www.reddit.com/r/WebScrapingInsider/comments/1xf9hdj/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.

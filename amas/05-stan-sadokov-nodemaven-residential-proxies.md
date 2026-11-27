@@ -29,7 +29,7 @@ questions_answered: 27
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/what-proxy-providers-dont-tell-you-about-residential-proxies/). This file is the cleaned source transcript.
 
-**Credit:** answers by Stan Sadokov (NodeMaven), from **Web Scraping Insider AMA #5** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Stan Sadokov (NodeMaven), from **Web Scraping Insider AMA #5** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -824,7 +824,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Stan Sadokov (NodeMaven), Web Scraping Insider AMA #5: "How to Choose a Residential Proxy Provider with Stan Sadokov of NodeMaven" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-08-19). https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/
+Stan Sadokov (NodeMaven), Web Scraping Insider AMA #5: "How to Choose a Residential Proxy Provider with Stan Sadokov of NodeMaven" (r/WebScrapingInsider, 2026-08-19). https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.

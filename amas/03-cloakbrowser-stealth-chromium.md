@@ -31,7 +31,7 @@ questions_answered: 22
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/browser-stealth-production-scraping/). This file is the cleaned source transcript.
 
-**Credit:** answers by CloakBrowser team (CloakBrowser), from **Web Scraping Insider AMA #3** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1v60mr2/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by CloakBrowser team (CloakBrowser), from **Web Scraping Insider AMA #3** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1v60mr2/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -1026,7 +1026,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-CloakBrowser team (CloakBrowser), Web Scraping Insider AMA #3: "Open-Source Stealth Chromium with the CloakBrowser Team" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-07-27). https://www.reddit.com/r/WebScrapingInsider/comments/1v60mr2/
+CloakBrowser team (CloakBrowser), Web Scraping Insider AMA #3: "Open-Source Stealth Chromium with the CloakBrowser Team" (r/WebScrapingInsider, 2026-07-27). https://www.reddit.com/r/WebScrapingInsider/comments/1v60mr2/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.

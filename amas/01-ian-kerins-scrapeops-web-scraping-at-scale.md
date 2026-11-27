@@ -30,7 +30,7 @@ questions_answered: 15
 
 > This file is the cleaned source transcript. The AMA Insights analysis on [scrapeops.io/blog](https://scrapeops.io/blog/) is coming soon.
 
-**Credit:** answers by Ian Kerins (ScrapeOps), from **Web Scraping Insider AMA #1** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Ian Kerins (ScrapeOps), from **Web Scraping Insider AMA #1** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -501,7 +501,7 @@ Our production system is built on Golang, with heavy use of Redis and then a Pos
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Ian Kerins (ScrapeOps), Web Scraping Insider AMA #1: "Web Scraping at Scale with Ian Kerins of ScrapeOps" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-06-09). https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/
+Ian Kerins (ScrapeOps), Web Scraping Insider AMA #1: "Web Scraping at Scale with Ian Kerins of ScrapeOps" (r/WebScrapingInsider, 2026-06-09). https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.

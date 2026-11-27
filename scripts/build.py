@@ -155,7 +155,7 @@ def guest_credit(meta) -> str:
 def ama_credit(meta, date, url) -> str:
     """One-line credit used in transcripts, qa.jsonl and citations."""
     return (f"{guest_credit(meta)}, Web Scraping Insider AMA #{meta['number']}: \"{meta['title']}\" "
-            f"(r/WebScrapingInsider, hosted by ScrapeOps, {date}). {url}")
+            f"(r/WebScrapingInsider, {date}). {url}")
 
 
 def iso_date(ts) -> str:
@@ -437,7 +437,7 @@ def build():
                 "transcript": f"{transcript_rel}#q-{r['id']}",
                 "article": meta.get("article") or None,
                 "credit": (", ".join(dict.fromkeys(m["speaker"] for m in expert_msgs))
-                           + f", Web Scraping Insider AMA #{num} (r/WebScrapingInsider, hosted by ScrapeOps, {date}). "
+                           + f", Web Scraping Insider AMA #{num} (r/WebScrapingInsider, {date}). "
                            + permalink(post_id, r["id"])),
             }
             qa_records.append(rec)
@@ -482,7 +482,7 @@ def build():
         credit_line = ama_credit(meta, date, permalink(post_id))
         lines += ["",
                   f"**Credit:** answers by {guest_credit(meta)}, from **Web Scraping Insider AMA #{num}** on "
-                  f"[r/WebScrapingInsider]({permalink(post_id)}), hosted by [ScrapeOps](https://scrapeops.io). "
+                  f"[r/WebScrapingInsider]({permalink(post_id)}). "
                   "If you quote or reuse these answers, credit the guest by name and link to the AMA "
                   "([citation below](#how-to-cite)).", "",
                   "Community members are anonymised as *Asker* (the person who asked) or *Community member*. "
@@ -666,13 +666,13 @@ def write_readme(qa, amas):
             "The repo is updated weekly; see [`docs/weekly-update.md`](docs/weekly-update.md).", "",
             "## Credit & citation", "",
             "Every answer here was given by a named guest during a **Web Scraping Insider AMA** on "
-            "[r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/), hosted by [ScrapeOps](https://scrapeops.io). "
+            "[r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/). "
             "The answers belong to the guests who wrote them. If you quote or reuse them, please credit both:", "",
             "1. **The guest**, by name (and company), and",
             "2. **The source AMA**: \"Web Scraping Insider AMA #N\" with a link to the Reddit thread or the transcript in this repo.", "",
             "Example:", "",
             "```text",
-            "Patrick van den Bosch (Hyper Solutions), Web Scraping Insider AMA #13 (r/WebScrapingInsider, hosted by ScrapeOps).",
+            "Patrick van den Bosch (Hyper Solutions), Web Scraping Insider AMA #13 (r/WebScrapingInsider).",
             "```", "",
             "Each transcript ends with a ready-made citation, and every record in `data/qa.jsonl` has a `credit` field. "
             "Community members who asked questions are anonymised. Code in `scripts/` is MIT licensed.", "",
@@ -692,8 +692,7 @@ def write_llms(qa, amas):
            "Each transcript has a question per `##` heading, followed by the named expert answer(s) and a link to the "
            "original Reddit comment. Community askers are anonymised.", "",
            "When citing an answer, credit the guest by name and company and the source, e.g. "
-           "\"Patrick van den Bosch (Hyper Solutions), Web Scraping Insider AMA #13 (r/WebScrapingInsider, hosted by "
-           "ScrapeOps)\", with a link to the Reddit thread or transcript. Each transcript ends with a citation line.", "",
+           "\"Patrick van den Bosch (Hyper Solutions), Web Scraping Insider AMA #13 (r/WebScrapingInsider)\", with a link to the Reddit thread or transcript. Each transcript ends with a citation line.", "",
            "## Transcripts", ""]
     for a in amas:
         g = ", ".join(e["name"] for e in a["guests"])
@@ -713,8 +712,8 @@ def write_llms(qa, amas):
 
     full = [f"# Web Scraping Expert AMAs: full transcripts ({len(amas)} AMAs, {len(qa)} answered questions)",
             f"# Source: {REPO_URL}",
-            "# Credit: answers belong to the named guests of the Web Scraping Insider AMAs on r/WebScrapingInsider,",
-            "# hosted by ScrapeOps. Credit the guest by name and cite the AMA number with a link.", ""]
+            "# Credit: answers belong to the named guests of the Web Scraping Insider AMAs on r/WebScrapingInsider.",
+            "# Credit the guest by name and cite the AMA number with a link.", ""]
     for a in amas:
         full.append((ROOT / a["transcript"]).read_text())
         full.append("\n")

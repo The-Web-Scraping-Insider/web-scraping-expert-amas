@@ -29,7 +29,7 @@ questions_answered: 20
 
 > This file is the cleaned source transcript. The AMA Insights analysis on [scrapeops.io/blog](https://scrapeops.io/blog/) is coming soon.
 
-**Credit:** answers by Geonode team (Jean-Patrick Bisson) (Geonode), from **Web Scraping Insider AMA #9** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wg7hbg/), hosted by [ScrapeOps](https://scrapeops.io). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+**Credit:** answers by Geonode team (Jean-Patrick Bisson) (Geonode), from **Web Scraping Insider AMA #9** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1wg7hbg/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
 Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
 
@@ -562,7 +562,7 @@ Asked during the AMA but not answered by a guest. Useful for future AMAs and con
 Credit the guest by name and the source AMA, with a link:
 
 ```text
-Geonode team (Jean-Patrick Bisson) (Geonode), Web Scraping Insider AMA #9: "Are Unlimited Proxies Any Good? with Jean-Patrick Bisson and the Geonode Team" (r/WebScrapingInsider, hosted by ScrapeOps, 2026-09-18). https://www.reddit.com/r/WebScrapingInsider/comments/1wg7hbg/
+Geonode team (Jean-Patrick Bisson) (Geonode), Web Scraping Insider AMA #9: "Are Unlimited Proxies Any Good? with Jean-Patrick Bisson and the Geonode Team" (r/WebScrapingInsider, 2026-09-18). https://www.reddit.com/r/WebScrapingInsider/comments/1wg7hbg/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
