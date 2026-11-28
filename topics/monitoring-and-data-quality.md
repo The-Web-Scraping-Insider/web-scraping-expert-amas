@@ -16,7 +16,7 @@ Catching scrapers that silently return bad data, validation, alerts and maintena
 - [Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
 - [The State of Web Scraping 2026 with Pierluigi Vinciguerra](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/)
 
-35 answered questions across 12 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+39 answered questions across 13 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -55,3 +55,7 @@ Catching scrapers that silently return bad data, validation, alerts and maintena
 | [So from what you've seen at Data Boutique, what do technically capable scrapers most often misunderstand about selling data?](../amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md#q-19rh3675zwmld) | Pierluigi Vinciguerra (The Web Scraping Club / Data Boutique) | [#14](../amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md) |
 | [Do you see the same transition happening in web scraping today?](../amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md#q-19rh7ciltx3kw) | Pierluigi Vinciguerra (The Web Scraping Club / Data Boutique) | [#14](../amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md) |
 | [Across the teams and projects you see, where is AI delivering the biggest real improvement today?](../amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md#q-pi07yw5) | Pierluigi Vinciguerra (The Web Scraping Club / Data Boutique) | [#14](../amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md) |
+| [What has been harder so far, building a product people can rely on, or getting people to find it and give it a shot?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9bfaliftwh) | Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [So I do pricing and stock monitoring for an online store half my week goes on fixing a feed that broke overnight, a promo that changed or a…](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9mtk7qe5uo) | Dom Sakavickas (ScrapeBadger), Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [How do you price difficult targets when retries and proxy costs can vary a lot?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t4qvqidfx9g) | Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [How is your team dealing with scraping Google, considering the “poisoned” SERPs situation. What does it to differently to tackle the issue?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9ucvu1expg) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |

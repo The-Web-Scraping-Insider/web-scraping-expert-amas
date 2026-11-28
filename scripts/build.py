@@ -102,10 +102,10 @@ def plain(text: str) -> str:
 
 
 GREETING_RE = re.compile(
-    r"^(?:(?:hey|hi|hello|thanks|thank you|great|awesome|love|first|quick question|question)\b[^.?!\n]{0,80}[.!:,\n]\s*)+",
+    r"^(?:(?:hey|hi|hello|welcome|thanks|thank you|great|awesome|love|first|quick question|question)\b[^.?!\n]{0,80}[.!:,\n]\s*)+",
     re.I,
 )
-PREFIX_RE = re.compile(r"^(?:(?:questions? )?from (?:r/)?proxyengin\w*:?|few questions\W*-?|q\d*[:.)]|\d+[.)]|(?:so,? )?my (?:first |main |only |quick |last |other )?question (?:is|would be)[:,]?|question[:,]|ok(?:ay)?,?|so,)\s*", re.I)
+PREFIX_RE = re.compile(r"^(?:(?:questions? )?from (?:r/)?(?:proxyengin\w*|linkedin|x|twitter|discord):?|(?:i(?:'ve| have) got |i have )?(?:a )?(?:few|couple of|some) questions?\W*|(?:some questions? )?from my side\W*(?:a\)\s*)?|few questions\W*-?|q\d*[:.)]|\d+[.)]|(?:so,? )?my (?:first |main |only |quick |last |other )?question (?:is|would be)[:,]?|question[:,]|ok(?:ay)?,?|so,|well,|alright,?)\s*", re.I)
 
 
 VAGUE_RE = re.compile(r"\b(that|this|those|these|them|they|it|its|there|which|above)\b", re.I)
@@ -119,7 +119,8 @@ def _trunc(t: str, n: int) -> str:
 
 def make_title(text: str, fallback: str = "") -> str:
     t = re.sub(r"\b(?:for|to|@)\s+u/[\w-]+\s*[:,]?\s*", "", text, flags=re.I)
-    t = re.sub(r"\S*reddit\.com/\S*", "", t, flags=re.I)
+    t = re.sub(r"\S*(?:reddit\.com|linkedin\.com|lnkd\.in)/\S*", "", t, flags=re.I)
+    t = re.sub(r"^\s*(?:from linkedin\s*)?comment by [\w .-]+:\s*", "", t, flags=re.I)
     t = plain(t)
     t = PREFIX_RE.sub("", t)
     t = GREETING_RE.sub("", t).strip() or t
@@ -135,7 +136,7 @@ def make_title(text: str, fallback: str = "") -> str:
         q = q[:1].upper() + q[1:]
         title = _trunc(q, 140)
         # short follow-ups ("Is that a real moat?") need the sentence before them
-        if qi > 0 and (len(q) < 40 or (len(q) < 80 and VAGUE_RE.search(q))):
+        if qi > 0 and (len(q) < 40 or (len(q) < 80 and (VAGUE_RE.search(q) or re.match(r"(?:or|and|but)\b", q, re.I)))):
             prev = sentences[qi - 1]
             room = 150 - len(q) - 1
             title = (_trunc(prev, room) + " " + q) if room > 30 else title
@@ -421,6 +422,10 @@ def build():
                 title = make_title(q_text, "") or make_title(expert_msgs[0]["text"], "Question")
             title = ov.get("title") or title
             answer = "\n\n".join(m["text"] for m in expert_msgs)
+            # pleasantry-only threads ("Thanks, enjoying the answers" / "Thanks for joining!")
+            if q_text and "?" not in q_text and len(plain(q_text)) < 100 and len(plain(answer)) < 120 \
+                    and not ov.get("title"):
+                continue
             topics = ov.get("topics") or tag_topics(answer, q_text or thread_out[0]["text"])
             rec = {
                 "id": tid,

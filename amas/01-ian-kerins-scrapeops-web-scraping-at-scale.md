@@ -253,7 +253,7 @@ Two parts:
 <a id="q-oqtb0pf"></a>
 ## Your most successful scraping startup.
 
-*Topics: Scraping businesses, careers & the market, Akamai, DataDome, Kasada, Imperva & other anti-bots*
+*Topics: Scraping businesses, careers & the market*
 
 **Asker:**
 

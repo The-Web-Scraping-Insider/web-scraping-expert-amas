@@ -16,7 +16,7 @@ Avoiding versus solving CAPTCHAs, solver services, reCAPTCHA, hCaptcha and Turns
 - [Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
 - [The State of Web Scraping 2026 with Pierluigi Vinciguerra](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/)
 
-14 answered questions across 10 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+16 answered questions across 11 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -34,3 +34,5 @@ Avoiding versus solving CAPTCHAs, solver services, reCAPTCHA, hCaptcha and Turns
 | [Can a widely used solver develop its own detectable fingerprint?](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md#q-ph2a8d6) | Patrick van den Bosch (Hyper Solutions) | [#13](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md) |
 | [I have a workflow question 🙂 Like for a difficultt protected website, you can use an unblocker that returns the HTML, a managed browser, a…](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md#q-ph2rq87) | Patrick van den Bosch (Hyper Solutions) | [#13](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md) |
 | [Hope the AMA is treating you well we've had an explosion of scraping tools, browser apis, anti-bot solver apis, unlockers, more…](../amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md#q-19rh03r8sfqsh) | Pierluigi Vinciguerra (The Web Scraping Club / Data Boutique) | [#14](../amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md) |
+| [When a customer brings you a difficult site, how far does your usual setup get you before it becomes a site you have to support…](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t61m5nyzsx1) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [Or do you rely mostly on third party providers for now?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9w5kmcinfm) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |

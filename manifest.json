@@ -89,6 +89,12 @@
       "bytes": 51377,
       "source_last_modified": "2026-11-19T09:58:14.828Z",
       "ingested_at": "2026-11-27T14:33:57Z"
+    },
+    "17-dom-sakavickas-scrapebadger-scraping-api-business.json": {
+      "sha256": "58f4ef7f91e075ff1c3d3c4c0716918ece12df23cdd6fb28b1c38b8f4faeada2",
+      "bytes": 55668,
+      "source_last_modified": "2026-11-28T08:03:38.171Z",
+      "ingested_at": "2026-11-28T08:31:57Z"
     }
   },
   "note": "source_last_modified null = re-fetch on next weekly run (AMA 01 was written out from an inline tool result on first import). Raw exports live in private/raw/ (git-ignored)."

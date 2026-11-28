@@ -60,10 +60,10 @@ Community members are anonymised as *Asker* (the person who asked) or *Community
 19. [Is there a similar trap with browserless bypasses, where optimising too closely for one observed setup makes the solution brittle?](#q-ph26bkf)
 20. [Can a widely used solver develop its own detectable fingerprint?](#q-ph2a8d6)
 21. [How do you reverse JS VMs that has integrity checks?](#q-ph2nrdk)
-22. [Welcome to the AMA, !](#q-ph2nulf)
+22. [One thing I would personally love to hear about whenever you get to it: what has changed the most in the last year or so, and what do…](#q-ph2nulf)
 23. [I have a workflow question 🙂 Like for a difficultt protected website, you can use an unblocker that returns the HTML, a managed browser, a…](#q-ph2rq87)
 24. [Do you need to understand an entire anti-bot script to build a reliable solution, or is identifying a few critical parts often enough?](#q-ph2siiy)
-25. [Welcome to the WebScrapingInsider Patrick I have a shelf life question kinda. What does it actually look like for a bypass?](#q-ph2wevg)
+25. [What does it actually look like for a bypass?](#q-ph2wevg)
 26. [Is it mainly success rate and response codes, or things like session lifetime, how many requests a cookie survives, latency, challenge…](#q-ph2xlwt)
 27. [How do you decide on which key, values in headers to keep, if we aren't using a browser user agent should we omit some keys, is it decided…](#q-ph2xvoj)
 28. [DataDome, because of their flow detection, explained in another reply.](#q-ph2y4qr)
@@ -684,7 +684,7 @@ We rarely do dynamic analysis. Dynamic analysis for VMs is mostly black box test
 ---
 
 <a id="q-ph2nulf"></a>
-## Welcome to the AMA, !
+## One thing I would personally love to hear about whenever you get to it: what has changed the most in the last year or so, and what do…
 
 *Topics: Akamai, DataDome, Kasada, Imperva & other anti-bots*
 
@@ -774,7 +774,7 @@ To get something working, a few critical parts are often enough. To get somethin
 ---
 
 <a id="q-ph2wevg"></a>
-## Welcome to the WebScrapingInsider Patrick I have a shelf life question kinda. What does it actually look like for a bypass?
+## What does it actually look like for a bypass?
 
 *Topics: Akamai, DataDome, Kasada, Imperva & other anti-bots*
 

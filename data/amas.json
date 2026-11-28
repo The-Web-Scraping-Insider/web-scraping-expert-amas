@@ -185,7 +185,8 @@
       "captchas",
       "ai-agents-and-llms",
       "scaling-and-infrastructure",
-      "monitoring-and-data-quality"
+      "monitoring-and-data-quality",
+      "scraping-business-and-careers"
     ]
   },
   {
@@ -446,7 +447,8 @@
       "stealth-and-headless-browsers",
       "ai-agents-and-llms",
       "scaling-and-infrastructure",
-      "monitoring-and-data-quality"
+      "monitoring-and-data-quality",
+      "scraping-business-and-careers"
     ]
   },
   {
@@ -531,7 +533,8 @@
       "scaling-and-infrastructure",
       "monitoring-and-data-quality",
       "legal-and-compliance",
-      "mobile-apps-and-hidden-apis"
+      "mobile-apps-and-hidden-apis",
+      "scraping-business-and-careers"
     ]
   },
   {
@@ -735,6 +738,53 @@
       "ai-agents-and-llms",
       "scaling-and-infrastructure",
       "legal-and-compliance",
+      "scraping-business-and-careers"
+    ]
+  },
+  {
+    "number": 17,
+    "slug": "17-dom-sakavickas-scrapebadger-scraping-api-business",
+    "title": "Why Build Another Web Scraping API? with Dom Sakavickas and Casper of ScrapeBadger",
+    "subject": "Building and growing a web scraping API in a crowded market, first customers and API economics",
+    "date": "2026-11-27",
+    "guests": [
+      {
+        "reddit": "scrapebadger",
+        "name": "Dom Sakavickas",
+        "company": "ScrapeBadger",
+        "role": "Co-Founder"
+      },
+      {
+        "reddit": "Vel-Tas-Pats",
+        "name": "Casper",
+        "company": "ScrapeBadger",
+        "role": "Co-Founder"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1y3gh1m/",
+    "reddit_title": "Why Build Another Web Scraping API? | AMA with Dom Sakavickas, Co-Founder of ScrapeBadger",
+    "article": null,
+    "transcript": "amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md",
+    "questions_answered": 21,
+    "questions_unanswered": 1,
+    "unanswered": [
+      {
+        "id": "17-19t2h4vv8x4wy",
+        "title": "View in your timezone: [This Friday, November 27, at 3:00 PM UTC][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1y3gh1m/comment/19t2h4vv8x4wy/",
+        "score": 2
+      }
+    ],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "anti-bot-systems",
+      "fingerprinting-tls-http2",
+      "stealth-and-headless-browsers",
+      "captchas",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "monitoring-and-data-quality",
       "scraping-business-and-careers"
     ]
   }
