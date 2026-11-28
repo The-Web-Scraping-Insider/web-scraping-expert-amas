@@ -18,6 +18,7 @@ topics:
 - ai-agents-and-llms
 - scaling-and-infrastructure
 - monitoring-and-data-quality
+- scraping-business-and-careers
 questions_answered: 20
 ---
 
@@ -25,7 +26,7 @@ questions_answered: 20
 
 **Guests:** Geonode team (Jean-Patrick Bisson) (CEO/Founder and team, Geonode)  
 **Date:** 2026-09-18 · **Source:** [r/WebScrapingInsider thread](https://www.reddit.com/r/WebScrapingInsider/comments/1wg7hbg/)  
-**Topics:** [Choosing & benchmarking proxy providers](../topics/proxy-providers-and-benchmarking.md), [Residential, ISP & mobile proxies](../topics/residential-and-mobile-proxies.md), [Cloudflare](../topics/cloudflare.md), [TLS, HTTP/2 & browser fingerprinting](../topics/fingerprinting-tls-http2.md), [Stealth & headless browsers](../topics/stealth-and-headless-browsers.md), [AI agents, LLMs & AI-powered scraping](../topics/ai-agents-and-llms.md), [Scaling & infrastructure](../topics/scaling-and-infrastructure.md), [Monitoring, maintenance & data quality](../topics/monitoring-and-data-quality.md)
+**Topics:** [Choosing & benchmarking proxy providers](../topics/proxy-providers-and-benchmarking.md), [Residential, ISP & mobile proxies](../topics/residential-and-mobile-proxies.md), [Cloudflare](../topics/cloudflare.md), [TLS, HTTP/2 & browser fingerprinting](../topics/fingerprinting-tls-http2.md), [Stealth & headless browsers](../topics/stealth-and-headless-browsers.md), [AI agents, LLMs & AI-powered scraping](../topics/ai-agents-and-llms.md), [Scaling & infrastructure](../topics/scaling-and-infrastructure.md), [Monitoring, maintenance & data quality](../topics/monitoring-and-data-quality.md), [Scraping businesses, careers & the market](../topics/scraping-business-and-careers.md)
 
 > This file is the cleaned source transcript. The AMA Insights analysis on [scrapeops.io/blog](https://scrapeops.io/blog/) is coming soon.
 
@@ -48,7 +49,7 @@ Community members are anonymised as *Asker* (the person who asked) or *Community
 11. [Does your Scraper API alert on missing fields and completeness, or only on failed requests?](#q-paixo4b)
 12. [For someone still learning, is there real value in practicing against harder, anti-bot-protected targets with residential proxies, or is…](#q-paj2bxa)
 13. [The limits come from what a machine can actually hold, we measure how many concurrent browser sessions a node can carry before latency…](#q-paj31r4)
-14. [From Linkedin Comment by QuanticData: lnkd.in/p/gxKfDnnE what exactly does the meter count?](#q-paj3n3g)
+14. [What exactly does the meter count?](#q-paj3n3g)
 15. [Is there any version of this that's worth it for someone like me, or is this really a tool for people scraping thousands of pages?](#q-paj457j)
 16. [Mainly for residential on Datadome-fronted targets, are you doing anything at the TLS/HTTP2 fingerprint layer, or is it pure IP rotation…](#q-paj5pix)
 17. [What tools have you guys quietly added to your workflow over the last year?](#q-paj6sv7)
@@ -258,7 +259,7 @@ The number we actually watch isn't utilisation, it's whether anything is waiting
 <a id="q-paip0st"></a>
 ## Realistic on your Scraper API without a developer babysitting it, or is this honestly a "hire an engineer" tool?
 
-*Topics: Scaling & infrastructure*
+*Topics: Scraping businesses, careers & the market, Scaling & infrastructure*
 
 **Asker:**
 
@@ -368,7 +369,7 @@ No index and no cache, every request is fetched live when you ask for it.
 ---
 
 <a id="q-paj3n3g"></a>
-## From Linkedin Comment by QuanticData: lnkd.in/p/gxKfDnnE what exactly does the meter count?
+## What exactly does the meter count?
 
 *Topics: TLS, HTTP/2 & browser fingerprinting*
 

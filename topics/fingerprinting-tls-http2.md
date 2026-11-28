@@ -15,7 +15,7 @@ JA3/JA4, HTTP/2 and HTTP/3 fingerprints, header order, and keeping every layer c
 - [Bypassing Anti-Bot Systems with Ibrahim El Khalil Mlata, Anti-Bot Reverse Engineer](https://scrapeops.io/blog/why-diagnosis-beats-more-stealth/)
 - [Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
 
-64 answered questions across 10 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+65 answered questions across 11 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -55,7 +55,7 @@ JA3/JA4, HTTP/2 and HTTP/3 fingerprints, header order, and keeping every layer c
 | [Is there a good breakdown anywhere of how Cloudflare scores a request?](../amas/06-saksham-solanki-httpcloak-browser-fingerprints.md#q-p66ajpv) | Ian Kerins (ScrapeOps, host), Saksham Solanki (httpcloak) | [#6](../amas/06-saksham-solanki-httpcloak-browser-fingerprints.md) |
 | [When should someone use a tool like HttpCloak instead of Playwright or a real browser?](../amas/06-saksham-solanki-httpcloak-browser-fingerprints.md#q-p66gi8d) | Saksham Solanki (httpcloak) | [#6](../amas/06-saksham-solanki-httpcloak-browser-fingerprints.md) |
 | [What is the most reliable way for a team to determine which proxy provider is actually the best fit for its specific scraping needs?](../amas/08-ian-kerins-scrapeops-proxy-providers.md#q-p8s5t6d) | Ian Kerins (ScrapeOps) | [#8](../amas/08-ian-kerins-scrapeops-proxy-providers.md) |
-| [From Linkedin Comment by QuanticData: lnkd.in/p/gxKfDnnE what exactly does the meter count?](../amas/09-jean-patrick-bisson-geonode-unlimited-proxies.md#q-paj3n3g) | Geonode team (Jean-Patrick Bisson) (Geonode) | [#9](../amas/09-jean-patrick-bisson-geonode-unlimited-proxies.md) |
+| [What exactly does the meter count?](../amas/09-jean-patrick-bisson-geonode-unlimited-proxies.md#q-paj3n3g) | Geonode team (Jean-Patrick Bisson) (Geonode) | [#9](../amas/09-jean-patrick-bisson-geonode-unlimited-proxies.md) |
 | [Mainly for residential on Datadome-fronted targets, are you doing anything at the TLS/HTTP2 fingerprint layer, or is it pure IP rotation…](../amas/09-jean-patrick-bisson-geonode-unlimited-proxies.md#q-paj5pix) | Geonode team (Jean-Patrick Bisson) (Geonode) | [#9](../amas/09-jean-patrick-bisson-geonode-unlimited-proxies.md) |
 | [What tools have you guys quietly added to your workflow over the last year?](../amas/09-jean-patrick-bisson-geonode-unlimited-proxies.md#q-paj6sv7) | Geonode team (Jean-Patrick Bisson) (Geonode) | [#9](../amas/09-jean-patrick-bisson-geonode-unlimited-proxies.md) |
 | [When you are working with one website, it's easy to treat every request as its own little experiment: try a proxy, change a… But at your scale?](../amas/10-batuhan-ozyon-scrapedo-anti-bots-at-scale.md#q-pbb79lq) | Batuhan Özyön (Scrape.do) | [#10](../amas/10-batuhan-ozyon-scrapedo-anti-bots-at-scale.md) |
@@ -83,3 +83,4 @@ JA3/JA4, HTTP/2 and HTTP/3 fingerprints, header order, and keeping every layer c
 | [Can a widely used solver develop its own detectable fingerprint?](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md#q-ph2a8d6) | Patrick van den Bosch (Hyper Solutions) | [#13](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md) |
 | [Do you need to understand an entire anti-bot script to build a reliable solution, or is identifying a few critical parts often enough?](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md#q-ph2siiy) | Patrick van den Bosch (Hyper Solutions) | [#13](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md) |
 | [DataDome, because of their flow detection, explained in another reply.](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md#q-ph2y4qr) | Patrick van den Bosch (Hyper Solutions) | [#13](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md) |
+| [What is the rough split between requests you can handle with plain HTTP and a datacenter proxy, requests that need residential proxies, and…](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t4m5u7pwffo) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |

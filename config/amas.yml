@@ -156,3 +156,13 @@ amas:
     experts:
       - {reddit: codeninja23, name: Jason Grad, company: Massive, role: Co-Founder & CEO}
     article: https://scrapeops.io/blog/where-residential-proxies-really-come-from/
+
+  - number: 17
+    file: 17-dom-sakavickas-scrapebadger-scraping-api-business.json
+    slug: 17-dom-sakavickas-scrapebadger-scraping-api-business
+    title: Why Build Another Web Scraping API? with Dom Sakavickas and Casper of ScrapeBadger
+    subject: Building and growing a web scraping API in a crowded market, first customers and API economics
+    experts:
+      - {reddit: scrapebadger, name: Dom Sakavickas, company: ScrapeBadger, role: Co-Founder}
+      - {reddit: Vel-Tas-Pats, name: Casper, company: ScrapeBadger, role: Co-Founder}
+    article: ""

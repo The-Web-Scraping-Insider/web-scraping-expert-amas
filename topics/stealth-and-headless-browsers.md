@@ -18,7 +18,7 @@ Playwright, Puppeteer, patched Chromium, CDP detection and when you really need 
 - [Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
 - [The State of Web Scraping 2026 with Pierluigi Vinciguerra](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/)
 
-40 answered questions across 13 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+45 answered questions across 14 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -62,3 +62,8 @@ Playwright, Puppeteer, patched Chromium, CDP detection and when you really need 
 | [A lot of scraping techniques are treated as routine engineering decisions: Rotating IPs or using residential proxies Changing browser…](../amas/12-eric-goldman-web-scraping-law.md#q-pese1px) | Eric Goldman (Santa Clara University School of Law) | [#12](../amas/12-eric-goldman-web-scraping-law.md) |
 | [I live in browsers all day, so: if these systems are checking whether you're running a legitimate browser, how can you satisfy those checks…](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md#q-pgx3tcb) | Patrick van den Bosch (Hyper Solutions) | [#13](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md) |
 | [Looking 2-3 years ahead, what do you think will change most about how web data is collected and delivered?](../amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md#q-pi0j2ms) | Pierluigi Vinciguerra (The Web Scraping Club / Data Boutique) | [#14](../amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md) |
+| [What's the monthly request volume where maintaining an in-house headless browser fleet actually becomes cheaper than paying a managed API…](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t2kavqd5tsx) | Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [How much experience did you have running scrapers and proxy infrastructure in production before starting ScrapeBadger??](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t2vbqpyvt43) | Casper (ScrapeBadger), Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [So I was messing with a headless browser the other week (hobby project) and hmm, how much of your work is actually managing browser…](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9uy9om30gw) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [How are you running browsers in production?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9vrtkcpzc2) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [Did you try a few setups before settling on one?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9y3qqw36eb) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |

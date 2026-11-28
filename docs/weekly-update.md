@@ -36,20 +36,28 @@ Claude desktop app. The task needs this repo cloned locally and git push access.
    python3 scripts/website_brief.py --since origin/main
    ```
 
-4. **Review the diff.** Check new transcripts read well (titles, who said what).
+4. **Run the safety checks** (fidelity, privacy, credits); fix anything that fails:
+
+   ```bash
+   python3 scripts/verify.py
+   ```
+
+5. **Review the diff.** Check new transcripts read well (titles, who said what).
    Fix bad titles or topics in `config/overrides.yml` and rebuild.
 
-5. **Open a pull request**, never push to `main`:
+6. **Open a pull request**, never push to `main`:
 
    ```bash
    git checkout -b weekly/$(date +%Y-%m-%d)
    git add -A && git commit -m "Weekly AMA update $(date +%Y-%m-%d)"
    git push -u origin HEAD
-   gh pr create --fill --body-file build/website-brief.md
+   gh pr create --title "Weekly AMA update $(date +%Y-%m-%d)" --body "<what changed>"
    ```
 
-   The PR description is the website brief: which scrapeops.io pages could use
-   new expert quotes. Someone on the team decides what goes live.
+   The PR description is a plain summary of what changed (new AMAs, thread
+   counts). The repo is public, so **never put `build/website-brief.md` in the PR**:
+   send the brief to the team privately (it lists which scrapeops.io pages could
+   use new expert quotes). Someone on the team decides what goes live.
 
 Also check whether any `article:` in `config/amas.yml` is still empty but now
 published on <https://scrapeops.io/blog/>, and fill it in.
@@ -62,8 +70,8 @@ Use this as the prompt for the weekly scheduled task in Claude desktop
 > Update the web-scraping-expert-amas repo at `~/dev/scrapeops/web-scraping-insider/web-scraping-expert-amas`
 > following `docs/weekly-update.md`. Start from an up-to-date `main` (`git checkout main && git pull`).
 > Use the scrapeops-marketing MCP tools `list_amas` and `get_ama` to fetch new or changed AMAs,
-> ingest them, rebuild, review the new transcripts, and open a pull request whose body is
-> `build/website-brief.md`. If nothing changed, stop without creating a branch. If a new AMA
+> ingest them, rebuild, review the new transcripts, and open a pull request with a short
+> summary of what changed (do not put the website brief in the PR; the repo is public). If nothing changed, stop without creating a branch. If a new AMA
 > needs a `config/amas.yml` entry, add it from the AMA post (guest names and Reddit usernames
 > are in the post body). Finish with a two-line summary: what was added, and the PR link.
 

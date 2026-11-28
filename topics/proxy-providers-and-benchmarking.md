@@ -18,7 +18,7 @@ How to compare proxy providers and scraping APIs, pricing models, and what to me
 - [Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
 - [Where Do Residential Proxies Come From? with Jason Grad of Massive](https://scrapeops.io/blog/where-residential-proxies-really-come-from/)
 
-51 answered questions across 13 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+54 answered questions across 14 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -73,3 +73,6 @@ How to compare proxy providers and scraping APIs, pricing models, and what to me
 | [Did the industry actually change how it sources ips or did the marketing just move on?](../amas/15-jason-grad-massive-residential-proxies.md#q-19rtihk5nfggz) | Jason Grad (Massive) | [#15](../amas/15-jason-grad-massive-residential-proxies.md) |
 | [To kick things off, I'd love to start with a quick one from me: How did you end up building a residential network?](../amas/15-jason-grad-massive-residential-proxies.md#q-19rty7prpnnkw) | Jason Grad (Massive) | [#15](../amas/15-jason-grad-massive-residential-proxies.md) |
 | [If a partner app gets suspended or terminated, as you described, what happens to the exits it was supplying?](../amas/15-jason-grad-massive-residential-proxies.md#q-19ru1xg7j23ac) | Jason Grad (Massive) | [#15](../amas/15-jason-grad-massive-residential-proxies.md) |
+| [When a customer brings you a difficult site, how far does your usual setup get you before it becomes a site you have to support…](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t61m5nyzsx1) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [Which proxy providers have you had the best experience with in production? Is there a clear winner for datacenter or residential?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t7q0ktmxd7l) | Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [Curious how you price failed requests vs retries, credits burning on empty 200 responses always stings most](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9wg6yqi4v7) | Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |

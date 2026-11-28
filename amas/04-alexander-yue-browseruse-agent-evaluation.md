@@ -23,6 +23,7 @@ topics:
 - ai-agents-and-llms
 - scaling-and-infrastructure
 - monitoring-and-data-quality
+- scraping-business-and-careers
 questions_answered: 28
 ---
 
@@ -30,7 +31,7 @@ questions_answered: 28
 
 **Guests:** Alexander Yue (Evals, Browser Use), Reagan Hsu (Founding Engineer, Browser Use)  
 **Date:** 2026-08-04 · **Source:** [r/WebScrapingInsider thread](https://www.reddit.com/r/WebScrapingInsider/comments/1vcuosp/)  
-**Topics:** [Choosing & benchmarking proxy providers](../topics/proxy-providers-and-benchmarking.md), [Residential, ISP & mobile proxies](../topics/residential-and-mobile-proxies.md), [Akamai, DataDome, Kasada, Imperva & other anti-bots](../topics/anti-bot-systems.md), [TLS, HTTP/2 & browser fingerprinting](../topics/fingerprinting-tls-http2.md), [Stealth & headless browsers](../topics/stealth-and-headless-browsers.md), [CAPTCHAs](../topics/captchas.md), [AI agents, LLMs & AI-powered scraping](../topics/ai-agents-and-llms.md), [Scaling & infrastructure](../topics/scaling-and-infrastructure.md), [Monitoring, maintenance & data quality](../topics/monitoring-and-data-quality.md)
+**Topics:** [Choosing & benchmarking proxy providers](../topics/proxy-providers-and-benchmarking.md), [Residential, ISP & mobile proxies](../topics/residential-and-mobile-proxies.md), [Akamai, DataDome, Kasada, Imperva & other anti-bots](../topics/anti-bot-systems.md), [TLS, HTTP/2 & browser fingerprinting](../topics/fingerprinting-tls-http2.md), [Stealth & headless browsers](../topics/stealth-and-headless-browsers.md), [CAPTCHAs](../topics/captchas.md), [AI agents, LLMs & AI-powered scraping](../topics/ai-agents-and-llms.md), [Scaling & infrastructure](../topics/scaling-and-infrastructure.md), [Monitoring, maintenance & data quality](../topics/monitoring-and-data-quality.md), [Scraping businesses, careers & the market](../topics/scraping-business-and-careers.md)
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/browser-agents-knowing-when-they-succeeded/). This file is the cleaned source transcript.
 
@@ -55,7 +56,7 @@ Community members are anonymised as *Asker* (the person who asked) or *Community
 13. [Are browser agents more limited by the models themselves, or by browser infrastructure?](#q-p1zgqzm)
 14. [Hola, When looking for benchmarks, which benchmark is currently the most representative of real-world browser tasks?](#q-p1zhoqa)
 15. [Guys, how do you think the competition between browser agents + scrapers versus websites + anti-bots will emerge?](#q-p1zj0no)
-16. [Some questions from my side- a) Any advice to someone launching an open source project?](#q-p1zk0kn)
+16. [Any advice to someone launching an open source project?](#q-p1zk0kn)
 17. [If you were to compare the various browser agent platforms, how would you rate them?](#q-p1zl02w)
 18. [With Browser Use, Is there a specific pull request or some kind of contribution from the community?](#q-p1zl3hl)
 19. [If someone (both beginner or advance) wants to contribute tomorrow. Where would you recommend them to start with your repo?](#q-p1zlfyt)
@@ -65,7 +66,7 @@ Community members are anonymised as *Asker* (the person who asked) or *Community
 23. [Contributing to the topic With NetNut and Bright Data both getting called out for botnet-sourced IPs this year, how do you source your…](#q-p1zokv8)
 24. [Do you still see much demand for structured scraping or has almost everything shifted to LLM-based extraction?](#q-p1zomwa)
 25. [From Proxy Enginnering: List your top 5 or less, depending on how many you've made… How does the productivity increased while using these automations?](#q-p1zoq1e)
-26. [Welcome to r/WebScrapingInsider, Alex and team! Which customer use case surprised you the most?](#q-p1zv8vx)
+26. [Which customer use case surprised you the most?](#q-p1zv8vx)
 27. [One my friend told me you guys are moving to RUST, is it true?](#q-p1zwitt)
 28. [How is computer use in the ChatGPT desktop app so much better than browser-use?](#q-p2129aw)
 
@@ -442,7 +443,7 @@ I hear CMU has a new one coming soon based on real user data...
 <a id="q-p1zj0no"></a>
 ## Guys, how do you think the competition between browser agents + scrapers versus websites + anti-bots will emerge?
 
-*Topics: Akamai, DataDome, Kasada, Imperva & other anti-bots, AI agents, LLMs & AI-powered scraping*
+*Topics: Akamai, DataDome, Kasada, Imperva & other anti-bots, AI agents, LLMs & AI-powered scraping, Scraping businesses, careers & the market*
 
 **Asker:**
 
@@ -457,7 +458,7 @@ Well the anti-bots have a LOT of obvious signals they could be looking for but d
 ---
 
 <a id="q-p1zk0kn"></a>
-## Some questions from my side- a) Any advice to someone launching an open source project?
+## Any advice to someone launching an open source project?
 
 *Topics: AI agents, LLMs & AI-powered scraping*
 
@@ -720,7 +721,7 @@ We love our internal slack bot with automations:
 ---
 
 <a id="q-p1zv8vx"></a>
-## Welcome to r/WebScrapingInsider, Alex and team! Which customer use case surprised you the most?
+## Which customer use case surprised you the most?
 
 *Topics: AI agents, LLMs & AI-powered scraping*
 

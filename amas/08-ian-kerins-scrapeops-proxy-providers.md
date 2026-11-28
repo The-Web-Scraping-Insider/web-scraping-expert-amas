@@ -307,7 +307,7 @@ We’re also experimenting with a few free tools and connectors of our own to ma
 <a id="q-p8xjk4p"></a>
 ## Have you found much difference between the big well-known providers and the smaller ones?
 
-*Topics: Legal & compliance, Scaling & infrastructure*
+*Topics: Legal & compliance, Scraping businesses, careers & the market, Scaling & infrastructure*
 
 **Asker:**
 

@@ -17,7 +17,7 @@ Where residential IPs come from, pool quality, sticky sessions, ISP and mobile p
 - [Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
 - [Where Do Residential Proxies Come From? with Jason Grad of Massive](https://scrapeops.io/blog/where-residential-proxies-really-come-from/)
 
-46 answered questions across 13 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+49 answered questions across 14 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -67,3 +67,6 @@ Where residential IPs come from, pool quality, sticky sessions, ISP and mobile p
 | [Massive lets you pick a device type (mobile, common or tv), so what does the pool actually look like?](../amas/15-jason-grad-massive-residential-proxies.md#q-19roelgdq5yjk) | Jason Grad (Massive) | [#15](../amas/15-jason-grad-massive-residential-proxies.md) |
 | [Can you give one concrete job where an ISP proxy is clearly better than residential, and one where targeting by ASN fixed a real problem?](../amas/15-jason-grad-massive-residential-proxies.md#q-19rork82rzoyq) | Jason Grad (Massive) | [#15](../amas/15-jason-grad-massive-residential-proxies.md) |
 | [How do you choose which exit serves my request, and what stops a node from being used too heavily, or by two customers on the same target?](../amas/15-jason-grad-massive-residential-proxies.md#q-19rq97hjrmrl1) | Jason Grad (Massive) | [#15](../amas/15-jason-grad-massive-residential-proxies.md) |
+| [When a customer brings you a difficult site, how far does your usual setup get you before it becomes a site you have to support…](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t61m5nyzsx1) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [Which proxy providers have you had the best experience with in production? Is there a clear winner for datacenter or residential?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t7q0ktmxd7l) | Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [What is the rough split between requests you can handle with plain HTTP and a datacenter proxy, requests that need residential proxies, and…](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t4m5u7pwffo) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |

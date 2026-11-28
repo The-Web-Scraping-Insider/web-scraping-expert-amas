@@ -18,7 +18,7 @@ Running scrapers at millions to billions of pages, concurrency, retries, queues 
 - [The State of Web Scraping 2026 with Pierluigi Vinciguerra](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/)
 - [Where Do Residential Proxies Come From? with Jason Grad of Massive](https://scrapeops.io/blog/where-residential-proxies-really-come-from/)
 
-43 answered questions across 14 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+46 answered questions across 15 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -65,3 +65,6 @@ Running scrapers at millions to billions of pages, concurrency, retries, queues 
 | [Do you see the same transition happening in web scraping today?](../amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md#q-19rh7ciltx3kw) | Pierluigi Vinciguerra (The Web Scraping Club / Data Boutique) | [#14](../amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md) |
 | [So, there are hundreds of proxy brands. How many genuinely independent supply networks sit underneath them?](../amas/15-jason-grad-massive-residential-proxies.md#q-19rtsggs7nn6r) | Jason Grad (Massive) | [#15](../amas/15-jason-grad-massive-residential-proxies.md) |
 | [Every vendor deck we get now says "infrastructure for AI agents". What has actually changed underneath that positioning?](../amas/15-jason-grad-massive-residential-proxies.md#q-19rtvk4ywcnxc) | Jason Grad (Massive) | [#15](../amas/15-jason-grad-massive-residential-proxies.md) |
+| [How much experience did you have running scrapers and proxy infrastructure in production before starting ScrapeBadger??](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t2vbqpyvt43) | Casper (ScrapeBadger), Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [How do you price difficult targets when retries and proxy costs can vary a lot?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t4qvqidfx9g) | Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [Curious how you price failed requests vs retries, credits burning on empty 200 responses always stings most](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9wg6yqi4v7) | Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |

@@ -41,6 +41,7 @@ topics:
 - monitoring-and-data-quality
 - legal-and-compliance
 - mobile-apps-and-hidden-apis
+- scraping-business-and-careers
 questions_answered: 29
 ---
 
@@ -48,7 +49,7 @@ questions_answered: 29
 
 **Guests:** Batuhan Özyön (Founder, Scrape.do), Scrape.do team (Scrape.do), Mert B. (Lead Software Engineer, Scrape.do), Raif Tekin (R&D Engineer, Scrape.do), Muhammet Derviş Aygan (R&D Engineer, Scrape.do), Selman Gokce (Head of Marketing, Scrape.do)  
 **Date:** 2026-09-22 · **Source:** [r/WebScrapingInsider thread](https://www.reddit.com/r/WebScrapingInsider/comments/1wm6hz9/)  
-**Topics:** [Choosing & benchmarking proxy providers](../topics/proxy-providers-and-benchmarking.md), [Residential, ISP & mobile proxies](../topics/residential-and-mobile-proxies.md), [Cloudflare](../topics/cloudflare.md), [Akamai, DataDome, Kasada, Imperva & other anti-bots](../topics/anti-bot-systems.md), [TLS, HTTP/2 & browser fingerprinting](../topics/fingerprinting-tls-http2.md), [Stealth & headless browsers](../topics/stealth-and-headless-browsers.md), [CAPTCHAs](../topics/captchas.md), [AI agents, LLMs & AI-powered scraping](../topics/ai-agents-and-llms.md), [Scaling & infrastructure](../topics/scaling-and-infrastructure.md), [Monitoring, maintenance & data quality](../topics/monitoring-and-data-quality.md), [Legal & compliance](../topics/legal-and-compliance.md), [Mobile apps & hidden APIs](../topics/mobile-apps-and-hidden-apis.md)
+**Topics:** [Choosing & benchmarking proxy providers](../topics/proxy-providers-and-benchmarking.md), [Residential, ISP & mobile proxies](../topics/residential-and-mobile-proxies.md), [Cloudflare](../topics/cloudflare.md), [Akamai, DataDome, Kasada, Imperva & other anti-bots](../topics/anti-bot-systems.md), [TLS, HTTP/2 & browser fingerprinting](../topics/fingerprinting-tls-http2.md), [Stealth & headless browsers](../topics/stealth-and-headless-browsers.md), [CAPTCHAs](../topics/captchas.md), [AI agents, LLMs & AI-powered scraping](../topics/ai-agents-and-llms.md), [Scaling & infrastructure](../topics/scaling-and-infrastructure.md), [Monitoring, maintenance & data quality](../topics/monitoring-and-data-quality.md), [Legal & compliance](../topics/legal-and-compliance.md), [Mobile apps & hidden APIs](../topics/mobile-apps-and-hidden-apis.md), [Scraping businesses, careers & the market](../topics/scraping-business-and-careers.md)
 
 > 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/inside-web-scraping-api-10-billion-pages-a-month/). This file is the cleaned source transcript.
 
@@ -92,6 +93,8 @@ Community members are anonymised as *Asker* (the person who asked) or *Community
 
 <a id="q-pbc32yu"></a>
 ## What is your approach to new google updates related to SERP?
+
+*Topics: Scraping businesses, careers & the market*
 
 **Asker:**
 
@@ -392,7 +395,7 @@ At a small scale, scraping is mostly a technical problem. At our scale, it becom
 <a id="q-pbifjx0"></a>
 ## For a non-engineering marketing-ops person, is feeding that into automated client rank/SERP reporting realistic without a developer owning…
 
-*Topics: Monitoring, maintenance & data quality, AI agents, LLMs & AI-powered scraping*
+*Topics: Scraping businesses, careers & the market, Monitoring, maintenance & data quality, AI agents, LLMs & AI-powered scraping*
 
 **Asker:**
 

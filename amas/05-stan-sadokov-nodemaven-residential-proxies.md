@@ -246,7 +246,7 @@ Where we beat them is IP quality per gigabyte, because our filtering runs live a
 <a id="q-p4s6z07"></a>
 ## To kick things off, I’d like to give you some space to introduce yourself and NodeMaven in your own words: What led you to start NodeMaven…
 
-*Topics: Residential, ISP & mobile proxies, Choosing & benchmarking proxy providers*
+*Topics: Residential, ISP & mobile proxies, Choosing & benchmarking proxy providers, Scraping businesses, careers & the market*
 
 **Ian Kerins (ScrapeOps, host)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/comment/p4s6z07/)
 
@@ -553,7 +553,7 @@ we pull from several reputation sources instead of one, because each has its own
 <a id="q-p4ruvj8"></a>
 ## (Question removed) The nocode point applies here too, because when a provider gets worse you rarely see "proxy failure" in your logs, you see weird downstream…
 
-*Topics: Choosing & benchmarking proxy providers*
+*Topics: Scraping businesses, careers & the market, Choosing & benchmarking proxy providers*
 
 **Community member:**
 
@@ -786,7 +786,7 @@ the other assumption that shifted is what people are actually anxious about. it 
 <a id="q-p4seahd"></a>
 ## What are your top favs Open-Source repos, general tools, chrome plugins that you use regularly?
 
-*Topics: AI agents, LLMs & AI-powered scraping*
+*Topics: AI agents, LLMs & AI-powered scraping, Scraping businesses, careers & the market*
 
 **Asker:**
 

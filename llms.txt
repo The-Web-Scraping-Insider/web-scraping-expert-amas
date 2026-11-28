@@ -1,6 +1,6 @@
 # Web Scraping Expert AMAs
 
-> Cleaned transcripts of 15 expert AMAs from r/WebScrapingInsider (hosted by ScrapeOps): 344 answered questions on proxy providers, residential proxies, Cloudflare and other anti-bot systems, TLS/browser fingerprinting, stealth browsers, AI browser agents, scraping at scale and web scraping law. Expert answers are attributed by name; analysis of each AMA is published on scrapeops.io/blog.
+> Cleaned transcripts of 16 expert AMAs from r/WebScrapingInsider (hosted by ScrapeOps): 365 answered questions on proxy providers, residential proxies, Cloudflare and other anti-bot systems, TLS/browser fingerprinting, stealth browsers, AI browser agents, scraping at scale and web scraping law. Expert answers are attributed by name; analysis of each AMA is published on scrapeops.io/blog.
 
 Each transcript has a question per `##` heading, followed by the named expert answer(s) and a link to the original Reddit comment. Community askers are anonymised.
 
@@ -23,6 +23,7 @@ When citing an answer, credit the guest by name and company and the source, e.g.
 - [AMA #13: Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md): Patrick van den Bosch. The four anti-bot vendors that stop scrapers, and how bypass APIs handle them
 - [AMA #14: The State of Web Scraping 2026 with Pierluigi Vinciguerra](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md): Pierluigi Vinciguerra. Where web scraping stands in 2026, from The Web Scraping Club and Data Boutique
 - [AMA #15: Where Do Residential Proxies Come From? with Jason Grad of Massive](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/15-jason-grad-massive-residential-proxies.md): Jason Grad. The supply side of residential proxies, IP sourcing and consent
+- [AMA #17: Why Build Another Web Scraping API? with Dom Sakavickas and Casper of ScrapeBadger](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md): Dom Sakavickas, Casper. Building and growing a web scraping API in a crowded market, first customers and API economics
 
 ## Analysis (scrapeops.io)
 

@@ -80,6 +80,8 @@ Then, we monitor those apps and suspend or terminate if they violate our policie
 <a id="q-19rs0nd0c5pgh"></a>
 ## Marketing makes all of it sound easy, so where does it actually hurt?
 
+*Topics: Scraping businesses, careers & the market*
+
 **Asker:**
 
 Marketing makes all of it sound easy, so where does it actually hurt? If you strip the marketing away, what is genuinely hard to build in your business?
@@ -107,7 +109,7 @@ It's true a competitor can approach one of our partners, which is why we do not 
 <a id="q-19rtihk5nfggz"></a>
 ## Did the industry actually change how it sources ips or did the marketing just move on?
 
-*Topics: Choosing & benchmarking proxy providers, Legal & compliance*
+*Topics: Scraping businesses, careers & the market, Choosing & benchmarking proxy providers, Legal & compliance*
 
 **Asker:**
 
@@ -172,7 +174,7 @@ We also created the consent and FAQ pages for our end users to help educate them
 <a id="q-19rtrckmlapep"></a>
 ## What genuinely has to stay confidential in residential proxy sourcing, and what could providers disclose without hurting their business?
 
-*Topics: Residential, ISP & mobile proxies*
+*Topics: Residential, ISP & mobile proxies, Scraping businesses, careers & the market*
 
 **Asker:**
 
@@ -282,7 +284,7 @@ Off the top of my head, a few problems I could see with that:
 <a id="q-19rttpda6usyq"></a>
 ## How close are we to real independent verification of sourcing?
 
-*Topics: Legal & compliance*
+*Topics: Scraping businesses, careers & the market, Legal & compliance*
 
 **Asker:**
 
@@ -508,7 +510,7 @@ After years of experimenting, we finally landed on bandwidth and a residential I
 <a id="q-19rtz8scrnj8h"></a>
 ## What separates a good provider from a good marketing team?
 
-*Topics: Residential, ISP & mobile proxies*
+*Topics: Scraping businesses, careers & the market, Residential, ISP & mobile proxies*
 
 **Asker:**
 
