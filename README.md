@@ -2,7 +2,7 @@
 
 # Web Scraping Expert AMAs
 
-Cleaned transcripts and a structured Q&A dataset from **15 expert AMAs** hosted on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/) by [ScrapeOps](https://scrapeops.io) and [The Web Scraping Insider](https://github.com/The-Web-Scraping-Insider) newsletter. **344 answered questions** from proxy providers, anti-bot reverse engineers, browser and AI-agent builders, and an internet law professor.
+Cleaned transcripts and a structured Q&A dataset from **15 expert AMAs** hosted on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/) by [ScrapeOps](https://scrapeops.io) and [The Web Scraping Insider](https://thewebscrapinginsider.beehiiv.com) newsletter. **344 answered questions** from proxy providers, anti-bot reverse engineers, browser and AI-agent builders, and an internet law professor.
 
 This repo is the **source material**. The analysis of each AMA lives in the [AMA Insights articles on scrapeops.io/blog](https://scrapeops.io/blog/).
 
@@ -94,3 +94,24 @@ Each transcript ends with a ready-made citation, and every record in `data/qa.js
 - Join [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/) to ask questions live
 - Read the analysis on the [ScrapeOps blog](https://scrapeops.io/blog/)
 - Watch or star this repo to get new transcripts as they land
+
+<!-- ORG-FOOTER:START - generated from shared/org.yml (canonical copy in The-Web-Scraping-Insider/.github); don't edit here -->
+
+---
+
+<div align="center">
+
+### More from [The Web Scraping Insider](https://github.com/The-Web-Scraping-Insider)
+
+| Project | What it is |
+|---|---|
+| [**Awesome Web Scraping Skills**](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills) | Agent Skills that teach AI agents to scrape, ranked daily |
+| [**Awesome Web Scraping MCP Servers**](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-mcp-servers) | MCP servers for fetching pages, driving browsers and extracting data, ranked daily |
+
+📬 [Newsletter](https://thewebscrapinginsider.beehiiv.com?utm_source=web-scraping-expert-amas&utm_medium=github&utm_campaign=org-footer) · 💬 [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/) · 🧭 [Hub](https://scrapeops.io/web-scraping-insider/?utm_source=web-scraping-expert-amas&utm_medium=github&utm_campaign=org-footer) · 🐙 [All our repos](https://github.com/The-Web-Scraping-Insider)
+
+<sub>Built and maintained by the team at <a href="https://scrapeops.io/?utm_source=web-scraping-expert-amas&utm_medium=github&utm_campaign=org-footer">ScrapeOps</a>.</sub>
+
+</div>
+
+<!-- ORG-FOOTER:END -->

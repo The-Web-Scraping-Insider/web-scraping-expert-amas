@@ -26,6 +26,8 @@ from pathlib import Path
 
 import yaml
 
+from org_footer import footer_md, load_org
+
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "private" / "raw"  # git-ignored; filled by scripts/ingest.py
 REPO_URL = "https://github.com/The-Web-Scraping-Insider/web-scraping-expert-amas"
@@ -620,7 +622,7 @@ def write_readme(qa, amas):
            "# Web Scraping Expert AMAs", "",
            f"Cleaned transcripts and a structured Q&A dataset from **{len(amas)} expert AMAs** hosted on "
            f"[r/WebScrapingInsider]({SUBREDDIT}) by [ScrapeOps](https://scrapeops.io) and "
-           "[The Web Scraping Insider](https://github.com/The-Web-Scraping-Insider) newsletter. "
+           "[The Web Scraping Insider](https://thewebscrapinginsider.beehiiv.com) newsletter. "
            f"**{total_q} answered questions** from proxy providers, anti-bot reverse engineers, browser and "
            "AI-agent builders, and an internet law professor.", "",
            "This repo is the **source material**. The analysis of each AMA lives in the "
@@ -679,7 +681,8 @@ def write_readme(qa, amas):
             "## Get new AMAs", "",
             "- Join [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/) to ask questions live",
             "- Read the analysis on the [ScrapeOps blog](https://scrapeops.io/blog/)",
-            "- Watch or star this repo to get new transcripts as they land", ""]
+            "- Watch or star this repo to get new transcripts as they land", "",
+            footer_md(load_org(), "web-scraping-expert-amas"), ""]
     (ROOT / "README.md").write_text("\n".join(out))
 
 
