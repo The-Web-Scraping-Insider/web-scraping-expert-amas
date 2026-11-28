@@ -31,6 +31,7 @@ Claude desktop app. The task needs this repo cloned locally and git push access.
 3. **Rebuild** everything:
 
    ```bash
+   python3 scripts/org_footer.py sync   # refresh the shared org footer from the .github repo
    python3 scripts/build.py
    python3 scripts/website_brief.py --since origin/main
    ```

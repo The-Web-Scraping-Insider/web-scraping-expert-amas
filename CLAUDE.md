@@ -17,6 +17,9 @@ in search.
   `data/qa.jsonl`, `data/mentions.jsonl`, `data/amas.json`, `mentions.md`,
   `README.md`, `llms.txt`, `llms-full.txt`
 - `build/` is git-ignored scratch (listing files, website brief)
+- `shared/org.yml` + `scripts/org_footer.py`: the org-wide README footer. The canonical
+  copy is in The-Web-Scraping-Insider/.github; refresh with `python3 scripts/org_footer.py sync`,
+  never edit here
 
 ## Rules
 
