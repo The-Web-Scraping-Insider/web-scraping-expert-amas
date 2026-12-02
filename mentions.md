@@ -46,7 +46,7 @@ Counts are expert answers that mention the name (guest and host answers only). F
 
 | Name | Expert answers | AMAs | Example |
 |---|---|---|---|
-| reCAPTCHA | 5 | [#1](amas/01-ian-kerins-scrapeops-web-scraping-at-scale.md), [#3](amas/03-cloakbrowser-stealth-chromium.md), [#11](amas/11-ibrahim-mlata-antibot-reverse-engineering.md) | [source](https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/comment/oqt6fn1/) |
+| reCAPTCHA | 6 | [#1](amas/01-ian-kerins-scrapeops-web-scraping-at-scale.md), [#3](amas/03-cloakbrowser-stealth-chromium.md), [#11](amas/11-ibrahim-mlata-antibot-reverse-engineering.md), [#16](amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md) | [source](https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/comment/oqt6fn1/) |
 | hCaptcha | 3 | [#1](amas/01-ian-kerins-scrapeops-web-scraping-at-scale.md), [#3](amas/03-cloakbrowser-stealth-chromium.md) | [source](https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/comment/oqt6fn1/) |
 | 2Captcha | 1 | [#1](amas/01-ian-kerins-scrapeops-web-scraping-at-scale.md) | [source](https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/comment/oqt6fn1/) |
 | Anti-Captcha | 1 | [#1](amas/01-ian-kerins-scrapeops-web-scraping-at-scale.md) | [source](https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/comment/oqt6fn1/) |
@@ -67,6 +67,7 @@ Counts are expert answers that mention the name (guest and host answers only). F
 | Burp Suite | 3 | [#2](amas/02-massii-webclaw-clean-web-data-for-ai.md), [#11](amas/11-ibrahim-mlata-antibot-reverse-engineering.md) | [source](https://www.reddit.com/r/WebScrapingInsider/comments/1uva6fi/comment/oxfxdci/) |
 | Obscura | 3 | [#1](amas/01-ian-kerins-scrapeops-web-scraping-at-scale.md), [#5](amas/05-stan-sadokov-nodemaven-residential-proxies.md) | [source](https://www.reddit.com/r/WebScrapingInsider/comments/1u0vmdf/comment/oqt87wn/) |
 | Puppeteer | 3 | [#3](amas/03-cloakbrowser-stealth-chromium.md) | [source](https://www.reddit.com/r/WebScrapingInsider/comments/1v60mr2/comment/p0k64wy/) |
+| Driver | 2 | [#16](amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md) | [source](https://www.reddit.com/r/WebScrapingInsider/comments/1xlqcp4/comment/19s5fq9hfnuro/) |
 | Frida | 2 | [#11](amas/11-ibrahim-mlata-antibot-reverse-engineering.md) | [source](https://www.reddit.com/r/WebScrapingInsider/comments/1wp6d08/comment/pd68lrq/) |
 | Multilogin | 2 | [#5](amas/05-stan-sadokov-nodemaven-residential-proxies.md) | [source](https://www.reddit.com/r/WebScrapingInsider/comments/1vogw82/comment/p4m3dqa/) |
 | Scrapy | 1 | [#14](amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md) | [source](https://www.reddit.com/r/WebScrapingInsider/comments/1x9qz6c/comment/19rh7g8oe809t/) |

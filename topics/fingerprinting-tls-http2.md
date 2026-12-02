@@ -15,7 +15,7 @@ JA3/JA4, HTTP/2 and HTTP/3 fingerprints, header order, and keeping every layer c
 - [Bypassing Anti-Bot Systems with Ibrahim El Khalil Mlata, Anti-Bot Reverse Engineer](https://scrapeops.io/blog/why-diagnosis-beats-more-stealth/)
 - [Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
 
-65 answered questions across 11 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+69 answered questions across 12 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -83,4 +83,8 @@ JA3/JA4, HTTP/2 and HTTP/3 fingerprints, header order, and keeping every layer c
 | [Can a widely used solver develop its own detectable fingerprint?](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md#q-ph2a8d6) | Patrick van den Bosch (Hyper Solutions) | [#13](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md) |
 | [Do you need to understand an entire anti-bot script to build a reliable solution, or is identifying a few critical parts often enough?](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md#q-ph2siiy) | Patrick van den Bosch (Hyper Solutions) | [#13](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md) |
 | [DataDome, because of their flow detection, explained in another reply.](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md#q-ph2y4qr) | Patrick van den Bosch (Hyper Solutions) | [#13](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md) |
+| [Is there anything a normal website can observe about a consumer computer that you fundamentally cannot reproduce in software?](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md#q-19s106i12i1ky) | Alexander Spring (Driver) | [#16](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md) |
+| [Do you actually need a whole consumer PC for this, or just the right GPU and software environment?](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md#q-19s2t4bdekfpd) | Alexander Spring (Driver) | [#16](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md) |
+| [What stops an anti-bot company from buying access to your service, studying the environment and learning to recognise it?](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md#q-19s48blliu8w4) | Alexander Spring (Driver) | [#16](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md) |
+| [How much of the improvement from your infra comes from the hardware and how much from the network?](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md#q-19s5bc37baxdu) | Alexander Spring (Driver) | [#16](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md) |
 | [What is the rough split between requests you can handle with plain HTTP and a datacenter proxy, requests that need residential proxies, and…](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t4m5u7pwffo) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |

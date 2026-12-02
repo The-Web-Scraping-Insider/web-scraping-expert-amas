@@ -2,7 +2,7 @@
 
 # Web Scraping Expert AMAs
 
-Cleaned transcripts and a structured Q&A dataset from **16 expert AMAs** hosted on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/) by [ScrapeOps](https://scrapeops.io) and [The Web Scraping Insider](https://thewebscrapinginsider.beehiiv.com) newsletter. **365 answered questions** from proxy providers, anti-bot reverse engineers, browser and AI-agent builders, and an internet law professor.
+Cleaned transcripts and a structured Q&A dataset from **17 expert AMAs** hosted on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/) by [ScrapeOps](https://scrapeops.io) and [The Web Scraping Insider](https://thewebscrapinginsider.beehiiv.com) newsletter. **374 answered questions** from proxy providers, anti-bot reverse engineers, browser and AI-agent builders, and an internet law professor.
 
 This repo is the **source material**. The analysis of each AMA lives in the [AMA Insights articles on scrapeops.io/blog](https://scrapeops.io/blog/).
 
@@ -23,6 +23,7 @@ This repo is the **source material**. The analysis of each AMA lives in the [AMA
 | # | AMA | Guests | Date | Q&As | Transcript | Analysis |
 |---|---|---|---|---|---|---|
 | 17 | Why Build Another Web Scraping API? with Dom Sakavickas and Casper of ScrapeBadger | Dom Sakavickas, Casper | 2026-11-27 | 21 | [Read](amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) · [Reddit](https://www.reddit.com/r/WebScrapingInsider/comments/1y3gh1m/) | Coming soon |
+| 16 | Can Real Hardware Beat Anti-Bot Systems? with Alexander Spring of Driver | Alexander Spring | 2026-11-04 | 9 | [Read](amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md) · [Reddit](https://www.reddit.com/r/WebScrapingInsider/comments/1xlqcp4/) | Coming soon |
 | 15 | Where Do Residential Proxies Come From? with Jason Grad of Massive | Jason Grad | 2026-10-29 | 22 | [Read](amas/15-jason-grad-massive-residential-proxies.md) · [Reddit](https://www.reddit.com/r/WebScrapingInsider/comments/1xf9hdj/) | [Article](https://scrapeops.io/blog/where-residential-proxies-really-come-from/) |
 | 14 | The State of Web Scraping 2026 with Pierluigi Vinciguerra | Pierluigi Vinciguerra | 2026-10-22 | 21 | [Read](amas/14-pierluigi-vinciguerra-state-of-web-scraping-2026.md) · [Reddit](https://www.reddit.com/r/WebScrapingInsider/comments/1x9qz6c/) | [Article](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/) |
 | 13 | Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions | Patrick van den Bosch | 2026-10-16 | 28 | [Read](amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md) · [Reddit](https://www.reddit.com/r/WebScrapingInsider/comments/1x4ptqj/) | [Article](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/) |
@@ -44,17 +45,17 @@ This repo is the **source material**. The analysis of each AMA lives in the [AMA
 | Topic | Answered questions |
 |---|---|
 | [Choosing & benchmarking proxy providers](topics/proxy-providers-and-benchmarking.md) | 54 |
-| [Residential, ISP & mobile proxies](topics/residential-and-mobile-proxies.md) | 49 |
+| [Residential, ISP & mobile proxies](topics/residential-and-mobile-proxies.md) | 50 |
 | [Cloudflare](topics/cloudflare.md) | 10 |
-| [Akamai, DataDome, Kasada, Imperva & other anti-bots](topics/anti-bot-systems.md) | 74 |
-| [TLS, HTTP/2 & browser fingerprinting](topics/fingerprinting-tls-http2.md) | 65 |
-| [Stealth & headless browsers](topics/stealth-and-headless-browsers.md) | 45 |
-| [CAPTCHAs](topics/captchas.md) | 16 |
-| [AI agents, LLMs & AI-powered scraping](topics/ai-agents-and-llms.md) | 87 |
-| [Scaling & infrastructure](topics/scaling-and-infrastructure.md) | 46 |
+| [Akamai, DataDome, Kasada, Imperva & other anti-bots](topics/anti-bot-systems.md) | 77 |
+| [TLS, HTTP/2 & browser fingerprinting](topics/fingerprinting-tls-http2.md) | 69 |
+| [Stealth & headless browsers](topics/stealth-and-headless-browsers.md) | 50 |
+| [CAPTCHAs](topics/captchas.md) | 17 |
+| [AI agents, LLMs & AI-powered scraping](topics/ai-agents-and-llms.md) | 88 |
+| [Scaling & infrastructure](topics/scaling-and-infrastructure.md) | 51 |
 | [Monitoring, maintenance & data quality](topics/monitoring-and-data-quality.md) | 39 |
-| [Legal & compliance](topics/legal-and-compliance.md) | 32 |
-| [Mobile apps & hidden APIs](topics/mobile-apps-and-hidden-apis.md) | 5 |
+| [Legal & compliance](topics/legal-and-compliance.md) | 33 |
+| [Mobile apps & hidden APIs](topics/mobile-apps-and-hidden-apis.md) | 6 |
 | [Scraping businesses, careers & the market](topics/scraping-business-and-careers.md) | 32 |
 
 ## Using the data

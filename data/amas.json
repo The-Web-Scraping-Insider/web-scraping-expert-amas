@@ -742,6 +742,94 @@
     ]
   },
   {
+    "number": 16,
+    "slug": "16-alexander-spring-driver-real-hardware-browser-infrastructure",
+    "title": "Can Real Hardware Beat Anti-Bot Systems? with Alexander Spring of Driver",
+    "subject": "Real hardware vs. virtual machines and stealth patches, device fingerprints and browser infrastructure at scale",
+    "date": "2026-11-04",
+    "guests": [
+      {
+        "reddit": "Extreme-Monk3399",
+        "name": "Alexander Spring",
+        "company": "Driver",
+        "role": "Founder"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1xlqcp4/",
+    "reddit_title": "Can Real Hardware Beat Anti-Bot Systems? Inside Browser Infrastructure for Web Scraping | AMA with Alexander Spring, Founder of Driver",
+    "article": null,
+    "transcript": "amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md",
+    "questions_answered": 9,
+    "questions_unanswered": 9,
+    "unanswered": [
+      {
+        "id": "16-19s0pldxj7bt1",
+        "title": "If hardware is the differentiator, it will be interesting to hear about the day-to-day headaches too: device churn, monitoring, abuse…",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1xlqcp4/comment/19s0pldxj7bt1/",
+        "score": 2
+      },
+      {
+        "id": "16-19s4lmvh64l8g",
+        "title": "If a fingerprint value looks wrong, overriding the JavaScript API seems like… But what if that leaves other parts of the environment contradicting it?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1xlqcp4/comment/19s4lmvh64l8g/",
+        "score": 2
+      },
+      {
+        "id": "16-19s0msymfrp1f",
+        "title": "View in your timezone: [This Thursday, November 5, at 4:30 PM EST][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1xlqcp4/comment/19s0msymfrp1f/",
+        "score": 1
+      },
+      {
+        "id": "16-19s2g1vbbfr7o",
+        "title": "When a website fingerprints a browser, how much of what it sees comes from the browser itself, and how much comes from the OS, the graphics…",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1xlqcp4/comment/19s2g1vbbfr7o/",
+        "score": 1
+      },
+      {
+        "id": "16-19s2mhwhikxvn",
+        "title": "For someone already running that kind of setup, what would you change first to improve access to protected sites?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1xlqcp4/comment/19s2mhwhikxvn/",
+        "score": 1
+      },
+      {
+        "id": "16-19s45cafq3wqp",
+        "title": "What differences can a website still observe between one of those environments and Chrome running directly on a normal Windows PC?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1xlqcp4/comment/19s45cafq3wqp/",
+        "score": 1
+      },
+      {
+        "id": "16-19s599jorswhu",
+        "title": "If you were building a browser fleet from scratch today, what would your actual stack look like?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1xlqcp4/comment/19s599jorswhu/",
+        "score": 1
+      },
+      {
+        "id": "16-19s5fitrcy0ea",
+        "title": "What happens to an active job when someone closes their laptop, changes networks or starts using most of the machine's resources?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1xlqcp4/comment/19s5fitrcy0ea/",
+        "score": 1
+      },
+      {
+        "id": "16-19s75d07snwxx",
+        "title": "So maybe a basic question: which hardware or OS signals have you actually seen anti-bot systems block on, not just collect?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1xlqcp4/comment/19s75d07snwxx/",
+        "score": 1
+      }
+    ],
+    "topics": [
+      "residential-and-mobile-proxies",
+      "anti-bot-systems",
+      "fingerprinting-tls-http2",
+      "stealth-and-headless-browsers",
+      "captchas",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "legal-and-compliance",
+      "mobile-apps-and-hidden-apis"
+    ]
+  },
+  {
     "number": 17,
     "slug": "17-dom-sakavickas-scrapebadger-scraping-api-business",
     "title": "Why Build Another Web Scraping API? with Dom Sakavickas and Casper of ScrapeBadger",

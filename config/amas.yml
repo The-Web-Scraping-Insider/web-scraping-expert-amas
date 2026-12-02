@@ -157,6 +157,15 @@ amas:
       - {reddit: codeninja23, name: Jason Grad, company: Massive, role: Co-Founder & CEO}
     article: https://scrapeops.io/blog/where-residential-proxies-really-come-from/
 
+  - number: 16
+    file: 16-alexander-spring-driver-real-hardware-browser-infrastructure.json
+    slug: 16-alexander-spring-driver-real-hardware-browser-infrastructure
+    title: Can Real Hardware Beat Anti-Bot Systems? with Alexander Spring of Driver
+    subject: Real hardware vs. virtual machines and stealth patches, device fingerprints and browser infrastructure at scale
+    experts:
+      - {reddit: Extreme-Monk3399, name: Alexander Spring, company: Driver, role: Founder}
+    article: ""
+
   - number: 17
     file: 17-dom-sakavickas-scrapebadger-scraping-api-business.json
     slug: 17-dom-sakavickas-scrapebadger-scraping-api-business
