@@ -19,7 +19,7 @@ Browser agents, LLM extraction, clean data for AI, MCP, and what AI changes (and
 - [The State of Web Scraping 2026 with Pierluigi Vinciguerra](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/)
 - [Where Do Residential Proxies Come From? with Jason Grad of Massive](https://scrapeops.io/blog/where-residential-proxies-really-come-from/)
 
-87 answered questions across 15 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+88 answered questions across 16 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -106,6 +106,7 @@ Browser agents, LLM extraction, clean data for AI, MCP, and what AI changes (and
 | [So, there are hundreds of proxy brands. How many genuinely independent supply networks sit underneath them?](../amas/15-jason-grad-massive-residential-proxies.md#q-19rtsggs7nn6r) | Jason Grad (Massive) | [#15](../amas/15-jason-grad-massive-residential-proxies.md) |
 | [Every vendor deck we get now says "infrastructure for AI agents". What has actually changed underneath that positioning?](../amas/15-jason-grad-massive-residential-proxies.md#q-19rtvk4ywcnxc) | Jason Grad (Massive) | [#15](../amas/15-jason-grad-massive-residential-proxies.md) |
 | [If websites start giving recognised agents a direct route in, does that grow the residential proxy market or remove some of the need for it?](../amas/15-jason-grad-massive-residential-proxies.md#q-19rtvlic9lp9f) | Jason Grad (Massive) | [#15](../amas/15-jason-grad-massive-residential-proxies.md) |
+| [What can Playwright, Puppeteer or an AI agent still do that gives the automation away?](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md#q-19s46fa3milc5) | Alexander Spring (Driver) | [#16](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md) |
 | [How hard has it been to get your first customers?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9n5s92y9lx) | Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
 | [How is the shift toward AI agents changing your traffic patterns compared to traditional cron-job scraping?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t2pwpolbme9) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
 | [How is your team dealing with scraping Google, considering the “poisoned” SERPs situation. What does it to differently to tackle the issue?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9ucvu1expg) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |

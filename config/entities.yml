@@ -56,6 +56,7 @@ entities:
   - {name: Multilogin, type: tool, aliases: [Multilogin]}
   - {name: Browser Use, type: tool, aliases: [Browser Use, browser-use, BrowserUse]}
   - {name: BrowserAct, type: tool, aliases: [BrowserAct]}
+  - {name: Driver, type: tool, aliases: [Driver, Driver.dev, driver.dev], case_sensitive: true}
   - {name: Stagehand, type: tool, aliases: [Stagehand]}
   - {name: WebClaw, type: tool, aliases: [WebClaw]}
   - {name: Crawl4AI, type: tool, aliases: [Crawl4AI]}

@@ -9,3 +9,14 @@
 threads:
   17-19t7q0ktmxd7l:
     title: Which proxy providers have you had the best experience with in production? Is there a clear winner for datacenter or residential?
+  16-19s2t4bdekfpd:
+    title: Do you actually need a whole consumer PC for this, or just the right GPU and software environment?
+    topics: [fingerprinting-tls-http2, stealth-and-headless-browsers, scaling-and-infrastructure]
+  16-19s5bc37baxdu:
+    title: How much of the improvement from your infra comes from the hardware and how much from the network?
+  16-19s106i12i1ky:
+    topics: [fingerprinting-tls-http2, stealth-and-headless-browsers, scaling-and-infrastructure]
+  16-19s48blliu8w4:
+    topics: [anti-bot-systems, fingerprinting-tls-http2, scaling-and-infrastructure]
+  16-19s5831bqjvyc:
+    topics: [stealth-and-headless-browsers, anti-bot-systems, captchas, mobile-apps-and-hidden-apis]

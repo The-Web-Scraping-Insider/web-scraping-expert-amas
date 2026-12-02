@@ -13,7 +13,7 @@ CFAA, terms of service, copyright, privacy law, lawsuits and the legal risk of s
 - [Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
 - [Where Do Residential Proxies Come From? with Jason Grad of Massive](https://scrapeops.io/blog/where-residential-proxies-really-come-from/)
 
-32 answered questions across 7 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+33 answered questions across 8 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -49,3 +49,4 @@ CFAA, terms of service, copyright, privacy law, lawsuits and the legal risk of s
 | [How close are we to real independent verification of sourcing?](../amas/15-jason-grad-massive-residential-proxies.md#q-19rttpda6usyq) | Jason Grad (Massive) | [#15](../amas/15-jason-grad-massive-residential-proxies.md) |
 | [What are the three questions you ask next?](../amas/15-jason-grad-massive-residential-proxies.md#q-19rtwiz0sp3xe) | Jason Grad (Massive) | [#15](../amas/15-jason-grad-massive-residential-proxies.md) |
 | [When I look at residential proxy plans, they all say things like millions of real IPs, but i honestly don't know where those… Whose devices are they?](../amas/15-jason-grad-massive-residential-proxies.md#q-19rn9eeizr1nk) | Jason Grad (Massive) | [#15](../amas/15-jason-grad-massive-residential-proxies.md) |
+| [First off, could you tell us a bit about Driver.dev, what it does and who you're building it for?](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md#q-19s5a86qk5a4g) | Alexander Spring (Driver) | [#16](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md) |

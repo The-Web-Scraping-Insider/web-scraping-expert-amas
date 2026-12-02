@@ -10,7 +10,7 @@ Scraping through internal JSON APIs and mobile apps, Frida, mitmproxy and certif
 - [Scraping Difficult Websites at Scale with the Scrape.do Team](https://scrapeops.io/blog/inside-web-scraping-api-10-billion-pages-a-month/)
 - [Bypassing Anti-Bot Systems with Ibrahim El Khalil Mlata, Anti-Bot Reverse Engineer](https://scrapeops.io/blog/why-diagnosis-beats-more-stealth/)
 
-5 answered questions across 4 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+6 answered questions across 5 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -19,3 +19,4 @@ Scraping through internal JSON APIs and mobile apps, Frida, mitmproxy and certif
 | [How do your systems distinguish between those signals and identify the likely cause, rather than just rotating variables until something…](../amas/10-batuhan-ozyon-scrapedo-anti-bots-at-scale.md#q-pbiiz2j) | Raif Tekin (Scrape.do) | [#10](../amas/10-batuhan-ozyon-scrapedo-anti-bots-at-scale.md) |
 | [Has AI changed how quickly you can reverse engineer a new website or mobile app?](../amas/11-ibrahim-mlata-antibot-reverse-engineering.md#q-pcrtg04) | Ibrahim El Khalil Mlata (anti-bot engineer) | [#11](../amas/11-ibrahim-mlata-antibot-reverse-engineering.md) |
 | [Which techniques/knowledge would you say are essential for someone just learning how to reverse modern anti-bot client-side scripts?](../amas/11-ibrahim-mlata-antibot-reverse-engineering.md#q-pd4r1ai) | Ibrahim El Khalil Mlata (anti-bot engineer) | [#11](../amas/11-ibrahim-mlata-antibot-reverse-engineering.md) |
+| [Do you think software-based browser stealth will still be enough for most scraping workloads in a few years, or will genuine devices and…](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md#q-19s5831bqjvyc) | Alexander Spring (Driver) | [#16](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md) |

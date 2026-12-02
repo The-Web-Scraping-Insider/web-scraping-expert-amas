@@ -7,15 +7,15 @@ Every expert answer from the AMAs, grouped by topic. Each topic page is a table 
 | Topic | Answered questions |
 |---|---|
 | [Choosing & benchmarking proxy providers](proxy-providers-and-benchmarking.md) | 54 |
-| [Residential, ISP & mobile proxies](residential-and-mobile-proxies.md) | 49 |
+| [Residential, ISP & mobile proxies](residential-and-mobile-proxies.md) | 50 |
 | [Cloudflare](cloudflare.md) | 10 |
-| [Akamai, DataDome, Kasada, Imperva & other anti-bots](anti-bot-systems.md) | 74 |
-| [TLS, HTTP/2 & browser fingerprinting](fingerprinting-tls-http2.md) | 65 |
-| [Stealth & headless browsers](stealth-and-headless-browsers.md) | 45 |
-| [CAPTCHAs](captchas.md) | 16 |
-| [AI agents, LLMs & AI-powered scraping](ai-agents-and-llms.md) | 87 |
-| [Scaling & infrastructure](scaling-and-infrastructure.md) | 46 |
+| [Akamai, DataDome, Kasada, Imperva & other anti-bots](anti-bot-systems.md) | 77 |
+| [TLS, HTTP/2 & browser fingerprinting](fingerprinting-tls-http2.md) | 69 |
+| [Stealth & headless browsers](stealth-and-headless-browsers.md) | 50 |
+| [CAPTCHAs](captchas.md) | 17 |
+| [AI agents, LLMs & AI-powered scraping](ai-agents-and-llms.md) | 88 |
+| [Scaling & infrastructure](scaling-and-infrastructure.md) | 51 |
 | [Monitoring, maintenance & data quality](monitoring-and-data-quality.md) | 39 |
-| [Legal & compliance](legal-and-compliance.md) | 32 |
-| [Mobile apps & hidden APIs](mobile-apps-and-hidden-apis.md) | 5 |
+| [Legal & compliance](legal-and-compliance.md) | 33 |
+| [Mobile apps & hidden APIs](mobile-apps-and-hidden-apis.md) | 6 |
 | [Scraping businesses, careers & the market](scraping-business-and-careers.md) | 32 |
