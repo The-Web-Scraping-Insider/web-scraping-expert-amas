@@ -11,8 +11,9 @@ Bypassing Cloudflare bot management, Turnstile and challenge pages.
 - [Scraping Difficult Websites at Scale with the Scrape.do Team](https://scrapeops.io/blog/inside-web-scraping-api-10-billion-pages-a-month/)
 - [Bypassing Anti-Bot Systems with Ibrahim El Khalil Mlata, Anti-Bot Reverse Engineer](https://scrapeops.io/blog/why-diagnosis-beats-more-stealth/)
 - [Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
+- [The Industrialization of Anti-Bot Reverse Engineering with AI, with Erik Dominguez](https://scrapeops.io/blog/anti-bot-reverse-engineering-industrialized/)
 
-10 answered questions across 7 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+11 answered questions across 8 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -26,3 +27,4 @@ Bypassing Cloudflare bot management, Turnstile and challenge pages.
 | [What small tools have quietly become part of the daily workflow over the last year?](../amas/11-ibrahim-mlata-antibot-reverse-engineering.md#q-pczh17t) | Ibrahim El Khalil Mlata (anti-bot engineer) | [#11](../amas/11-ibrahim-mlata-antibot-reverse-engineering.md) |
 | [For a tiny NGO crawler, is that a real path to being let in, or is it designed for big AI companies with legal teams?](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md#q-pggsh3r) | Patrick van den Bosch (Hyper Solutions) | [#13](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md) |
 | [Is it mainly success rate and response codes, or things like session lifetime, how many requests a cookie survives, latency, challenge…](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md#q-ph2xlwt) | Patrick van den Bosch (Hyper Solutions) | [#13](../amas/13-patrick-van-den-bosch-hyper-solutions-antibot-bypass.md) |
+| [Say a service gives you back a cookie and charges per solve, how well does that hold up in practice and when is it worth paying for vs…](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md#q-19tv0zkab40si) | Erik Dominguez (botting.rocks) | [#18](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md) |

@@ -20,3 +20,14 @@ threads:
     topics: [anti-bot-systems, fingerprinting-tls-http2, scaling-and-infrastructure]
   16-19s5831bqjvyc:
     topics: [stealth-and-headless-browsers, anti-bot-systems, captchas, mobile-apps-and-hidden-apis]
+  18-19trg8cpyl4hs:
+    title: Who is getting more out of AI right now, scrapers or anti-bot vendors?
+  18-19twoq04inls3:
+    title: What parts of reverse engineering are becoming routine with AI, and where do you still need an expert to check the result?
+  19-19u7sxht1vyw5:
+    title: Your Camoufox step changes the browser and the IP at the same time, so how do you know which one saved the page?
+  19-19u9je0p1o2g3:
+    title: Does the setup decide escalation per target or based on the failure rate per request?
+    topics: [scaling-and-infrastructure, stealth-and-headless-browsers, residential-and-mobile-proxies]
+  19-19u9nuog2ukx0:
+    title: Out of every 1,000 pages, how many clear on the first CloakBrowser go, and how many need a later layer?

@@ -72,6 +72,7 @@ entities:
   # AI models & platforms
   - {name: Claude / Anthropic, type: ai, aliases: [Claude, Anthropic]}
   - {name: OpenAI / GPT, type: ai, aliases: [OpenAI, GPT, ChatGPT]}
+  - {name: DeepSeek, type: ai, aliases: [DeepSeek]}
   - {name: Gemini, type: ai, aliases: [Gemini]}
   - {name: Perplexity, type: ai, aliases: [Perplexity]}
   - {name: MCP, type: ai, aliases: [MCP, Model Context Protocol]}

@@ -174,4 +174,22 @@ amas:
     experts:
       - {reddit: scrapebadger, name: Dom Sakavickas, company: ScrapeBadger, role: Co-Founder}
       - {reddit: Vel-Tas-Pats, name: Casper, company: ScrapeBadger, role: Co-Founder}
-    article: ""
+    article: https://scrapeops.io/blog/why-build-a-web-scraping-api-now/
+
+  - number: 18
+    file: 18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.json
+    slug: 18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering
+    title: The Industrialization of Anti-Bot Reverse Engineering with AI, with Erik Dominguez
+    subject: AI coding agents in anti-bot reverse engineering, deobfuscation, JavaScript VMs and fingerprinting
+    experts:
+      - {reddit: Many-Departure-7791, name: Erik Dominguez, company: botting.rocks, role: Anti-bot security researcher}
+    article: https://scrapeops.io/blog/anti-bot-reverse-engineering-industrialized/
+
+  - number: 19
+    file: 19-kevin-kirchhoff-zued-layered-scraping.json
+    slug: 19-kevin-kirchhoff-zued-layered-scraping
+    title: "Layered Scraping: How We Crawl and Chunk Thousands of Websites at Scale Without Getting Blocked with Kevin Kirchhoff of noord"
+    subject: Crawling thousands of websites in layers, stealth browsers, failure checks, retries and chunking at scale
+    experts:
+      - {reddit: kevin-ki, name: Kevin Kirchhoff, company: noord, role: Managing Director}
+    article: https://scrapeops.io/blog/layered-web-scraping-architecture/

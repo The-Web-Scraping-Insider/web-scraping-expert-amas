@@ -17,8 +17,11 @@ Running scrapers at millions to billions of pages, concurrency, retries, queues 
 - [Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
 - [The State of Web Scraping 2026 with Pierluigi Vinciguerra](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/)
 - [Where Do Residential Proxies Come From? with Jason Grad of Massive](https://scrapeops.io/blog/where-residential-proxies-really-come-from/)
+- [Why Build Another Web Scraping API? with Dom Sakavickas and Casper of ScrapeBadger](https://scrapeops.io/blog/why-build-a-web-scraping-api-now/)
+- [The Industrialization of Anti-Bot Reverse Engineering with AI, with Erik Dominguez](https://scrapeops.io/blog/anti-bot-reverse-engineering-industrialized/)
+- [Layered Scraping: How We Crawl and Chunk Thousands of Websites at Scale Without Getting Blocked with Kevin Kirchhoff of noord](https://scrapeops.io/blog/layered-web-scraping-architecture/)
 
-51 answered questions across 16 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+56 answered questions across 18 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -73,3 +76,8 @@ Running scrapers at millions to billions of pages, concurrency, retries, queues 
 | [How much experience did you have running scrapers and proxy infrastructure in production before starting ScrapeBadger??](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t2vbqpyvt43) | Casper (ScrapeBadger), Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
 | [How do you price difficult targets when retries and proxy costs can vary a lot?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t4qvqidfx9g) | Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
 | [Curious how you price failed requests vs retries, credits burning on empty 200 responses always stings most](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9wg6yqi4v7) | Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [Do you see it becoming a real constraint for ordinary web scraping, or is it mostly going to matter for stuff like checkout?](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md#q-19tx9mrtrivpg) | Erik Dominguez (botting.rocks) | [#18](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md) |
+| [I test open source stealth stacks pretty much daily so do have my biases into account ;).](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md#q-19tunnkk7w9oi) | Erik Dominguez (botting.rocks) | [#18](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md) |
+| [Also, when a page that failed on one layer clears with a fresh IP, is the earlier failure usually the address or the browser fingerprint?](../amas/19-kevin-kirchhoff-zued-layered-scraping.md#q-19u6eehu094ki) | Kevin Kirchhoff (noord) | [#19](../amas/19-kevin-kirchhoff-zued-layered-scraping.md) |
+| [Ugh retries are where my test runs go to die... So how patient is your setup?](../amas/19-kevin-kirchhoff-zued-layered-scraping.md#q-19u7e6l7q3p0i) | Kevin Kirchhoff (noord) | [#19](../amas/19-kevin-kirchhoff-zued-layered-scraping.md) |
+| [Does the setup decide escalation per target or based on the failure rate per request?](../amas/19-kevin-kirchhoff-zued-layered-scraping.md#q-19u9je0p1o2g3) | Kevin Kirchhoff (noord) | [#19](../amas/19-kevin-kirchhoff-zued-layered-scraping.md) |

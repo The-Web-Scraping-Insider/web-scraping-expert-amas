@@ -91,16 +91,28 @@
       "ingested_at": "2026-11-27T14:33:57Z"
     },
     "16-alexander-spring-driver-real-hardware-browser-infrastructure.json": {
-      "sha256": "86530c1ff1ea551ea3af1d63a9929074db01338b8ebb7a553fd5ad4e5c4db642",
-      "bytes": 29073,
+      "sha256": "24ebf1b104bc645343936640670bee9dab59453d0ef48377d9c37c396852203b",
+      "bytes": 29075,
       "source_last_modified": "2026-12-01T17:50:31.841Z",
-      "ingested_at": "2026-12-02T13:29:35Z"
+      "ingested_at": "2026-12-29T05:35:00Z"
     },
     "17-dom-sakavickas-scrapebadger-scraping-api-business.json": {
       "sha256": "58f4ef7f91e075ff1c3d3c4c0716918ece12df23cdd6fb28b1c38b8f4faeada2",
       "bytes": 55668,
       "source_last_modified": "2026-11-28T08:03:38.171Z",
       "ingested_at": "2026-11-28T08:31:57Z"
+    },
+    "18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.json": {
+      "sha256": "17bf7eab3df7887f5a79c83f25a87f711ef93f808659aae102dd6a3890c45f61",
+      "bytes": 63385,
+      "source_last_modified": null,
+      "ingested_at": "2026-12-29T05:35:00Z"
+    },
+    "19-kevin-kirchhoff-zued-layered-scraping.json": {
+      "sha256": "3cb775d7b36de35ac8b293251dd8e65f8f65dbb52f0271e7d83e7903ad2c4731",
+      "bytes": 59961,
+      "source_last_modified": null,
+      "ingested_at": "2026-12-29T05:35:00Z"
     }
   },
   "note": "source_last_modified null = re-fetch on next weekly run (AMA 01 was written out from an inline tool result on first import). Raw exports live in private/raw/ (git-ignored)."

@@ -1,6 +1,6 @@
 # Web Scraping Expert AMAs
 
-> Cleaned transcripts of 17 expert AMAs from r/WebScrapingInsider (hosted by ScrapeOps): 374 answered questions on proxy providers, residential proxies, Cloudflare and other anti-bot systems, TLS/browser fingerprinting, stealth browsers, AI browser agents, scraping at scale and web scraping law. Expert answers are attributed by name; analysis of each AMA is published on scrapeops.io/blog.
+> Cleaned transcripts of 19 expert AMAs from r/WebScrapingInsider (hosted by ScrapeOps): 418 answered questions on proxy providers, residential proxies, Cloudflare and other anti-bot systems, TLS/browser fingerprinting, stealth browsers, AI browser agents, scraping at scale and web scraping law. Expert answers are attributed by name; analysis of each AMA is published on scrapeops.io/blog.
 
 Each transcript has a question per `##` heading, followed by the named expert answer(s) and a link to the original Reddit comment. Community askers are anonymised.
 
@@ -25,6 +25,8 @@ When citing an answer, credit the guest by name and company and the source, e.g.
 - [AMA #15: Where Do Residential Proxies Come From? with Jason Grad of Massive](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/15-jason-grad-massive-residential-proxies.md): Jason Grad. The supply side of residential proxies, IP sourcing and consent
 - [AMA #16: Can Real Hardware Beat Anti-Bot Systems? with Alexander Spring of Driver](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md): Alexander Spring. Real hardware vs. virtual machines and stealth patches, device fingerprints and browser infrastructure at scale
 - [AMA #17: Why Build Another Web Scraping API? with Dom Sakavickas and Casper of ScrapeBadger](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md): Dom Sakavickas, Casper. Building and growing a web scraping API in a crowded market, first customers and API economics
+- [AMA #18: The Industrialization of Anti-Bot Reverse Engineering with AI, with Erik Dominguez](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md): Erik Dominguez. AI coding agents in anti-bot reverse engineering, deobfuscation, JavaScript VMs and fingerprinting
+- [AMA #19: Layered Scraping: How We Crawl and Chunk Thousands of Websites at Scale Without Getting Blocked with Kevin Kirchhoff of noord](https://raw.githubusercontent.com/The-Web-Scraping-Insider/web-scraping-expert-amas/main/amas/19-kevin-kirchhoff-zued-layered-scraping.md): Kevin Kirchhoff. Crawling thousands of websites in layers, stealth browsers, failure checks, retries and chunking at scale
 
 ## Analysis (scrapeops.io)
 
@@ -40,6 +42,9 @@ When citing an answer, credit the guest by name and company and the source, e.g.
 - [AMA #13 insights](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
 - [AMA #14 insights](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/)
 - [AMA #15 insights](https://scrapeops.io/blog/where-residential-proxies-really-come-from/)
+- [AMA #17 insights](https://scrapeops.io/blog/why-build-a-web-scraping-api-now/)
+- [AMA #18 insights](https://scrapeops.io/blog/anti-bot-reverse-engineering-industrialized/)
+- [AMA #19 insights](https://scrapeops.io/blog/layered-web-scraping-architecture/)
 
 ## Data
 

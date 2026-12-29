@@ -15,8 +15,10 @@ Avoiding versus solving CAPTCHAs, solver services, reCAPTCHA, hCaptcha and Turns
 - [Is Web Scraping Legal? with Professor Eric Goldman](https://scrapeops.io/blog/is-web-scraping-legal-lessons-from-eric-goldman/)
 - [Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
 - [The State of Web Scraping 2026 with Pierluigi Vinciguerra](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/)
+- [Why Build Another Web Scraping API? with Dom Sakavickas and Casper of ScrapeBadger](https://scrapeops.io/blog/why-build-a-web-scraping-api-now/)
+- [The Industrialization of Anti-Bot Reverse Engineering with AI, with Erik Dominguez](https://scrapeops.io/blog/anti-bot-reverse-engineering-industrialized/)
 
-17 answered questions across 12 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+18 answered questions across 13 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -37,3 +39,4 @@ Avoiding versus solving CAPTCHAs, solver services, reCAPTCHA, hCaptcha and Turns
 | [Do you think software-based browser stealth will still be enough for most scraping workloads in a few years, or will genuine devices and…](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md#q-19s5831bqjvyc) | Alexander Spring (Driver) | [#16](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md) |
 | [When a customer brings you a difficult site, how far does your usual setup get you before it becomes a site you have to support…](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t61m5nyzsx1) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
 | [Or do you rely mostly on third party providers for now?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9w5kmcinfm) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [Say a service gives you back a cookie and charges per solve, how well does that hold up in practice and when is it worth paying for vs…](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md#q-19tv0zkab40si) | Erik Dominguez (botting.rocks) | [#18](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md) |
