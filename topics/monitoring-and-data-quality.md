@@ -15,8 +15,10 @@ Catching scrapers that silently return bad data, validation, alerts and maintena
 - [Bypassing Anti-Bot Systems with Ibrahim El Khalil Mlata, Anti-Bot Reverse Engineer](https://scrapeops.io/blog/why-diagnosis-beats-more-stealth/)
 - [Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
 - [The State of Web Scraping 2026 with Pierluigi Vinciguerra](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/)
+- [Why Build Another Web Scraping API? with Dom Sakavickas and Casper of ScrapeBadger](https://scrapeops.io/blog/why-build-a-web-scraping-api-now/)
+- [The Industrialization of Anti-Bot Reverse Engineering with AI, with Erik Dominguez](https://scrapeops.io/blog/anti-bot-reverse-engineering-industrialized/)
 
-39 answered questions across 13 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+40 answered questions across 14 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -59,3 +61,4 @@ Catching scrapers that silently return bad data, validation, alerts and maintena
 | [So I do pricing and stock monitoring for an online store half my week goes on fixing a feed that broke overnight, a promo that changed or a…](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9mtk7qe5uo) | Dom Sakavickas (ScrapeBadger), Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
 | [How do you price difficult targets when retries and proxy costs can vary a lot?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t4qvqidfx9g) | Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
 | [How is your team dealing with scraping Google, considering the “poisoned” SERPs situation. What does it to differently to tackle the issue?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9ucvu1expg) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [Who is getting more out of AI right now, scrapers or anti-bot vendors?](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md#q-19trg8cpyl4hs) | Erik Dominguez (botting.rocks) | [#18](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md) |

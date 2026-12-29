@@ -14,8 +14,11 @@ JA3/JA4, HTTP/2 and HTTP/3 fingerprints, header order, and keeping every layer c
 - [Scraping Difficult Websites at Scale with the Scrape.do Team](https://scrapeops.io/blog/inside-web-scraping-api-10-billion-pages-a-month/)
 - [Bypassing Anti-Bot Systems with Ibrahim El Khalil Mlata, Anti-Bot Reverse Engineer](https://scrapeops.io/blog/why-diagnosis-beats-more-stealth/)
 - [Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
+- [Why Build Another Web Scraping API? with Dom Sakavickas and Casper of ScrapeBadger](https://scrapeops.io/blog/why-build-a-web-scraping-api-now/)
+- [The Industrialization of Anti-Bot Reverse Engineering with AI, with Erik Dominguez](https://scrapeops.io/blog/anti-bot-reverse-engineering-industrialized/)
+- [Layered Scraping: How We Crawl and Chunk Thousands of Websites at Scale Without Getting Blocked with Kevin Kirchhoff of noord](https://scrapeops.io/blog/layered-web-scraping-architecture/)
 
-69 answered questions across 12 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+73 answered questions across 14 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -88,3 +91,7 @@ JA3/JA4, HTTP/2 and HTTP/3 fingerprints, header order, and keeping every layer c
 | [What stops an anti-bot company from buying access to your service, studying the environment and learning to recognise it?](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md#q-19s48blliu8w4) | Alexander Spring (Driver) | [#16](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md) |
 | [How much of the improvement from your infra comes from the hardware and how much from the network?](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md#q-19s5bc37baxdu) | Alexander Spring (Driver) | [#16](../amas/16-alexander-spring-driver-real-hardware-browser-infrastructure.md) |
 | [What is the rough split between requests you can handle with plain HTTP and a datacenter proxy, requests that need residential proxies, and…](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t4m5u7pwffo) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [So I keep seeing people say they get less anti-bot enforcement over HTTP/3, have you actually seen that yourself?](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md#q-19twtpds8wiyp) | Erik Dominguez (botting.rocks) | [#18](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md) |
+| [If this AMA happens again in two years, what do you think will have changed most about how anti-bots work?](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md#q-19tupts79jq4j) | Erik Dominguez (botting.rocks) | [#18](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md) |
+| [I think this is a bigger deal for the open web than people realize — I've written up the standards + legislative push, and simple actions…](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md#q-19twcr73lqi9x) | Erik Dominguez (botting.rocks) | [#18](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md) |
+| [Also, when a page that failed on one layer clears with a fresh IP, is the earlier failure usually the address or the browser fingerprint?](../amas/19-kevin-kirchhoff-zued-layered-scraping.md#q-19u6eehu094ki) | Kevin Kirchhoff (noord) | [#19](../amas/19-kevin-kirchhoff-zued-layered-scraping.md) |

@@ -851,7 +851,7 @@
     ],
     "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1y3gh1m/",
     "reddit_title": "Why Build Another Web Scraping API? | AMA with Dom Sakavickas, Co-Founder of ScrapeBadger",
-    "article": null,
+    "article": "https://scrapeops.io/blog/why-build-a-web-scraping-api-now/",
     "transcript": "amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md",
     "questions_answered": 21,
     "questions_unanswered": 1,
@@ -873,6 +873,122 @@
       "ai-agents-and-llms",
       "scaling-and-infrastructure",
       "monitoring-and-data-quality",
+      "scraping-business-and-careers"
+    ]
+  },
+  {
+    "number": 18,
+    "slug": "18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering",
+    "title": "The Industrialization of Anti-Bot Reverse Engineering with AI, with Erik Dominguez",
+    "subject": "AI coding agents in anti-bot reverse engineering, deobfuscation, JavaScript VMs and fingerprinting",
+    "date": "2026-12-10",
+    "guests": [
+      {
+        "reddit": "Many-Departure-7791",
+        "name": "Erik Dominguez",
+        "company": "botting.rocks",
+        "role": "Anti-bot security researcher"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/",
+    "reddit_title": "The Industrialization of Anti-Bot Reverse Engineering with AI | AMA with Erik Dominguez",
+    "article": "https://scrapeops.io/blog/anti-bot-reverse-engineering-industrialized/",
+    "transcript": "amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md",
+    "questions_answered": 21,
+    "questions_unanswered": 4,
+    "unanswered": [
+      {
+        "id": "18-19tx0pv7g4umb",
+        "title": "Does that push serious teams toward their own stack or a paid one, or do the public projects still keep up reliably?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx0pv7g4umb/",
+        "score": 2
+      },
+      {
+        "id": "18-19tx984ukxwqr",
+        "title": "For anyone who hasn't come across your work before, could you give us a quick intro?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx984ukxwqr/",
+        "score": 3
+      },
+      {
+        "id": "18-19twtgcob5tkw",
+        "title": "I mean if two solver providers both say they are \"reliable\", what would you actually measure over a few weeks to tell which one is doing…",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19twtgcob5tkw/",
+        "score": 1
+      },
+      {
+        "id": "18-19tkblrp13nr5",
+        "title": "View in your timezone: [This Thursday, December 10, at 10:00 AM PST][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tkblrp13nr5/",
+        "score": 0
+      }
+    ],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "cloudflare",
+      "anti-bot-systems",
+      "fingerprinting-tls-http2",
+      "captchas",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
+      "monitoring-and-data-quality",
+      "scraping-business-and-careers"
+    ]
+  },
+  {
+    "number": 19,
+    "slug": "19-kevin-kirchhoff-zued-layered-scraping",
+    "title": "Layered Scraping: How We Crawl and Chunk Thousands of Websites at Scale Without Getting Blocked with Kevin Kirchhoff of noord",
+    "subject": "Crawling thousands of websites in layers, stealth browsers, failure checks, retries and chunking at scale",
+    "date": "2026-12-14",
+    "guests": [
+      {
+        "reddit": "kevin-ki",
+        "name": "Kevin Kirchhoff",
+        "company": "noord",
+        "role": "Managing Director"
+      }
+    ],
+    "reddit": "https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/",
+    "reddit_title": "Layered Scraping: How We Crawl and Chunk Thousands of Websites at Scale Without Getting Blocked | AMA with Kevin Kirchhoff",
+    "article": "https://scrapeops.io/blog/layered-web-scraping-architecture/",
+    "transcript": "amas/19-kevin-kirchhoff-zued-layered-scraping.md",
+    "questions_answered": 23,
+    "questions_unanswered": 4,
+    "unanswered": [
+      {
+        "id": "19-19u2gl822l201",
+        "title": "View in your timezone: [This Thursday, December 17, at 4:00 PM CET][1] [1]:",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u2gl822l201/",
+        "score": 3
+      },
+      {
+        "id": "19-19u2k9x45ftd0",
+        "title": "Looking forward to this one.",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u2k9x45ftd0/",
+        "score": 3
+      },
+      {
+        "id": "19-19u99x3mfbof7",
+        "title": "Avengers premiere today / attend AMA?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u99x3mfbof7/",
+        "score": 3
+      },
+      {
+        "id": "19-19u9o2nk0g6zo",
+        "title": "What is actually different the second time, new IP, new fingerprint seed, headed, longer waits, or just time passing?",
+        "permalink": "https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9o2nk0g6zo/",
+        "score": 2
+      }
+    ],
+    "topics": [
+      "proxy-providers-and-benchmarking",
+      "residential-and-mobile-proxies",
+      "anti-bot-systems",
+      "fingerprinting-tls-http2",
+      "stealth-and-headless-browsers",
+      "ai-agents-and-llms",
+      "scaling-and-infrastructure",
       "scraping-business-and-careers"
     ]
   }

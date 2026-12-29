@@ -17,8 +17,10 @@ Playwright, Puppeteer, patched Chromium, CDP detection and when you really need 
 - [Is Web Scraping Legal? with Professor Eric Goldman](https://scrapeops.io/blog/is-web-scraping-legal-lessons-from-eric-goldman/)
 - [Bypassing DataDome, Akamai, Incapsula and Kasada with Patrick van den Bosch of Hyper Solutions](https://scrapeops.io/blog/bypassing-datadome-akamai-incapsula-kasada/)
 - [The State of Web Scraping 2026 with Pierluigi Vinciguerra](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/)
+- [Why Build Another Web Scraping API? with Dom Sakavickas and Casper of ScrapeBadger](https://scrapeops.io/blog/why-build-a-web-scraping-api-now/)
+- [Layered Scraping: How We Crawl and Chunk Thousands of Websites at Scale Without Getting Blocked with Kevin Kirchhoff of noord](https://scrapeops.io/blog/layered-web-scraping-architecture/)
 
-50 answered questions across 15 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+58 answered questions across 16 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -72,3 +74,11 @@ Playwright, Puppeteer, patched Chromium, CDP detection and when you really need 
 | [So I was messing with a headless browser the other week (hobby project) and hmm, how much of your work is actually managing browser…](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9uy9om30gw) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
 | [How are you running browsers in production?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9vrtkcpzc2) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
 | [Did you try a few setups before settling on one?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9y3qqw36eb) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [Without asking for a recipe: which layer usually clears it, how many attempts and roughly how long per page?](../amas/19-kevin-kirchhoff-zued-layered-scraping.md#q-19u5l0wxbldnp) | Kevin Kirchhoff (noord) | [#19](../amas/19-kevin-kirchhoff-zued-layered-scraping.md) |
+| [Your Camoufox step changes the browser and the IP at the same time, so how do you know which one saved the page?](../amas/19-kevin-kirchhoff-zued-layered-scraping.md#q-19u7sxht1vyw5) | Kevin Kirchhoff (noord) | [#19](../amas/19-kevin-kirchhoff-zued-layered-scraping.md) |
+| [If somebody was building this from scratch and could only set up two of your layers at the start, which two would you tell them to pick?](../amas/19-kevin-kirchhoff-zued-layered-scraping.md#q-19u99jxpnl1t1) | Kevin Kirchhoff (noord) | [#19](../amas/19-kevin-kirchhoff-zued-layered-scraping.md) |
+| [For anyone who has not come across you yet, can you give us a quick intro: what noord and zued do, and where the crawling fits in?](../amas/19-kevin-kirchhoff-zued-layered-scraping.md#q-19u9ipayoomed) | Kevin Kirchhoff (noord) | [#19](../amas/19-kevin-kirchhoff-zued-layered-scraping.md) |
+| [Does the setup decide escalation per target or based on the failure rate per request?](../amas/19-kevin-kirchhoff-zued-layered-scraping.md#q-19u9je0p1o2g3) | Kevin Kirchhoff (noord) | [#19](../amas/19-kevin-kirchhoff-zued-layered-scraping.md) |
+| [Out of every 1,000 pages, how many clear on the first CloakBrowser go, and how many need a later layer?](../amas/19-kevin-kirchhoff-zued-layered-scraping.md#q-19u9nuog2ukx0) | Kevin Kirchhoff (noord) | [#19](../amas/19-kevin-kirchhoff-zued-layered-scraping.md) |
+| [The design choice I keep poking at is that every page starts on a stealth browser behind residential proxies.](../amas/19-kevin-kirchhoff-zued-layered-scraping.md#q-19u70qzzi5en9) | Kevin Kirchhoff (noord) | [#19](../amas/19-kevin-kirchhoff-zued-layered-scraping.md) |
+| [One guest here a few weeks back said the public builds of CloakBrowser and Camoufox didnt hold up for them, and now CloakBrowser wants a…](../amas/19-kevin-kirchhoff-zued-layered-scraping.md#q-19u9kl9hn8l0g) | Kevin Kirchhoff (noord) | [#19](../amas/19-kevin-kirchhoff-zued-layered-scraping.md) |

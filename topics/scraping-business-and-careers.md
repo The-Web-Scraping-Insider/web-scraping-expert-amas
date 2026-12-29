@@ -15,8 +15,11 @@ Building a business on scraped data, selling scraping services, freelancing, car
 - [Is Web Scraping Legal? with Professor Eric Goldman](https://scrapeops.io/blog/is-web-scraping-legal-lessons-from-eric-goldman/)
 - [The State of Web Scraping 2026 with Pierluigi Vinciguerra](https://scrapeops.io/blog/web-scraping-insights-from-pierluigi-of-the-web-scraping-club/)
 - [Where Do Residential Proxies Come From? with Jason Grad of Massive](https://scrapeops.io/blog/where-residential-proxies-really-come-from/)
+- [Why Build Another Web Scraping API? with Dom Sakavickas and Casper of ScrapeBadger](https://scrapeops.io/blog/why-build-a-web-scraping-api-now/)
+- [The Industrialization of Anti-Bot Reverse Engineering with AI, with Erik Dominguez](https://scrapeops.io/blog/anti-bot-reverse-engineering-industrialized/)
+- [Layered Scraping: How We Crawl and Chunk Thousands of Websites at Scale Without Getting Blocked with Kevin Kirchhoff of noord](https://scrapeops.io/blog/layered-web-scraping-architecture/)
 
-32 answered questions across 12 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
+35 answered questions across 14 AMAs. When quoting an answer, credit the guest by name and the Web Scraping Insider AMA it came from (each transcript ends with a citation).
 
 | Question | Answered by | AMA |
 |---|---|---|
@@ -52,3 +55,6 @@ Building a business on scraped data, selling scraping services, freelancing, car
 | [What did you focus on first to get the word out about ScrapeBadger?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t998hneyuxs) | Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
 | [What has changed most since you started, either in what customers want or in how hard it is to keep sites working?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9va4057rc3) | Dom Sakavickas (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
 | [How is your team dealing with scraping Google, considering the “poisoned” SERPs situation. What does it to differently to tackle the issue?](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md#q-19t9ucvu1expg) | Casper (ScrapeBadger) | [#17](../amas/17-dom-sakavickas-scrapebadger-scraping-api-business.md) |
+| [This might be a dumb one, but as i understand it anti-bot companies get paid to keep bots out.](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md#q-19twwng61ntvm) | Erik Dominguez (botting.rocks) | [#18](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md) |
+| [Eric, whats the biggest change you are seeing in the anti-bot market right now?](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md#q-19txb6cku5zb5) | Erik Dominguez (botting.rocks) | [#18](../amas/18-erik-dominguez-botting-rocks-ai-antibot-reverse-engineering.md) |
+| [These are your clients' own sites, so do you ever just ask them to allowlist the crawler?](../amas/19-kevin-kirchhoff-zued-layered-scraping.md#q-19u94nt6q6cmd) | Kevin Kirchhoff (noord) | [#19](../amas/19-kevin-kirchhoff-zued-layered-scraping.md) |

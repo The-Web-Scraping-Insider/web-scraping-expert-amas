@@ -1,4 +1,4 @@
-# Web Scraping Expert AMAs: full transcripts (17 AMAs, 374 answered questions)
+# Web Scraping Expert AMAs: full transcripts (19 AMAs, 418 answered questions)
 # Source: https://github.com/The-Web-Scraping-Insider/web-scraping-expert-amas
 # Credit: answers belong to the named guests of the Web Scraping Insider AMAs on r/WebScrapingInsider.
 # Credit the guest by name and cite the AMA number with a link.
@@ -11892,7 +11892,7 @@ guests:
   role: Co-Founder
 date: '2026-11-27'
 reddit: https://www.reddit.com/r/WebScrapingInsider/comments/1y3gh1m/
-article: null
+article: https://scrapeops.io/blog/why-build-a-web-scraping-api-now/
 topics:
 - proxy-providers-and-benchmarking
 - residential-and-mobile-proxies
@@ -11913,7 +11913,7 @@ questions_answered: 21
 **Date:** 2026-11-27 · **Source:** [r/WebScrapingInsider thread](https://www.reddit.com/r/WebScrapingInsider/comments/1y3gh1m/)  
 **Topics:** [Choosing & benchmarking proxy providers](../topics/proxy-providers-and-benchmarking.md), [Residential, ISP & mobile proxies](../topics/residential-and-mobile-proxies.md), [Akamai, DataDome, Kasada, Imperva & other anti-bots](../topics/anti-bot-systems.md), [TLS, HTTP/2 & browser fingerprinting](../topics/fingerprinting-tls-http2.md), [Stealth & headless browsers](../topics/stealth-and-headless-browsers.md), [CAPTCHAs](../topics/captchas.md), [AI agents, LLMs & AI-powered scraping](../topics/ai-agents-and-llms.md), [Scaling & infrastructure](../topics/scaling-and-infrastructure.md), [Monitoring, maintenance & data quality](../topics/monitoring-and-data-quality.md), [Scraping businesses, careers & the market](../topics/scraping-business-and-careers.md)
 
-> This file is the cleaned source transcript. The AMA Insights analysis on [scrapeops.io/blog](https://scrapeops.io/blog/) is coming soon.
+> 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/why-build-a-web-scraping-api-now/). This file is the cleaned source transcript.
 
 **Credit:** answers by Dom Sakavickas (ScrapeBadger) and Casper (ScrapeBadger), from **Web Scraping Insider AMA #17** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1y3gh1m/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
 
@@ -12564,6 +12564,1496 @@ Credit the guest by name and the source AMA, with a link:
 
 ```text
 Dom Sakavickas (ScrapeBadger) and Casper (ScrapeBadger), Web Scraping Insider AMA #17: "Why Build Another Web Scraping API? with Dom Sakavickas and Casper of ScrapeBadger" (r/WebScrapingInsider, 2026-11-27). https://www.reddit.com/r/WebScrapingInsider/comments/1y3gh1m/
+```
+
+To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
+
+
+
+---
+ama: 18
+title: The Industrialization of Anti-Bot Reverse Engineering with AI, with Erik Dominguez
+guests:
+- reddit: Many-Departure-7791
+  name: Erik Dominguez
+  company: botting.rocks
+  role: Anti-bot security researcher
+date: '2026-12-10'
+reddit: https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/
+article: https://scrapeops.io/blog/anti-bot-reverse-engineering-industrialized/
+topics:
+- proxy-providers-and-benchmarking
+- residential-and-mobile-proxies
+- cloudflare
+- anti-bot-systems
+- fingerprinting-tls-http2
+- captchas
+- ai-agents-and-llms
+- scaling-and-infrastructure
+- monitoring-and-data-quality
+- scraping-business-and-careers
+questions_answered: 21
+---
+
+# AMA #18: The Industrialization of Anti-Bot Reverse Engineering with AI, with Erik Dominguez
+
+**Guests:** Erik Dominguez (Anti-bot security researcher, botting.rocks)  
+**Date:** 2026-12-10 · **Source:** [r/WebScrapingInsider thread](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/)  
+**Topics:** [Choosing & benchmarking proxy providers](../topics/proxy-providers-and-benchmarking.md), [Residential, ISP & mobile proxies](../topics/residential-and-mobile-proxies.md), [Cloudflare](../topics/cloudflare.md), [Akamai, DataDome, Kasada, Imperva & other anti-bots](../topics/anti-bot-systems.md), [TLS, HTTP/2 & browser fingerprinting](../topics/fingerprinting-tls-http2.md), [CAPTCHAs](../topics/captchas.md), [AI agents, LLMs & AI-powered scraping](../topics/ai-agents-and-llms.md), [Scaling & infrastructure](../topics/scaling-and-infrastructure.md), [Monitoring, maintenance & data quality](../topics/monitoring-and-data-quality.md), [Scraping businesses, careers & the market](../topics/scraping-business-and-careers.md)
+
+> 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/anti-bot-reverse-engineering-industrialized/). This file is the cleaned source transcript.
+
+**Credit:** answers by Erik Dominguez (botting.rocks), from **Web Scraping Insider AMA #18** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+
+Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
+
+## Questions
+
+1. [How good is AI actually getting at deobfuscating client-side JS?](#q-19to8rnd4laf9)
+2. [So I keep seeing people say they get less anti-bot enforcement over HTTP/3, have you actually seen that yourself?](#q-19twtpds8wiyp)
+3. [What can they realistically take on now that would have been a nightmare two years ago....and what is still about as slow and painful as it…](#q-19tx9nsmywlq8)
+4. [When it comes to dynamic VM rotation where opcodes change every few hours, can an agent pipeline actually adapt fast enough to keep a…](#q-19tmfiksurksg)
+5. [Who is getting more out of AI right now, scrapers or anti-bot vendors?](#q-19trg8cpyl4hs)
+6. [If this AMA happens again in two years, what do you think will have changed most about how anti-bots work?](#q-19tupts79jq4j)
+7. [I have never really tried reverse engineering an anti-bot myself, it always looked like a load of work and honestly i didnt know enough to…](#q-19tuwx7q6icxx)
+8. [This might be a dumb one, but as i understand it anti-bot companies get paid to keep bots out.](#q-19twwng61ntvm)
+9. [So if AI is making a lot of reverse engineering pretty routine now, what should a Junior person actually spend time learning rn??](#q-19tx6qcaon37o)
+10. [Do you see it becoming a real constraint for ordinary web scraping, or is it mostly going to matter for stuff like checkout?](#q-19tx9mrtrivpg)
+11. [Eric, whats the biggest change you are seeing in the anti-bot market right now?](#q-19txb6cku5zb5)
+12. [Where do the coding agents usually hallucinate the worst during a reverse engineering run?](#q-19tkd9hyo70u9)
+13. [On my side the repairs cost more than the original build ever did. Is that increasingly true for anti-bot work too?](#q-19tt2lyjwrev6)
+14. [I test open source stealth stacks pretty much daily so do have my biases into account ;).](#q-19tunnkk7w9oi)
+15. [Say a service gives you back a cookie and charges per solve, how well does that hold up in practice and when is it worth paying for vs…](#q-19tv0zkab40si)
+16. [What does your reverse engineering process look like?](#q-19tvflmjy00ec)
+17. [Do you believe there is such a thing as „anti-ai“ obfuscation?](#q-19tvwryrylyio)
+18. [I think this is a bigger deal for the open web than people realize — I've written up the standards + legislative push, and simple actions…](#q-19twcr73lqi9x)
+19. [Erik, so i tinker with this stuff on the side and my own setup for reading messy JS… - What is in your regular reverse engineering setup these days?](#q-19twg5b6747wg)
+20. [What parts of reverse engineering are becoming routine with AI, and where do you still need an expert to check the result?](#q-19twoq04inls3)
+21. [Can you describe your testing environment, how do you set yourself up for reverse engineering?](#q-19txa90abnc3o)
+
+---
+
+<a id="q-19to8rnd4laf9"></a>
+## How good is AI actually getting at deobfuscating client-side JS?
+
+*Topics: AI agents, LLMs & AI-powered scraping, Akamai, DataDome, Kasada, Imperva & other anti-bots*
+
+**Asker:**
+
+How good is AI actually getting at deobfuscating client-side JS? I mean past the easy stuff. renamed variables and string arrays are one thing, a custom bytecode VM is thst other.
+
+**Asker:**
+
+If it is making a real dent there, is it still worth paying a team to build and maintain a custom VM? Curious where the line sits between what AI handles in ordinary obfuscated JS and what still takes serious work, the gap looks big to me but i only see my own targets
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx6pp2pvf9c/)
+
+Absolutely. If I were on the defensive side, I would still invest in building and maintaining a sophisticated VM, but I would approach it from a completely different perspective today.
+
+I think there needs to be a much greater emphasis on polymorphism. Having a highly sophisticated VM whose underlying architecture remains relatively static is becoming less economically attractive. Once someone has invested the time to understand that architecture, a significant portion of that research can be reused.
+
+Historically, the complexity of a VM was enough to create a significant barrier to entry because reverse engineering required substantial human labor. That assumption is increasingly being challenged by AI.
+
+If you're spending months developing something that an experienced reverse engineer can understand with a few hundred dollars in AI subscriptions, you really need to reconsider the economics of that investment.
+
+That doesn't mean abandoning obfuscation or custom VMs. It means changing how you measure their effectiveness. How much time are you buying? How much does it cost you to maintain that advantage? And are those resources producing more defensive value than they would elsewhere?
+
+Longer term, I think we're going to see a greater emphasis on signals that are fundamentally harder to fabricate, such as hardware-backed device attestation, cryptographically verifiable claims, and established identity and reputation.
+
+There's a fundamental difference between making a signal difficult to understand and making it difficult to reproduce. Obfuscation primarily addresses the former. I think the latter is where increasingly valuable defensive capabilities will emerge.
+
+Of course, attestation isn't a silver bullet either. A genuine device can still be used for abusive automation. You still need behavioral analysis, server-side intelligence, and historical context to make meaningful decisions.
+
+Personally, I'd still invest in a sophisticated VM, but the last thing I'd want as an anti-bot vendor is for my competitive advantage to depend on someone not being able to figure out what the fuck my JavaScript does. Especially given where AI is heading.
+
+I don't think obfuscation is dead. I just think defenders need to be a lot more critical about what they're getting in return for all that engineering effort. If you're still making those investments based on what reverse engineering looked like five years ago, you're probably solving yesterday's problem.
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx6okj1ph4w/)
+
+AI is surprisingly good at it, even when you're dealing with custom JavaScript VMs. But I think a big part of my success came from having reversed anti-bot systems by hand long before AI coding agents became a thing. I already knew what I was looking for and what needed to be done.
+
+You can't just throw an obfuscated script at an agent and say, "Reverse this and tell me what it does." You need enough domain knowledge to break the problem down into smaller pieces and, more importantly, know whether the results you're getting back are actually correct.
+
+Opus has easily been the most capable model I've worked with for this kind of research. It's like having an A+ senior engineer who understands almost everything you throw at him but occasionally refuses to do his job on moral grounds.
+
+I experienced this firsthand with Shape. There were parts of the research that Opus refused to assist with, but when it came to understanding the VM, execution tracing, and program semantics, it performed considerably better than OpenAI's models and DeepSeek in my experience.
+
+There were probably three or four occasions during the Shape project where Opus generated an entire cybersecurity assessment of what I was doing and then refused to continue. In the beginning, I used to argue with it. By the time I was getting close to finishing Shape, I was just like, "Alright, no problem. Thank you very much for your service," and I'd close the session.
+
+As much as I like Opus and think it's an incredibly capable coding model, it honestly became exhausting. I felt like I was constantly walking on eggshells. Is it going to complain about this? Is it going to refuse to work? Is my account going to get flagged? At some point, I just got tired of having to think about all that while trying to get my research done.
+
+I'm pretty model-agnostic. When I'm deep into a project, I'll usually have three or four different coding harnesses running at the same time. Claude Code, Codex, DeepSeek's harness, OpenCode, and occasionally CommandCode.
+
+I cycle through subscriptions depending on my workload. When I'm not working on anything particularly demanding, I'll downgrade to the regular $20 plans, maybe keep a $100 subscription, and cancel whatever I'm not using. When I'm deep into another research project, I'll start adding subscriptions again. There's no point in paying hundreds of dollars a month for inference capacity you're barely using.
+
+The only API I use directly is DeepSeek, and even then I'm pretty careful with it. You can rack up a surprisingly large bill if you start outsourcing everything to DeepSeek just because it's cheap and fast.
+
+Eventually, I'd like to move toward something like Pi and have more control over my own harness rather than relying entirely on the mainstream coding harnesses.
+
+Every time I start a new project, I like to experiment with my setup. A considerable amount of my time at the beginning of a project is actually spent figuring out what tools I want to use, how I want to structure my environment, and what I want to do differently this time around.
+
+A lot of that is just me brainstorming with AI over voice, pasting GitHub repositories, throwing ideas at Codex, taking its responses to Opus and asking what it thinks, and going back and forth until I've broken everything down to an absurd level of detail.
+
+Horrible practice sometimes, I know. It's something I'm actively trying to fix. I have a bad habit of endlessly optimizing how I'm going to work instead of just getting to work. Ironically, my obsession with efficiency sometimes makes me incredibly inefficient.
+
+It also gets a little weird when you've been locked into a project for days on end. You start getting sucked into this endless AI feedback loop. At one point during the Shape project, I remember thinking to myself, "Holy shit, I've spent more time talking to AI than I've spent talking to actual human beings."
+
+My setup is still relatively bare-bones. I have a few skills, but I think a lot of the hype around elaborate agent configurations is overrated. Understanding the strengths, weaknesses, and limitations of the models you're working with is far more valuable.
+
+What's interesting about doing cybersecurity research right now is that sometimes the biggest source of friction isn't even the intelligence of the model anymore. It's wondering whether the damn thing is going to do the work, refuse halfway through, get your account flagged, or inadvertently sabotage hours of progress.
+
+---
+
+<a id="q-19twtpds8wiyp"></a>
+## So I keep seeing people say they get less anti-bot enforcement over HTTP/3, have you actually seen that yourself?
+
+*Topics: TLS, HTTP/2 & browser fingerprinting, Akamai, DataDome, Kasada, Imperva & other anti-bots, Residential, ISP & mobile proxies*
+
+**Asker:**
+
+Welcome to the sub Erik!
+
+So I keep seeing people say they get less anti-bot enforcement over HTTP/3, have you actually seen that yourself? If there is a gap, is it mostly a rollout thing that closes once vendors catch up, and how would you test it so the protocol is the only thing that changes, same IP and same session?
+
+A lot of residential IP providers out there still only make their requests through TCP and I'm wondering if switching to providers who use UDP would be better?
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19u4mt5aj4lc4/)
+
+I haven't done enough testing around HTTP/3 to give you a definitive answer. I'd recommend reaching out to my former coworker, <https://peet.ws>. He's much more knowledgeable in this area and would be a better person to answer this question.
+
+---
+
+<a id="q-19tx9nsmywlq8"></a>
+## What can they realistically take on now that would have been a nightmare two years ago....and what is still about as slow and painful as it…
+
+*Topics: Akamai, DataDome, Kasada, Imperva & other anti-bots, AI agents, LLMs & AI-powered scraping*
+
+**Asker:**
+
+Say one good engineer picks up a new anti-bot to reverse today. What can they
+realistically take on now that would have been a nightmare two years ago....and what is still about as slow and painful as it was back then? And which models and versions are you basing that on? I would guess the answer shifts a lot between them. l assume it is always a big jump on the easy targets. Maybe not always, but often, and the gains I would trust are the ones that hold up on a hard target, past the demo
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19u4muib6598l/)
+
+One of the biggest improvements for me has been the reduction in context switching between low-level implementation details and higher-level reasoning. You can delegate a lot of the tedious work now and concentrate more on the bigger picture.
+
+The challenge is having proper guardrails, evals and verification mechanisms in place, especially when dealing with harder targets. You need to be able to independently verify that the work is correct and that you're actually making progress.
+
+I also think a lot of it is coming down to economics now. Reverse engineering at this pace can get pretty expensive. You have to spend a considerable amount on inference to remain competitive with others operating at the same speed.
+
+I've primarily been using Claude Code and Codex for orchestration and DeepSeek for some of the delegated workloads.
+
+The bottleneck is increasingly shifting from how much work an individual engineer can do manually to how effectively they can orchestrate, verify and finance that work.
+
+---
+
+<a id="q-19tmfiksurksg"></a>
+## When it comes to dynamic VM rotation where opcodes change every few hours, can an agent pipeline actually adapt fast enough to keep a…
+
+*Topics: Akamai, DataDome, Kasada, Imperva & other anti-bots, AI agents, LLMs & AI-powered scraping*
+
+**Asker:**
+
+When it comes to dynamic VM rotation where opcodes change every few hours, can an agent pipeline actually adapt fast enough to keep a solver live in production, or is it still mostly an offline research aid
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx6xwpf943p/)
+
+This is actually where I think the industrialization of reverse engineering gets particularly interesting.
+
+Back in the day, you were heavily dependent on humans. Every time an anti-bot vendor pushed an update, someone had to go back, figure out what changed, and update the implementation. Now a considerable amount of that work can be handled by agents.
+
+The thing is, anti-bot vendors aren't reinventing their entire architecture every few hours. Take Cloudflare, for example. In my experience, most changes are incremental, and a significant portion of your previous research remains applicable.Except for the most reason ones.
+
+It's when they introduce a major architectural change that things get interesting again and you need considerably more human involvement.
+
+What I find even more interesting is where this could eventually go. I wouldn't be surprised if we started seeing smaller, specialized models trained specifically for anti-bot research such as their scripts and sdks. Why pay for frontier-level intelligence every time you need to investigate something relatively narrow and repetitive?
+
+Now, if you're on the defensive side and you're still operating under the assumption that reverse engineering requires the same amount of time, money, and human labor that it did a few years ago, you're probably cooked.
+
+I'd be taking a really hard look at my own engineering pipeline. How quickly can we ship changes? How quickly can we evaluate whether those changes are actually effective? How much defensive value are we getting out of all this additional complexity?
+
+Of course, both sides have access to AI, and defenders still have access to data and intelligence that reverse engineers don't. But having access to AI and being able to effectively integrate it into your engineering processes are two completely different things.
+
+Ultimately, I think we're moving away from a competition between individual reverse engineers and defense engineers toward a competition between the engineering pipelines on both sides. How quickly, reliably, and economically those pipelines can operate is going to matter a hell of a lot more moving forward.
+
+---
+
+<a id="q-19trg8cpyl4hs"></a>
+## Who is getting more out of AI right now, scrapers or anti-bot vendors?
+
+*Topics: AI agents, LLMs & AI-powered scraping, Akamai, DataDome, Kasada, Imperva & other anti-bots, Monitoring, maintenance & data quality*
+
+**Asker:**
+
+Hi Erik and everyone, I am posting this early, as I might not be able to make it on AMA day.
+
+Who is getting more out of AI right now, scrapers or anti-bot vendors. I would assume it speeds up some of the research and maintenance on the scraping side.... but the vendor teams have access to the same tools and can build, test and ship changes faster.
+
+And are those gains roughly cancelling each other out, or is one side pulling ahead? Well, maybe too early to say, but I would like to hear what you actually see
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx6zxu2qjnm/)
+
+I think you're assuming everyone is playing on a level playing field and moving at the same pace, which isn't necessarily the case.
+
+A lot of these anti-bot companies have been around for years. Their infrastructure, CI/CD pipelines, and engineering processes were built way before AI coding agents were a thing. Just because their engineers have access to Claude doesn't mean they can suddenly ship changes ten times faster.
+
+There's a pretty big difference between some guy starting a project from scratch with Claude and an engineer at an established anti-bot company who has to deal with legacy code, internal policies, approvals, and all the bureaucracy that comes with it. One can spend the entire weekend rewriting his shit without having to answer to anybody.
+
+That doesn't mean defenders are losing, though. They still have years of data and intelligence that you can't just replicate with AI. But right now, I think individuals and smaller teams are getting a lot more mileage out of AI simply because they have less shit slowing them down and less bullshit to deal with.
+
+---
+
+<a id="q-19tupts79jq4j"></a>
+## If this AMA happens again in two years, what do you think will have changed most about how anti-bots work?
+
+*Topics: TLS, HTTP/2 & browser fingerprinting, Akamai, DataDome, Kasada, Imperva & other anti-bots, Choosing & benchmarking proxy providers*
+
+**Asker:**
+
+Prediction question, so please mark which parts you already see happening and which parts are a guess (I promise not to hold you to the guesses :D ). If this AMA happens again in two years, what do you think will have changed most about how anti-bots work?
+
+Do browser fingerprints still matter as much, or does more of the decision move to behavior, reputation, or something else? And is anything getting a lot of hype right now that you do not see moving things much? umm... that is a lot of questions from my side, FWIW the guess parts are the fun ones
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx76pjul6v4/)
+
+Over the next two years, I think we're going to see a lot more companies bring things in-house, whether that's their own solvers, browser patches, or more of their execution stack. I think browsers will become increasingly commoditized, access to reputable proxy networks will become more restrictive, and we'll see much stricter KYC across infrastructure providers.
+
+If you really think about browser fingerprinting, there's only so much surface area to work with at any given time. Obviously, Chrome introduces new APIs and things change, but it's not like there's an endless supply of meaningful new signals. A lot of what historically gave companies an advantage was simply the amount of research required. AI is bringing down that cost significantly, so I wouldn't be surprised if a lot of these browser implementations eventually converge in terms of capabilities.
+
+But when people talk about beating an anti-bot, what exactly are they beating? Browser fingerprinting is only one piece of the puzzle. You have TLS, TCP, IP reputation, behavioral analysis, session history, identity, and a bunch of other stuff that goes into making a decision. And that decision isn't necessarily static either.
+
+With client-side JavaScript, you at least have visibility into what the script is collecting. What happens on the server, how those signals are correlated, and how much weight is assigned to each of them is another story. Unless you have visibility into the server-side logic, a lot of your conclusions are ultimately educated guesses.
+
+That's why I think identity, reputation, behavioral analysis, and device attestation are going to become increasingly important. We're already seeing the industry move in that direction. If I had to put a rough number on it, I'd predict that those capabilities will account for 80% of the defensive value, with traditional fingerprinting and browser-level stealth detection accounting for the remaining 20%. Obviously, I'm not claiming that's the actual distribution today, but that's where I see things heading.
+
+As far as what's overhyped, probably generic web scraping. I think demand for web data will continue growing, but that doesn't necessarily mean the margins on extracting it will. You're already seeing proxy providers move up the stack and offer scraping services themselves. Now you're competing with the same companies you're buying your infrastructure from.
+
+If everybody can scrape the same shit, including your own infrastructure provider, where exactly is your competitive advantage?
+
+---
+
+<a id="q-19tuwx7q6icxx"></a>
+## I have never really tried reverse engineering an anti-bot myself, it always looked like a load of work and honestly i didnt know enough to…
+
+*Topics: Akamai, DataDome, Kasada, Imperva & other anti-bots, AI agents, LLMs & AI-powered scraping*
+
+**Asker:**
+
+Hi Erik, thanks for doing this!
+
+i have never really tried reverse engineering an anti-bot myself, it always looked like a load of work and honestly i didnt know enough to tell if it was worth the hassle haha
+
+how long does a typical job take, how much of that is your own time, and what do you spend on tools? and do those numbers swing massively depending on the site or the anti-bot? idk maybe its probly different every time
+
+**Community member:**
+
+Nice one above.. also when is it actually worth learning this in-house when a scraping API already handles it for you?? like what would make you say ok yes go learn it, and what makes it a waste of time. dont wanna sink weeks into something that ends up a dead end soooo
+
+Even in the last AMA, Dom or Casper said something along the lines of.. its not straightforward to do it inhouse, but its worth it because it will be much more reliable..
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx7a5q44hz9/)
+
+I wish I had a crystal ball, man. I think it's worth understanding how all this stuff works, even if you don't end up building it yourself. Some people build everything in-house, some duct-tape a bunch of open-source projects together with Claude, and others are perfectly happy paying for an API or plugging in an MCP server. It really depends on what you're trying to do and how much time and money you're willing to throw at it.
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx79fkknbwl/)
+
+It varies quite a bit depending on the anti-bot, your experience, and what you're actually trying to accomplish.
+
+Before AI, some of my research projects would drag on for months or even years. Shape is a particularly good example because it was an older research project that I essentially revitalized with AI. Once I picked it back up, some of the hardest parts of the project took me roughly two weeks.
+
+Granted, I wasn't starting from zero. I already had years of experience reversing anti-bot systems and a considerable amount of previous research to build on.
+
+In terms of expenses, my setup during that project was roughly:
+
+* $100–$150 in DeepSeek API usage.
+* $200 Claude Max subscription for Claude Code.
+* $200 ChatGPT Pro subscription for Codex.
+* Two OpenCode subscriptions and three CommandCode subscriptions, in the $5–$10 range each.
+
+So roughly $525–$600 in subscriptions and API usage. Nothing particularly extravagant considering the amount of engineering work that was being done.
+
+The interesting thing is that once you've reversed a handful of anti-bot systems, you start noticing how much they have in common. The implementations vary in complexity, but you're not necessarily learning an entirely new discipline every time.
+
+When I'm really locked into a project, I can easily spend eight hours a day working with agents. I'm writing considerably less code by hand, but I'm still actively involved in the research and engineering decisions.
+
+My biggest problem nowadays is that things that used to keep me intellectually stimulated for weeks can now be accomplished relatively quickly. So I just end up looking for increasingly ridiculous shit to work on.
+
+---
+
+<a id="q-19twwng61ntvm"></a>
+## This might be a dumb one, but as i understand it anti-bot companies get paid to keep bots out.
+
+*Topics: Scraping businesses, careers & the market, Akamai, DataDome, Kasada, Imperva & other anti-bots, AI agents, LLMs & AI-powered scraping*
+
+**Asker:**
+
+this might be a dumb one,
+
+but as i understand it anti-bot companies get paid to keep bots out. is there really money in helping a shop let certain bots in and if there is who ends up paying for it, the shop or the bot company or somebody else
+
+every new tool is another monthly fee for a small business so i want to know whos paying before i get excited
+
+I missed the last AMA, Thanks for at-least announcing it in advance on newsletter.
+
+Cheers.
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19u4mw3v2fabk/)
+
+Not a dumb question at all. Take a look at Foil, which just launched. They're already playing both sides of the market, offense and defense. I think we'll see more companies moving in this direction.
+
+Historically, anti-bot vendors have been paid to prevent losses. Now there's an opportunity to monetize the other side of that equation.
+
+If an agent represents a consumer with purchasing intent, blocking that agent potentially means losing revenue.
+
+As for who pays, I don't necessarily think it has to be the merchant. Agent providers could pay for trusted access, payment networks could monetize the transactions, and security vendors could introduce performance-based pricing.
+
+I think the real opportunity for anti-bot companies is going from protecting revenue to also facilitating it.
+
+I'm actually exploring some of these economic incentives in an essay I'm currently writing.
+
+---
+
+<a id="q-19tx6qcaon37o"></a>
+## So if AI is making a lot of reverse engineering pretty routine now, what should a Junior person actually spend time learning rn??
+
+*Topics: AI agents, LLMs & AI-powered scraping, Akamai, DataDome, Kasada, Imperva & other anti-bots*
+
+**Asker:**
+
+Hi Erik!! so if AI is making a lot of reverse engineering pretty routine now, what should a Junior person actually spend time learning rn??
+
+Like which parts can i just let the AI do, and which parts do i still need to really Understand before i can tell if what it gave me is right?
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19u4mwzy97t35/)
+
+Honestly, I don't have a great answer to this because it's increasingly difficult for me to put myself in the shoes of someone starting from scratch today.
+
+I think a lot of the next generation of engineers will be self-taught through LLMs. Your LLM will essentially become your teacher, and I don't really see people learning the same way I did anymore.
+
+There are also more and more agent skills specifically designed for reverse engineering. One thing I'd recommend is exploring those skills and reverse engineering repositories on GitHub. From there, you can extrapolate which concepts and technical topics are worth studying and use LLMs to guide you through them.
+
+Honestly, it's difficult to give someone a definitive roadmap when the way we acquire and apply technical knowledge is changing so rapidly.
+
+---
+
+<a id="q-19tx9mrtrivpg"></a>
+## Do you see it becoming a real constraint for ordinary web scraping, or is it mostly going to matter for stuff like checkout?
+
+*Topics: AI agents, LLMs & AI-powered scraping, Akamai, DataDome, Kasada, Imperva & other anti-bots, Scaling & infrastructure*
+
+**Asker:**
+
+hmm Web Bot Auth keeps coming up, sites giving signed agents better access. Do you see it becoming a real constraint for ordinary web scraping, or is it mostly going to matter for stuff like checkout?
+
+Oh and one more thing, what would have to happen for signing to actually change who gets access to public pages? The part I worry about is public pages ending up behind a signature and... well, you know
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19u4mxivt9fk5/)
+
+I've always been somewhat skeptical of Web Bot Auth becoming a universal standard for accessing the web. I think the biggest problem is the misalignment of economic incentives.
+
+Smaller agent platforms have a strong incentive to partner with anti-bot vendors because enterprise customers value stability, verifiable identity and contractual guarantees. Having these agreements in place makes it considerably easier to sell reliable access as an enterprise feature.
+
+Anti-bot vendors benefit from these partnerships as well. It gives them another product to sell, strengthens their position within existing infrastructure and allows them to participate in the growing agent economy.
+
+But for larger consumer agent platforms with significant mass-market adoption, the incentives are very different. Why would they want to make general-purpose browsing dependent on another company's authorization infrastructure?
+
+I think Web Bot Auth has a much stronger proposition for transactional workflows like checkout, where identity and trust have measurable economic value. I'm far more skeptical of it becoming a universal requirement for accessing public information.
+
+The technology isn't necessarily the problem. The incentives between the parties involved are fundamentally misaligned.
+
+---
+
+<a id="q-19txb6cku5zb5"></a>
+## Eric, whats the biggest change you are seeing in the anti-bot market right now?
+
+*Topics: Scraping businesses, careers & the market, Akamai, DataDome, Kasada, Imperva & other anti-bots, AI agents, LLMs & AI-powered scraping*
+
+**Asker:**
+
+Sorry stuck with reddit age verification prompts.
+
+Eric, whats the biggest change you are seeing in the anti-bot market right now? Vendors have traditionally been paid to keep automation out. Is there a real business in helping merchants let certain bots in? imo that only works if somebody can show a merchant the revenue, so if there is one, who ends up getting paid for it
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19u4my8wt68zm/)
+
+I think anti-bot vendors are realizing there's money to be made on both sides. Why limit yourself to preventing fraud when you can also facilitate transactions?
+
+The merchant doesn't necessarily have to be the one paying. Agent platforms, payment networks and anti-bot vendors all have an economic incentive to make legitimate automation work.
+
+But you're right. If you can't demonstrate incremental revenue to the merchant, what's the incentive for them to adopt another solution?
+
+What interests me is how companies that weren't traditionally competitors are now going after the same economic opportunities. I'm actually exploring this in an essay I'm writing right now.
+
+---
+
+<a id="q-19tkd9hyo70u9"></a>
+## Where do the coding agents usually hallucinate the worst during a reverse engineering run?
+
+*Topics: AI agents, LLMs & AI-powered scraping, Akamai, DataDome, Kasada, Imperva & other anti-bots*
+
+**Asker:**
+
+where do the coding agents usually hallucinate the worst during a reverse engineering run? i'd imagine custom bitwise math or weird control flow flattening tricks them into making confident assumptions about state that just aren't true
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx7gz4or668/)
+
+Funny enough, this lines up almost exactly with where I've experienced the most hallucinations.
+
+I've always taken the longer route when reverse engineering anti-bot JavaScript. Deobfuscation is usually my first step. Before AI, I used to write all the AST transformations by hand. I prefer working with a cleaner representation of the code rather than trying to reason about everything in its obfuscated form.
+
+The two areas where I've experienced the most hallucinations are identifying cryptographic algorithms and tracing complex JavaScript VMs.
+
+Is this MurmurHash3? Is it SHA-256? Are they using ChaCha20, AES, or some custom XOR-based scheme? An agent will sometimes confidently identify an algorithm based on a few familiar patterns, even though the actual implementation behaves differently. I've had multiple agents independently analyze the same code, only to discover that they were all confidently wrong. Apparently, consensus doesn't always mean correctness.
+
+VM tracing was probably where I burned the most tokens and spent the most time correcting agents. When you're dealing with a sufficiently complex VM, you really need to understand its architecture and execution semantics yourself. Agents will make assumptions about the execution state, instruction behavior, or control flow that sound perfectly reasonable until you look at the actual trace.
+
+The frustrating part is that they'll sometimes spend hours engineering a solution around an incorrect assumption rather than questioning the assumption itself. I've seen agents write an entire implementation, add tests, congratulate themselves on passing those tests, and then discover that we were testing the wrong behavior all along.
+
+The number of times I've gone absolutely ballistic on my agents is embarrassing. "What the fuck are you doing? Do you think I'm fucking retarded or something, dude? Come on." There's something particularly infuriating about watching an agent burn through your tokens, confidently announce that it has solved the problem, and then realizing you're further away from the solution than when you started.
+
+I've always considered myself pretty good at spotting bullshit, but these agents are some of the best bullshitters I've ever encountered. Never in a million years did I think I'd spend my evenings arguing with a terminal.
+
+Funny enough, when it comes to individual browser signals, I rarely encounter these problems. The models probably know more about browser APIs than I do at this point.
+
+I'm not babysitting agents all day, though. It's really in those particular areas that I have to be locked in. For most of the other engineering work, I admittedly become a glorified MITM proxy between agents. One writes the code, another reviews it, and I sit there drinking my coffee while watching random YouTube videos on my other monitor lol.
+
+---
+
+<a id="q-19tt2lyjwrev6"></a>
+## On my side the repairs cost more than the original build ever did. Is that increasingly true for anti-bot work too?
+
+*Topics: Akamai, DataDome, Kasada, Imperva & other anti-bots*
+
+**Asker:**
+
+getting a scraper working once is the easy bit, the annoying part is going back every time something change. on my side the repairs cost more than the original build ever did. is that increasingly true for anti-bot work too? has AI made the first reverse engineering quick enough that keeping a solver reliable is where most of the effort goes now
+
+Thanks u/Many-Departure-7791 and u/ian_k93
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx7hqz605xh/)
+
+I think AI has made maintenance just as easy as the initial reversing, if not easier. It really depends on the anti-bot. Some push updates constantly, some are reactive, and others follow a more planned release cycle. Occasionally they'll do a major architectural overhaul, but most changes aren't that significant. If you've been reversing the same anti-bot for a few years, a lot of the work has already been done.
+
+Ironically, one of the bigger challenges moving forward might not even be the complexity of the updates themselves, but how restrictive frontier models become when it comes to anti-bot research.
+
+---
+
+<a id="q-19tunnkk7w9oi"></a>
+## I test open source stealth stacks pretty much daily so do have my biases into account ;).
+
+*Topics: AI agents, LLMs & AI-powered scraping, Scaling & infrastructure*
+
+**Asker:**
+
+hey Erik, i test open source stealth stacks pretty much daily so do have my biases into account ;).
+
+is open source stealth still viable if you need it to work reliably, i imagine vendors can test against the popular public libraries pretty easily, especially now.
+
+so 2 separate things really, does that push serious teams toward **running their own stack or paying for a commercial one**, and do the public projects still keep up or not
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx7lzwjppfo/)
+
+Nowadays, people are looking for a complete solution that their agents can just pick up and use. They're not necessarily interested in understanding what makes a browser stealthy. They'll look at the README, see what the project claims to support, and decide whether it's good enough for their use case.
+
+I'd imagine most developers would prefer a decent open-source solution over paying for a closed-source browser. If they're going to pay, they'd probably rather pay for managed infrastructure and not have to worry about maintaining it themselves.
+
+But for companies where reliable web access is critical to the business, I think we're going to see more of them hiring for that expertise directly and bringing the engineering in-house. They want someone who can work within their security policies, engineering practices, existing infrastructure, and have access to their internal data.
+
+I honestly think it's becoming easier to get hired as a full-time employee for that expertise than it is to sell stealth as a standalone service.
+
+As for whether open-source projects can keep up, I think they absolutely can. If you look at the ecosystem right now, a lot of these projects borrow heavily from one another. With AI, it's become ridiculously easy to study existing projects and incorporate ideas from them.
+
+Whenever I'm starting a new project, I'll have Claude Code or Codex look for existing projects on GitHub and evaluate their approaches. Sometimes I'll spend hours doing this and end up borrowing ideas from several different projects. I don't know how efficient that is, but I admittedly spend a lot of time doing it.
+
+I've actually been starring more repos than ever while barely reading any READMEs lol.
+
+---
+
+<a id="q-19tv0zkab40si"></a>
+## Say a service gives you back a cookie and charges per solve, how well does that hold up in practice and when is it worth paying for vs…
+
+*Topics: Akamai, DataDome, Kasada, Imperva & other anti-bots, CAPTCHAs, Cloudflare*
+
+**Asker:**
+
+Yo!
+
+say a service gives you back a cookie and charges per solve, how well does that hold up in practice and when is it worth paying for vs doing the work in-house?
+
+what im most curious about is what i would still have to own once i plug one in, idontknow how much of the pain just stays on my side
+
+ngl paid solvers look tempting for an MVP.
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx7nabyisqs/)
+
+It really depends on the anti-bot and the mechanism you're dealing with. Shape uses site-specific headers (`x-<site-id>-a`, `x-<site-id>-b`, `x-<site-id>-c`, etc.), Cloudflare uses the `cf_clearance` cookie, and other systems have different types of challenges.
+
+The cookie approach makes sense when you're dealing with a relatively binary challenge where you receive some proof that you've passed it. But not every anti-bot operates on a simple pass-or-block basis. You still have behavioral analysis, session management, network reputation, and continuous server-side scoring. Passing a challenge doesn't necessarily mean the anti-bot trusts you.
+
+For an MVP, I can understand why paying for a solver is attractive. Otherwise, you're taking on the research and maintenance costs yourself.
+
+Personally, I've never been particularly interested in running a solver business that's open to the public. Beyond the technical side, you have to worry about who your customers are, what they're using your service for, KYC, abuse prevention, and potential liability. Nah bro, I'm good off that.
+
+---
+
+<a id="q-19tvflmjy00ec"></a>
+## What does your reverse engineering process look like?
+
+*Topics: AI agents, LLMs & AI-powered scraping*
+
+**Asker:**
+
+What does your reverse engineering process look like? What are your most used tools? How do you structure things and keep track of findings?
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx7qwemfabk/)
+
+As I mentioned in another answer, I'm pretty model-agnostic. I generally use coding harnesses in their bare-bones form. I'm not particularly loyal to any of them, and I think it makes more economic sense to maintain multiple subscriptions than to rely entirely on API usage.
+
+A lot of the time, I'll use Codex or Claude Code as my manager or orchestrator, with other coding agents handling the implementation. Those workers are typically running DeepSeek through OpenCode, CommandCode, or occasionally the DeepSeek API.
+
+I have them communicate through a relatively simple goal bus. I don't need every agent to have frontier-level intelligence. Different models have different strengths, costs, and limitations.
+
+I typically maintain two separate repositories. One contains whatever I'm actually building, whether that's a deobfuscator, a disassembler, or a tracing tool. The other is essentially my research and orchestration environment.
+
+When you're working with multiple agents for days or weeks, you end up generating an insane amount of shit. Research notes, Markdown files, logs, session histories, diagnostic scripts, experimental artifacts, temporary workspaces, etc.
+
+A lot of that stuff is disposable, some of it is worth keeping, and very little of it belongs in the actual engineering repository. I'd rather keep the two separate than constantly have to clean up whatever the agents are polluting my project with.
+
+Disk space has also become a surprisingly annoying problem for me, especially when working with Rust. Between multiple workspaces, compilation artifacts, debug builds, and incremental compilation caches, these agents will absolutely eat through your disk space.
+
+My CPU is also frequently sitting at 100% utilization because I have multiple agents compiling, running tests, and doing their own experiments simultaneously.
+
+Everyone talks about inference costs and tokens, but eventually you're dealing with good old-fashioned CPU, memory, and disk pressure.
+
+I've gotten to the point where I sometimes have an agent dedicated to monitoring and cleaning up disk space. Apparently, managing an AI engineering team also involves hiring an AI janitor lol.
+
+As far as keeping track of findings, I try to retain the research that's actually valuable so agents aren't repeatedly burning tokens rediscovering shit we already figured out three days ago.
+
+Keeping that research organized and separating verified findings from speculation is probably more important to me than having some elaborate orchestration framework. The orchestration itself can be pretty damn simple.
+
+---
+
+<a id="q-19tvwryrylyio"></a>
+## Do you believe there is such a thing as „anti-ai“ obfuscation?
+
+**Asker:**
+
+Hey erik, peet here.
+Do you believe there is such a thing as „anti-ai“ obfuscation?
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx7ttrlhq83/)
+
+I think you can make obfuscation more expensive for AI to reverse, but I don't think you can make it AI-proof.
+
+What I'd find particularly interesting is seeing anti-bot vendors experiment with specialized inference hardware. Look at what Taalas did with Llama 3.1 8B, generating upwards of 15,000 tokens per second. Imagine what defenders could eventually do with that kind of inference speed and models specifically trained for defensive code generation.
+
+Obviously, generating code quickly and generating effective protections are two different things, but it's interesting to think about how that could change the economics on the defensive side.
+
+At the end of the day, we're still playing the same cat-and-mouse game. AI just changes how fast and how economically both sides can play it.
+
+---
+
+<a id="q-19twcr73lqi9x"></a>
+## I think this is a bigger deal for the open web than people realize — I've written up the standards + legislative push, and simple actions…
+
+*Topics: Akamai, DataDome, Kasada, Imperva & other anti-bots, TLS, HTTP/2 & browser fingerprinting*
+
+**Asker:**
+
+Hey Erik — so glad you're doing this AMA, looking forward to this! My read is that fingerprinting has become an arms race the detection side can't win on its own, so the effort is shifting to the network and identity layer — the checks that happen *before* a site even serves the obfuscated sensor a scraper would reverse-engineer. Through standards groups like the IETF, bot blockers and browser makers are collaborating to change the plumbing of the internet so a visitor can present a cryptographic token that attests it's "human or an authorized bot." The risk is that any browser that doesn't present one gets treated as a bot by default. In parallel, legislation is moving fast to fine "stealth" bots. My worry is the bar for what counts as a punishable "stealth bot" is drawn broad enough to sweep in legitimate, beneficial scrapers. I think this is a bigger deal for the open web than people realize — I've written up the standards + legislative push, and simple actions people can take, here: [http://openweb.mckenna.nyc](http://openweb.mckenna.nyc/) My question is -- how much do you know about the new tech strategy underpinning the new internet plaumbing being hashed out?  How soon do you think it will affect anti-bot work and stealth scraping?  And do you think the WAF vendor strategy of fingerprinting the actual browser request (from ~monthly firefox/chrome/chromium releases) will change how custom browser spoofing is architected?  Best, Sarah
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx7vzb3ipds/)
+
+Hey Sarah! Glad to see you here. I definitely agree with you. As I mentioned in another reply, I think we're going to see a significant migration of value away from traditional fingerprinting and toward trust, identity, behavioral analysis, and device attestation.
+
+If I had to put a rough number on it, I'd say those capabilities will eventually account for 80% of the defensive value, with traditional fingerprinting and stealth detection accounting for the remaining 20%.
+
+The challenge is distinguishing legitimate automation from abuse without compromising the openness of the web. Everyone seems to be talking about the technical side of this, but I think the regulatory side could end up having just as much of an impact, if not more.
+
+Glad you're bringing attention to it!
+
+---
+
+<a id="q-19twg5b6747wg"></a>
+## Erik, so i tinker with this stuff on the side and my own setup for reading messy JS… - What is in your regular reverse engineering setup these days?
+
+*Topics: AI agents, LLMs & AI-powered scraping, Akamai, DataDome, Kasada, Imperva & other anti-bots*
+
+**Asker:**
+
+okay Erik, so i tinker with this stuff on the side and my own setup for reading messy JS is basically a beautifier and a lot of console.log (works, at least for me).
+
+- What is in your regular reverse engineering setup these days?
+
+- What do you use to read messy JS and check you have understood it properly?
+
+- Any open-source tools you use all the time, or newer ones you would put on the must-have list?
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx8ub1wwmx0/)
+
+Nothing wrong with a beautifier and console.log lol.
+
+I covered my agent setup in another reply, but when it comes to JavaScript itself, I still use Chrome DevTools and Node.js for running isolated experiments. For AST work, I've largely moved away from Babel and now use Oxc in Rust.
+
+I've always preferred deobfuscating JavaScript before attempting to understand it. Before AI, I would write all my AST transformations by hand. Nowadays, agents handle a lot of that work, and I've been building most of my own research tooling in Rust.
+
+As far as verifying my understanding, I put a lot more trust in actual execution traces and experimental results than whatever explanation an agent gives me. Having three different models agree on something doesn't necessarily mean any of them are right.
+
+I don't really have a universal list of must-have tools. My setup changes depending on what I'm researching. Sometimes the tooling I end up building is more interesting to me than the thing I originally set out to reverse engineer.
+
+---
+
+<a id="q-19twoq04inls3"></a>
+## What parts of reverse engineering are becoming routine with AI, and where do you still need an expert to check the result?
+
+*Topics: Akamai, DataDome, Kasada, Imperva & other anti-bots*
+
+**Asker:**
+
+What parts of reverse engineering are becoming pretty routine with AI now... and where do you still need someone who really knows their stuff to steer it, make sense of what comes back, and tell whether its actually right? the output always LOOKS right, thats what worries me.. ugh
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx8rygkg4qr/)
+
+I touched on this in another reply, but a lot of the engineering work surrounding reverse engineering has become pretty routine with AI. Writing AST transformations, building research tooling, documenting findings, etc.
+
+Where you still need experience is knowing what questions to ask and whether the answers you're getting make any fucking sense.
+
+I've had multiple agents agree on something, produce an implementation, write tests for it, and still be completely wrong. The tests passed because they were testing their own incorrect assumptions.
+
+That's probably the most dangerous part. The less familiar you are with the subject matter, the more impressive the output looks.
+
+---
+
+<a id="q-19txa90abnc3o"></a>
+## Can you describe your testing environment, how do you set yourself up for reverse engineering?
+
+*Topics: AI agents, LLMs & AI-powered scraping, Akamai, DataDome, Kasada, Imperva & other anti-bots*
+
+**Asker:**
+
+Can you describe your testing environment, how do you set yourself up for reverse engineering?
+
+**Erik Dominguez (botting.rocks)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19u4mxuuargu8/)
+
+I'm currently doing most of my research on a MacBook Pro with 48GB of RAM. I've moved a lot of my tooling to Rust and use Oxc for most of my AST work.
+
+I spend a lot of time reversing different protection mechanisms, whether they're client-side or server-side. I genuinely enjoy figuring out how things work, understanding the different flows and piecing everything together. I use mitmproxy, Charles Proxy, Wireshark and browser DevTools quite a bit.
+
+On the AI side, I've been using Claude Code, Codex and DeepSeek. I try not to be too loyal to any particular harness. With every new project, I'm constantly experimenting with different tools, models and setups.
+
+That's one of the liberties I give myself when doing independent research. I like having that flexibility.
+
+---
+
+## Questions without an expert answer
+
+Asked during the AMA but not answered by a guest. Useful for future AMAs and content.
+
+- Does that push serious teams toward their own stack or a paid one, or do the public projects still keep up reliably? · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx0pv7g4umb/)
+- For anyone who hasn't come across your work before, could you give us a quick intro? · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tx984ukxwqr/)
+- I mean if two solver providers both say they are "reliable", what would you actually measure over a few weeks to tell which one is doing… · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19twtgcob5tkw/)
+- View in your timezone: [This Thursday, December 10, at 10:00 AM PST][1] [1]: · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/comment/19tkblrp13nr5/)
+
+---
+
+## How to cite
+
+Credit the guest by name and the source AMA, with a link:
+
+```text
+Erik Dominguez (botting.rocks), Web Scraping Insider AMA #18: "The Industrialization of Anti-Bot Reverse Engineering with AI, with Erik Dominguez" (r/WebScrapingInsider, 2026-12-10). https://www.reddit.com/r/WebScrapingInsider/comments/1ybsf4v/
+```
+
+To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
+
+
+
+---
+ama: 19
+title: 'Layered Scraping: How We Crawl and Chunk Thousands of Websites at Scale Without
+  Getting Blocked with Kevin Kirchhoff of noord'
+guests:
+- reddit: kevin-ki
+  name: Kevin Kirchhoff
+  company: noord
+  role: Managing Director
+date: '2026-12-14'
+reddit: https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/
+article: https://scrapeops.io/blog/layered-web-scraping-architecture/
+topics:
+- proxy-providers-and-benchmarking
+- residential-and-mobile-proxies
+- anti-bot-systems
+- fingerprinting-tls-http2
+- stealth-and-headless-browsers
+- ai-agents-and-llms
+- scaling-and-infrastructure
+- scraping-business-and-careers
+questions_answered: 23
+---
+
+# AMA #19: Layered Scraping: How We Crawl and Chunk Thousands of Websites at Scale Without Getting Blocked with Kevin Kirchhoff of noord
+
+**Guests:** Kevin Kirchhoff (Managing Director, noord)  
+**Date:** 2026-12-14 · **Source:** [r/WebScrapingInsider thread](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/)  
+**Topics:** [Choosing & benchmarking proxy providers](../topics/proxy-providers-and-benchmarking.md), [Residential, ISP & mobile proxies](../topics/residential-and-mobile-proxies.md), [Akamai, DataDome, Kasada, Imperva & other anti-bots](../topics/anti-bot-systems.md), [TLS, HTTP/2 & browser fingerprinting](../topics/fingerprinting-tls-http2.md), [Stealth & headless browsers](../topics/stealth-and-headless-browsers.md), [AI agents, LLMs & AI-powered scraping](../topics/ai-agents-and-llms.md), [Scaling & infrastructure](../topics/scaling-and-infrastructure.md), [Scraping businesses, careers & the market](../topics/scraping-business-and-careers.md)
+
+> 📖 **Read the analysis:** [AMA Insights article on scrapeops.io](https://scrapeops.io/blog/layered-web-scraping-architecture/). This file is the cleaned source transcript.
+
+**Credit:** answers by Kevin Kirchhoff (noord), from **Web Scraping Insider AMA #19** on [r/WebScrapingInsider](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/). If you quote or reuse these answers, credit the guest by name and link to the AMA ([citation below](#how-to-cite)).
+
+Community members are anonymised as *Asker* (the person who asked) or *Community member*. Each expert answer links back to the original Reddit comment.
+
+## Questions
+
+1. [Are you validating against an expected shape per site before a page counts as good, or is it more of a length and element-count heuristic?](#q-19u3jknievm1t)
+2. [Does it use each available scraping API (waterfall scraping) until it succeds scraping the target url?](#q-19u3nr6bulen4)
+3. [So does your setup remember what a domain needed last time?](#q-19u58znry4sis)
+4. [Without asking for a recipe: which layer usually clears it, how many attempts and roughly how long per page?](#q-19u5l0wxbldnp)
+5. [Once you escalate a domain to a heavier layer, do you cache that routing decision for the rest of the crawl on that host, or does every…](#q-19u67xb1y8vhd)
+6. [Also, when a page that failed on one layer clears with a fresh IP, is the earlier failure usually the address or the browser fingerprint?](#q-19u6eehu094ki)
+7. [Ugh retries are where my test runs go to die... So how patient is your setup?](#q-19u7e6l7q3p0i)
+8. [Your Camoufox step changes the browser and the IP at the same time, so how do you know which one saved the page?](#q-19u7sxht1vyw5)
+9. [How much more does a page cost you if it goes all the way to the visible browser vs clearing first go?](#q-19u8wix4ym5ia)
+10. [What’s your vision on Google scraping after a turbulent 2026?](#q-19u92n6gq97c1)
+11. [How do you decide a page is done loading when every site is different?](#q-19u98ifsq0rxh)
+12. [If somebody was building this from scratch and could only set up two of your layers at the start, which two would you tell them to pick?](#q-19u99jxpnl1t1)
+13. [Can you tell before you crawl whether a site is going to be easy or hard?](#q-19u9bjvsfbjoj)
+14. [If I am understanding chunking right, and what handles each part, a library, your own rules or a model?](#q-19u9ej48hiwrl)
+15. [These are your clients' own sites, so do you ever just ask them to allowlist the crawler?](#q-19u94nt6q6cmd)
+16. [Zued runs each prompt 10 times and re-checks weekly, so when something moves, how do you decide whether it is a real change to tell a…](#q-19u9h9n8ex8ir)
+17. [For anyone who has not come across you yet, can you give us a quick intro: what noord and zued do, and where the crawling fits in?](#q-19u9ipayoomed)
+18. [Does the setup decide escalation per target or based on the failure rate per request?](#q-19u9je0p1o2g3)
+19. [Do you also log the case where the crawler gets nothing, not just less?](#q-19u9jn0kv7bz6)
+20. [How much of this is generic and how much is tuned per site?](#q-19u9lr041tyzl)
+21. [Out of every 1,000 pages, how many clear on the first CloakBrowser go, and how many need a later layer?](#q-19u9nuog2ukx0)
+22. [The design choice I keep poking at is that every page starts on a stealth browser behind residential proxies.](#q-19u70qzzi5en9)
+23. [One guest here a few weeks back said the public builds of CloakBrowser and Camoufox didnt hold up for them, and now CloakBrowser wants a…](#q-19u9kl9hn8l0g)
+
+---
+
+<a id="q-19u3jknievm1t"></a>
+## Are you validating against an expected shape per site before a page counts as good, or is it more of a length and element-count heuristic?
+
+**Asker:**
+
+The part I'd most like to hear about is how you detect soft blocks. A lot of escalation logic keys off status codes, but the nastier failures are 200s serving a challenge page or a stripped-down listing, and those slide straight into the chunks unless something catches them. Are you validating against an expected shape per site before a page counts as good, or is it more of a length and element-count heuristic?
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9nubarc86a/)
+
+Closer to your second option. No expected shape per site, that doesn't hold up when every client site is different. We stack a few checks:
+
+1. The status the browser really ended on. Some sites answer 200, then reload into a 403, and the crawler still reports 200. Before we caught that, 9 of 20 reads on our hardest test site were a refusal page saved as content.
+2. Known challenge signs, like Cloudflare's cf-mitigated header or a challenge script.
+3. Too little text, plus typical block phrases on short pages.
+4. The page against its own last week. After a big drop in words we read it a second time. If the two reads don't agree, we try again the same day, and the old version only stays if that never settles.
+
+Where we're still weak: a stripped-down listing on the very first crawl. Enough text, no challenge, nothing to compare with. If you have a good trick for that one, I'm all ears.
+
+---
+
+<a id="q-19u3nr6bulen4"></a>
+## Does it use each available scraping API (waterfall scraping) until it succeds scraping the target url?
+
+*Topics: Choosing & benchmarking proxy providers*
+
+**Asker:**
+
+Couldn't figure out how the Web Scraping aggregator works. Does it use each available scraping API (w**aterfall scraping**) until it succeds scraping the target url? I've tried to scrape a difficult page and it couldn't do it
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9nydi1w19f/)
+
+How the aggregator picks its APIs is one for u/ian_k93, that's his product.
+
+We built our own crawler, and the idea is pretty close to your waterfall: start with the cheap try, and if the page fails, the next layer takes over. Only that we don't go through different scraping APIs, we go through different IPs and browsers.
+
+We built it ourselves because we need the control. We want to know which layer read a page and why one failed, and we need every page the same way every week, as a visitor sees it and as an agent without JavaScript sees it. If you just need the content of a page, an API is a lot less work.
+
+What kind of page was it? Then I can tell you which layer I'd try.
+
+---
+
+<a id="q-19u58znry4sis"></a>
+## So does your setup remember what a domain needed last time?
+
+*Topics: Choosing & benchmarking proxy providers*
+
+**Asker:**
+
+Defences change without anyone announcing it, that much I can tell you from the other side of the logs. So does your setup remember what a domain needed last time? If a site needed the visible browser last week, where does it start this week?
+
+And what tells you something new went up over the weekend (Friday night, it is always Friday night), a drop in success rate, a new challenge type or chunk counts falling off?
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9nt17v9t9f/)
+
+Friday night, always haha
+
+It starts from the first layer again every week. We store which layer read each page, but as a record, the crawler doesn't act on it. Defences also get relaxed, and a first try costs only seconds.
+
+What tells us something changed:
+
+1. Pages moving to a later layer than last week.
+2. The reason a page failed. We separate refused, too little text, redirected, gone and unreachable.
+3. Text falling off. If a page suddenly loses a big part of its words, we read it a second time. If both reads agree, the client really cut the text and we take the new version. If they don't, it was a bad read and we try again.
+
+The third one catches the quiet cases. Number 1 I still look up by hand, there is no automatic alert on it.
+
+---
+
+<a id="q-19u5l0wxbldnp"></a>
+## Without asking for a recipe: which layer usually clears it, how many attempts and roughly how long per page?
+
+*Topics: Stealth & headless browsers*
+
+**Asker:**
+
+[mobile.de](http://mobile.de) gets named as one of the hard ones. without asking for a recipe: which layer usually clears it, how many attempts and roughly how long per page?
+
+a guest here had two US car listing sites that only came back on Firefox, so im curious if that matches what you see?
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9lkb0m59wg/)
+
+Matches what we see. [mobile.de](http://mobile.de) is our benchmark, we use it to check how good our crawler is. Camoufox clears it, and Camoufox is built on Firefox.
+
+It usually gets the page on the first attempt, our Chromium based first layer almost never does. The price is time: a page takes more than twice as long as a normal one.
+
+I wouldn't turn that into "Firefox beats Chromium" in general. On the other 8 sites in our test both worked, and Chromium was faster.
+
+**Asker:**
+
+Interesting thst it's not Firefox everywhere, just this and a couple of others.
+
+Matches what we see when an antibot quietly tunes on Firefox traffic first, then backports checks to Chromium.
+
+Have you ever diffed TLS + HTTP/2 from both layers on [mobile.de](http://mobile.de) to see where it's actually branching?
+
+Also what makes teh difference there in the end: the engine, the visible window or the pacing? pacing is the bit people skip.
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9n2u23821s/)
+
+No, we never diffed TLS and HTTP/2. So I can tell you which browser gets through there, but not at which check it splits.
+
+What we can say about your three:
+
+**Window:** not it. We ran the Chromium one with and without a visible window, and it got the page in 1 of 12 visits either way.
+
+**Engine:** the biggest difference we see. Same proxy provider, same hour, and Firefox gets through where Chromium doesn't. But we only tested one Firefox build, so it could also be how Camoufox builds its fingerprint and not Firefox itself.
+
+**Pacing:** you're right, it matters, but only once the browser is good enough. Camoufox often gets a 403 on the first request too. Wait a bit, reload in the same session, and the page was there in 12 of 13 cases. With Chromium, waiting didn't help at all.
+
+Have you diffed it yourself? Would love to know where it branches.
+
+---
+
+<a id="q-19u67xb1y8vhd"></a>
+## Once you escalate a domain to a heavier layer, do you cache that routing decision for the rest of the crawl on that host, or does every…
+
+**Asker:**
+
+Once you escalate a domain to a heavier layer, do you cache that routing decision for the rest of the crawl on that host, or does every single URL start from the bottom layer again
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9nf5tqbn1d/)
+
+Every URL starts at the bottom again. We save which layer read each page, but we don't route on it.
+
+In zued almost everything clears on the first layer, so a cache would save us a few seconds on very few pages. And it can go wrong in the expensive direction: one bad IP, and the whole domain runs on the heavy layer.
+
+The one thing we do remember within a crawl is hopeless hosts. If one page used up all its retries, the other pages of that host get far fewer.
+
+If most of your targets are hard ones, I would cache it, with an expiry.
+
+---
+
+<a id="q-19u6eehu094ki"></a>
+## Also, when a page that failed on one layer clears with a fresh IP, is the earlier failure usually the address or the browser fingerprint?
+
+*Topics: TLS, HTTP/2 & browser fingerprinting, Scaling & infrastructure*
+
+**Asker:**
+
+Curious what the cost split looks like across those four layers. The visible-browser retry is usually where the per-page price jumps, so the blended cost is mostly set by how often pages fall through to the last layer. Also, when a page that failed on one layer clears with a fresh IP, is the earlier failure usually the address or the browser fingerprint? That changes which layer should come first.
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9ne6wi6fs4/)
+
+You're right that the fall-through rate sets the blended cost. The thousands of websites are from my work at noord and before that, and I don't have a clean split per layer for those. For zued I do: almost every client page loads on the first layer, a few need a fresh IP, and the heavier layers hardly ever run. So the blended cost is basically the first layer, around a cent of proxy traffic per page.
+
+If a page clears with a fresh IP, it was the address or a short rate limit, since the browser is exactly the same. We see it inside one run too: one page loads, the next few fail, then ten load again. A fingerprint block would fail them all.
+
+On the really hard sites it flips and the browser decides. So fresh IP first because it's the cheapest try, then change the browser.
+
+---
+
+<a id="q-19u7e6l7q3p0i"></a>
+## Ugh retries are where my test runs go to die... So how patient is your setup?
+
+*Topics: Scaling & infrastructure*
+
+**Asker:**
+
+ugh retries are where my test runs go to die... so how patient is your setup? How much delay between attempts, max attempts, and when do you give up and mark a page dead?
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9n69jg9t2c/)
+
+I feel you. The trick for us was to stop treating all failures the same:
+
+* A 404 is dead right away, no retries.
+* Blocked: one quick try with a fresh IP, then a different browser, then a limited number of visits with a new IP and a few seconds between them. Waiting longer on the same setup rarely helped us, changing something did.
+* Just slow: one patient read with a lot more waiting time.
+
+If one page of a site used up all its retries, the other pages of that site get far fewer. That alone saves a lot of wasted time.
+
+Still nothing? We leave the site alone and come back later, first after minutes, then after hours. After that we stop and a human gets an alert.
+
+---
+
+<a id="q-19u7sxht1vyw5"></a>
+## Your Camoufox step changes the browser and the IP at the same time, so how do you know which one saved the page?
+
+*Topics: Stealth & headless browsers*
+
+**Asker:**
+
+hey u/kevin-ki , your Camoufox step changes the browser and the IP at the same time, so how do you know which one saved the page? have you ever tried another browser on the same IP that just failed?
+
+thanks boss
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9lt3gftpwg/)
+
+Good catch, from a single page we can't know. And no, we never ran the clean test with another browser on the exact IP that just failed.
+
+What we do have is a hard site we use to check how good our crawler is. There CloakBrowser got a new IP on every visit, up to 20 per page, and read 3 to 7 of 17 pages. Camoufox, same proxy provider, read 16 and 17 of 17. If the IP was the problem, 20 fresh ones should have fixed it. So on that site it's the browser.
+
+On normal client sites it's the other way around: same browser, new IP, page loads.
+
+Your test is a good one though, I'll put it on the list.
+
+**Asker:**
+
+nice, that hard-site harness is exactly the kind of calibration i was hoping you had hidden somewhere.
+
+on that example your numbers really do scream "browser", 3-7 /17 vs 16-17/17 with the same proxy is pretty unambiiguous.
+
+where it gets spicy is the normal sites where ip swap fixes it, because then you can start to estimate how much of the global fail rate is ip vs stack per target class.
+
+if you ever log it as (site, layer, browser, ip) -> success/fail, publish that histogram, it would save this sub so many arguments lol
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9nody5suox/)
+
+Haha, it probably would.
+
+We're halfway there. For every page we save which layer read it, and the reason if it failed. What's missing is every failed try in between. And whenever we change the browser, we change the IP too, so our data can't split the two yet.
+
+For the histogram I'd start with our hard test sites. Once we've run your test with the second browser on the same IP, I'm happy to share what came out.
+
+---
+
+<a id="q-19u8wix4ym5ia"></a>
+## How much more does a page cost you if it goes all the way to the visible browser vs clearing first go?
+
+**Asker:**
+
+Heyy..
+
+The money side is what i want… ngl.
+
+How much more does a page cost you if it goes all the way to the visible browser vs clearing first go? even a rough guide would be really interesting
+
+And do you block images and fonts to save proxy GB, or does that get you noticed?
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9n5gdhpaow/)
+
+Rough guide, from a test on 9 sites:
+
+* First go: about 1 cent of proxy traffic per page.
+* Camoufox: same proxy cost, but more than twice the time and a lot more memory, because every page gets its own browser.
+* Visible browser: about 3 times as long on a good day, 10 times on a bad one, and twice the proxy traffic per page that really came back.
+
+So the money is mostly in time and failed attempts. That is also why we kicked out the visible browser last week: it was the most expensive layer and read nothing the others didn't.
+
+Images and fonts: yes, blocking them gets you noticed. We tried it in very early tests and got blocked more often. I don't have the exact numbers from back then anymore, but a real browser that never fetches a single image just looks odd.
+
+So we load everything and only drop the images later, when we clean the text. At about 1 cent a page, saving those GB isn't worth losing the page.
+
+---
+
+<a id="q-19u92n6gq97c1"></a>
+## What’s your vision on Google scraping after a turbulent 2026?
+
+**Asker:**
+
+What’s your vision on Google scraping after a turbulent 2026?
+What’s your prediction for the scraping industry as a whole in 2027?
+What do you think will be the next hardest challenge?
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9laqhi2q8z/)
+
+**Google:** being blocked was the easy part. Since September, Google sends scrapers a normal-looking page with swapped results. So getting a page is no longer enough, you have to check if it's what a real user sees. I don't expect that to get easier. And I think Google will push AI Mode more and more as the default, so the classic result list will matter less anyway.
+
+**2027:** the AI engines close up too. Grok, Perplexity and Copilot all did it within 6 months this year, with tighter bot defenses or a login wall. If ChatGPT is next, a lot of people will have to move to the API.
+
+**Hardest challenge:** exactly that move. The API answer is not the answer a user sees. No shopping cards, no maps, no follow-up forms, and you decide yourself how many searches it runs. Guess differently than OpenAI does for its users, and you measure different answers than your customers get.
+
+I don't have a solution for this yet. What would you prefer for an engine you can't scrape: no data at all, or API data with its limits?
+
+---
+
+<a id="q-19u98ifsq0rxh"></a>
+## How do you decide a page is done loading when every site is different?
+
+**Asker:**
+
+So my little crawler keeps grabbing pages before half the stuff has shown up (very scientific fix so far: sleep 5 seconds).
+
+How do you decide a page is done loading when every site is different?
+
+Do you scroll, click open tabs and “load more”, or just take what is there after x seconds?
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9l6ef37lgh/)
+
+Haha, our first layer is not that far from your sleep 5. Page loaded, scroll down once, wait a short moment, take it.
+
+The difference is what comes after: we check if there is enough text. Only pages that come back too thin get the patient version, which waits for the network to go quiet and then for real text to show up.
+
+Don't make "network idle" a hard condition. A third of our test sites never went idle, so every attempt just sat there until the timeout.
+
+We scroll and click the cookie banner away. We don't click tabs or "load more". Tab content is often in the HTML already, "load more" content we miss.
+
+---
+
+<a id="q-19u99jxpnl1t1"></a>
+## If somebody was building this from scratch and could only set up two of your layers at the start, which two would you tell them to pick?
+
+*Topics: Stealth & headless browsers*
+
+**Asker:**
+
+sorry if this is a beginner one Kevin!! if somebody was building this from scratch and could only set up two of your layers at the start, which two would you tell them to pick? and is there one you added later that you wish you had from day one?
+
+idk i always think i need the whole thing before anything works haha
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9jdcb0cyu8/)
+
+Not a beginner question at all!
+
+1. A stealth browser behind residential proxies.
+2. The exact same thing again with a fresh IP.
+
+In a recent three week window in zued those two read every client page that actually existed. So no, you don't need the whole thing before anything works haha
+
+You need more once you hit a really hard site. We keep one as a test, and there the first two get almost nothing. So my third layer would be Camoufox, a different browser. It's the one that gets through there.
+
+What I wish I had from day one is boring: saving which layer read each page. That showed us that two other layers, one of them the visible browser, hadn't read a single client page in three weeks, so we deleted them last week. With Camoufox in the chain, our last test still got 25 of 25 pages, including hard sites that aren't our clients.
+
+---
+
+<a id="q-19u9bjvsfbjoj"></a>
+## Can you tell before you crawl whether a site is going to be easy or hard?
+
+*Topics: Akamai, DataDome, Kasada, Imperva & other anti-bots*
+
+**Asker:**
+
+every time we sign a new client the first thing my boss asks is how long until their site data is ready,and I never have a real answer.
+
+can you tell before you crawl whether a site is going to be easy or hard? and what do the hard ones have in common, a certain bot protection, a certain CMS, or something else? like country??
+
+TIA
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9jqlut9ug4/)
+
+Not reliably from the outside. I'd crawl 5 to 10 pages of different types first. That takes a minute or two and gives your boss a real answer.
+
+The name of the bot protection tells you less than you'd think. One client site on Akamai: 50 of 50 pages on the first try. One of the toughest sites we know is also on Akamai, and it refuses our first layer almost every time. We see the same with Cloudflare: for some clients we have access to the settings, and there are huge differences from one to the next. What matters is how strict the site has set it.
+
+Country: yes, that one matters. We know from clients that they block crawlers from outside their own country. So we use a proxy in the client's country, and the browser's language and timezone match it. It's all about the fingerprint: a German IP with an English browser on US time looks odd.
+
+CMS: no pattern I could back with data.
+
+How long it takes really depends on how you crawl. A plain HTTP crawl can get you thousands of pages in a minute, if the site lets you. With a full browser it's a matter of seconds per page, so a normal site is done in minutes. Hard pages take a few times longer, because they need more attempts.
+
+For zued we need the browser version. But for agency clients where the HTTP version is enough and we're allowlisted, we use an approach similar to OpenSpider (openspider.de). It's free and open source, so I recommend looking into that.
+
+**Asker:**
+
+Thank you, this gives me something concrete to tell him next kickoff instead of shrugging and hoping.
+
+If I block out 10-15 minutes for a 5-10 page probe, that's basically my "reality check" window,right?
+
+Do you log those first attempts per domain somewhere, or is it more ad-hoc for each new client?
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9o09y3z6n8/)
+
+Exactly, 10 to 15 minutes is plenty. Just mix the page types: homepage, category, product, blog post. And if a lot depends on it, run it again another day. We had a client site where almost every page failed on the first try, and a week later all of them went through.
+
+In zued it's logged automatically. For every page we save which layer read it, and if it failed, why. In the agency most crawls are one-off projects for a very specific task, so there's not much to log. But if we crawl different pages regularly, we log it there too.
+
+Even a simple sheet helps: domain, date, pages tried, pages that came back, what blocked you. After ten clients you have your own numbers for your boss.
+
+---
+
+<a id="q-19u9ej48hiwrl"></a>
+## If I am understanding chunking right, and what handles each part, a library, your own rules or a model?
+
+*Topics: AI agents, LLMs & AI-powered scraping*
+
+**Asker:**
+
+Thank you kevin-ki for joining. I like what you are doing with zued.
+
+So we feed our help articles into a support bot, and cookie banners and menu text kept ending up in its answers.
+
+What do you strip out before chunking.. if I am understanding chunking right, and what handles each part, a library, your own rules or a model? And has your cleaner ever thrown away the actual important bit? that happened to us once, pretty annoying, right?
+
+So, basically the cleaning steps before chunking, the tool behind each, and real content the cleaner has wrongly removed.
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9j5qfq4u3l/)
+
+Thank you! And yes, you understand chunking right.
+
+We clean before chunking, in two steps:
+
+1. Our own rules, with BeautifulSoup, drop scripts, styles, nav, footer, menus and sidebars, plus anything with cookie, consent or gdpr in its class or id.
+2. Crawl4AI turns what's left into Markdown.
+
+No model in there, because in zued we need the exact document. If a model rewrites one sentence, we'd compare the AI answers with text that isn't on the client's page, and report changes that never happened.
+
+**For your support bot** it can make sense to clean with a model. You need clean answers, and nobody checks if every word matches the original page. I'd let it decide which blocks to drop and keep the rest of the text untouched, so it can't invent anything in your help articles. And keep the raw HTML, then you can fix a bad cleaning without crawling again.
+
+Back to zued: after the cleaning we chunk by tokens. From our own research we know that ChatGPT reads pages in passages too, and published tests show Gemini goes even smaller and picks single sentences. So zued wants to look at a page in a similar way. That lets us match a prompt to the right chunk and compare the client's text with the AI answer to that same prompt. For a support bot you don't need to copy that part.
+
+And yes, it has thrown away the important bit. We dropped the whole header element, and 10 of 390 pages had their H1 in there. An "overlay removal" option also once ate about 99% of the text on some pages.
+
+For your bot: check if your cookie rule is case sensitive. Ours was, missed Cookiebot, and a 2,350 word cookie declaration ended up in the content.
+
+---
+
+<a id="q-19u94nt6q6cmd"></a>
+## These are your clients' own sites, so do you ever just ask them to allowlist the crawler?
+
+*Topics: Scraping businesses, careers & the market*
+
+**Asker:**
+
+These are your clients' own sites, so do you ever just ask them to allowlist the crawler?
+Is that a realistic ask, or does it die somewhere between marketing and whoever runs the hosting?
+Not sure if that makes sense, but it seems like the cheapest layer of all.
+
+**Asker:**
+
+Have you found a client blocking AI crawlers without knowing it?
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9j7wb6xaw5/)
+
+Yes. In most cases it's not the whole crawler though. We find that they block elements that should be accessible.
+
+Whether they also block crawlers they shouldn't is part of a log file analysis. There you see which AI crawlers really came by and what answer they got.
+
+For a quick first hint, zued requests the same page as a normal browser and as the AI crawlers. On one site the browser got through and all 10 AI crawlers were blocked. But big CDNs verify the real GPTBot by its IP, so the logs are the proof.
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9j78qwwnl0/)
+
+Makes total sense. Allowlisting is the cheapest layer of all, and if you can get it, you should do it.
+
+In the agency we do this with bigger clients. Some of them already have an allowlist for specific user agents, then we just use that. Or they allowlist our server IP.
+
+But you guessed right where it dies. From agency work we know it can be hard to get through IT. So we decided not to require it for zued. Clients should see results directly, without waiting for a ticket in somebody else's queue.
+
+---
+
+<a id="q-19u9h9n8ex8ir"></a>
+## Zued runs each prompt 10 times and re-checks weekly, so when something moves, how do you decide whether it is a real change to tell a…
+
+*Topics: AI agents, LLMs & AI-powered scraping*
+
+**Asker:**
+
+I mean, the search engines/LLMs  can answer differently on Tuesday than they did on Monday. zued runs each prompt 10 times and re-checks weekly, so when something moves, how do you decide whether it is a real change to tell a client about or just noise?
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9ligqmmvkw/)
+
+That's why we ask 10 times. One answer tells you nothing, 10 give you a number you can rely on.
+
+What changes between the runs is mostly which brands get mentioned and which pages get cited. So that's what we count over all 10. The angle of the answer stays pretty much the same. That's why we only compare the client's page with one random answer out of the 10.
+
+How much of a move is noise? We tested that with ChatGPT in October: 60 prompts, two rounds of 10 runs on the same day. In 92% of cases a brand's count moved by 2 or less out of 10. 4 or more only happened in about 3%. So going from 4 of 10 to 5 of 10 is nothing, going from 1 to 8 is real.
+
+In zued every rate gets a confidence range. If last week's number is still inside it, we don't show it as a change. And before I'd tell a client it's a trend, I want to see it hold for more than one week.
+
+---
+
+<a id="q-19u9ipayoomed"></a>
+## For anyone who has not come across you yet, can you give us a quick intro: what noord and zued do, and where the crawling fits in?
+
+*Topics: Stealth & headless browsers*
+
+**Ian Kerins (ScrapeOps, host)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9ipayoomed/)
+
+Hey Kevin, welcome to r/WebScrapingInsider! Great to have you here.
+
+For anyone who has not come across you yet, can you give us a quick intro: what noord and zued do, and where the crawling fits in?
+
+You mention chunking a lot, and plenty of people here will not have met the term. Can you explain to our community what chunking is in web scraping, and why a crawl needs it?
+
+I know you have already told me before but to set the scene, could you walk us through one URL, from the moment it joins the queue to the chunks you end up with. Which parts run for every page, and which only kick in when something fails?
+
+Ian
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9j0bzyf5gi/)
+
+Hey Ian, thanks for having me!
+
+noord is an agency for answer engine optimization: we help B2B and e-commerce brands show up in the answers of ChatGPT, Gemini and co. zued is the tool we built for it. Every week it asks the AI engines the questions a brand's customers ask, and compares the answers with the brand's own pages. For that we need the pages exactly as they are, so everything starts with the crawl.
+
+**Chunking** means cutting a page into smaller passages, so each one covers one thing.
+
+We do it because the AI engines do it. When ChatGPT searches the web, it cuts the pages it finds into passages and scores each one against the question. The best passage decides how well the whole page scores.
+
+So we cut our clients' pages in a similar way. Then we can take a question, find the passage that should answer it, and check how well it holds up against what the AI engines really answer. If somebody asks about the price, we look at the pricing passage and leave the other 3,000 words out.
+
+**One URL, start to end. This runs for every page:**
+
+1. A stealth browser (CloakBrowser) opens it through a residential IP in the site's country, closes the cookie banner, scrolls down and waits a moment.
+2. We check if we really got the page, or a block page, or half of it.
+3. We clean it (menu, footer and cookie texts go out), turn it into Markdown and cut it into chunks.
+4. Each chunk gets matched with the questions it could answer.
+
+This only runs when step 2 says no:
+
+1. Same browser, fresh IP.
+2. Camoufox, a different browser with its own IP, if the site refused us.
+3. CloakBrowser again, with a new IP on every visit.
+4. For pages that are just slow: one patient read with a lot more waiting time, then Camoufox again.
+5. Still nothing: we leave the site alone and try again later.
+
+Small update to the intro post: the visible browser at the end is gone since last week. It didn't read anything the other layers couldn't.
+
+Most pages never see the second list. In zued's last measured three weeks, 97% were done after the first try.
+
+---
+
+<a id="q-19u9je0p1o2g3"></a>
+## Does the setup decide escalation per target or based on the failure rate per request?
+
+*Topics: Scaling & infrastructure, Stealth & headless browsers, Residential, ISP & mobile proxies*
+
+**Asker:**
+
+From r/ProxyEngineering/ :
+
+1. Before any of the proxy layers get involved, I’d want to know how much of the crawl is discovery versus fetching. On a few sites I’ve worked with, most of the blocked requests came from link-walking nav menus when the sitemap already listed the same URLs in one request. Checking sitemap coverage and robots.txt crawl-delay before escalating can cut how many requests a block-prone site ever sees.
+
+**Asker:**
+
+2. The word that stands out to me in the title is “layered.” In my experience the layers that matter are usually proxy tier escalation (datacenter first, residential only for hosts that block it, mobile for the stubborn ones) and per-domain backoff, more than the chunking itself. Curious whether the setup decides escalation per target or based on the failure rate per request.
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9kf13c47l1/)
+
+Neither, it's per page. Each URL starts on the first layer and only moves up if its own read failed. There is no failure rate that moves a whole domain. The one thing we do per host: if a page used up all its retries, the other pages of that host get fewer.
+
+Some sites let the first pages through and block you later. We don't pin those to a heavier layer either, because the block can be gone by the next crawl. One client site refused our first layer on 16 of 17 pages. A fresh IP got all 16, and a week later all 17 went through on the first try. For a crawl with thousands of pages I'd switch to the layer that works in the middle of the crawl, and start at the bottom again next time.
+
+We also escalate the other way around from you. The proxy stays residential from the start, and what changes is the IP first and then the browser. At our volume that's about 1 cent per page, so a datacenter tier wouldn't save much. With a lot more pages I'd look at your order again.
+
+**Asker:**
+
+3. how do you handle state and session persistence when escalating between different browser engines? seems like switching fingerprints mid-session on the same target would trigger more behavioural flags than just rotating the IP.
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9kfg1ypzs4/)
+
+We don't carry anything over. When a page moves up a layer, it starts as a completely new visitor: new browser, no cookies, new IP. So the site never sees one session that suddenly changes its fingerprint.
+
+Within a visit on the harder layers it's the opposite, there the IP and the browser stay the same until the page is read. Some sites refuse the first request of a new session and let the same session in on a reload, so switching too early would cost you the page.
+
+**Asker:**
+
+4. How do you decide a page “failed”? Hard blocks are easy but what about the 200s that come back with a stripped page of half the content missing? What about those?
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9kv88yhl5t/)
+
+A page failed when we can't trust the text, no matter what the status code says.
+
+For half pages we compare with last week. If the word count suddenly jumps or drops a lot, we load the page again. Same result twice: the page really changed. Two different results: one of them is broken, so we keep last week's version and try again later.
+
+And the shorter one isn't always the broken one. One client page went back and forth between 2,800 and 5,000 words, week after week. The long version was wrong, a cookie text had slipped into the content.
+
+The weak spot is the first crawl, because there is no last week yet. We're building one more check for that right now. A model reads every page anyway to understand what it's about, so it will also tell us if this is the real page or just an error or "please wait" page. A half page that looks normal can still slip through.
+
+**Asker:**
+
+5. The chunking half of the title is the part I’d want more detail on. When I did something similar for a docs-site index, splitting by fixed token windows meant one small upstream edit shifted every chunk after it, so the re-crawl diff looked like a full rewrite and we re-embedded far more than we needed. Splitting on heading boundaries and checking Last-Modified or ETag before refetching cut our refresh volume a lot, and that saved more requests than any proxy tuning did.
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9kvxpcqjxd/)
+
+Same lesson here. We split at the headings, and tokens are only the upper limit for long sections. So a small edit stays in its own section.
+
+Before we chunk anything, we compare the cleaned text of the page with last week's. Nothing changed means no new chunks and no new embeddings. If something changed, we redo that one page.
+
+We compare the cleaned text because the raw HTML changes on every request. Last-Modified and ETag we don't use: we want to see the rendered page every week anyway, also to know if it still loads. For a docs index I'd do it exactly like you.
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9k826ts6zo/)
+
+In zued it's all fetching. The client picks the pages that matter, so we start with a fixed list of URLs and don't walk any links. That keeps it at a small number of requests per site and week.
+
+In our day to day work we have fewer and fewer discovery crawls to do in general. When we do a full site crawl, I'm with you: sitemap first, and only walk links to find what the sitemap is missing. In the agency we do those with plain HTTP requests where the client has allowlisted us. No browser, no proxy layers, just fast. OpenSpider (openspider.de) works in a similar way: it takes a sitemap or a URL list, or walks the links, and only renders JavaScript if you turn that on.
+
+---
+
+<a id="q-19u9jn0kv7bz6"></a>
+## Do you also log the case where the crawler gets nothing, not just less?
+
+**Asker:**
+
+From LinkedIn - Vladimir Fedorov - Co-founder & CTO @ ShelfSignal
+
+Two views is the right check. When we ran ours on our own site, the problem wasn’t JavaScript: in one run an assistant couldn’t open the site at all, then described companies with similar names.
+
+Do you also log the case where the crawler gets nothing, not just less?
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9lqv9xwrc0/)
+
+Yes, and we treat it as its own case. If we get nothing, we save the reason: refused, gone, redirected, too little text or not reachable. "The site said no" and "our proxy failed" are two different things, otherwise you'd send the client looking for a problem they don't have.
+
+We also request the page as the AI crawlers, next to a normal browser. If the browser gets in and they don't, the client sees that.
+
+Your example with the similar names is a good one. From the outside it looks like a content problem, and the real reason is that nobody could open the page.
+
+---
+
+<a id="q-19u9lr041tyzl"></a>
+## How much of this is generic and how much is tuned per site?
+
+**Asker:**
+
+How much of this is generic and how much is tuned per site?
+
+With thousands of different sites I assume some need their own rules? Roughly how many?
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9n3uluzl2c/)
+
+In zued: zero. There's not a single rule in the crawler for one specific site. Every site goes through the same layers, and the only things that change are the country and the language.
+
+What we do have is rules for tools that thousands of sites share, like the big cookie banners. Handle one of them once and it works everywhere.
+
+When a site fails, I don't want to write a fix for that site. I want to know what's missing in the chain, because the next site will have the same problem. That's how Camoufox got in: one really tough site, and now every site can use it.
+
+In the agency it's different. Those are mostly one-off projects with a very specific task, so there we do write things just for that one site
+
+---
+
+<a id="q-19u9nuog2ukx0"></a>
+## Out of every 1,000 pages, how many clear on the first CloakBrowser go, and how many need a later layer?
+
+*Topics: Stealth & headless browsers*
+
+**Asker:**
+
+hi u/kevin-ki, heres thing I keep wondering after your 97% on the first try: out of every 1,000 pages, how many clear on the first CloakBrowser go, and how many only get through on 1) the fresh IP, 2. Camoufox, 3) the second CloakBrowser turn, or the last patient retries? And how many never make it at all.
+
+Even a rough split would help, because each layer is cost line somebody has to justify in a report.
+
+Then my usual hobby question, I ask this every time. I saw cloakbrowser, camoufox, crawl4aI, Beautifulsoup and Openspider in your earlier answers , and Rust browsers like Obscura keep showing up in 2026 repo lists, so just curious what sits next to them. **What small tools or hacks quietly became part of your daily workflow lately?**
+
+1. a repo or extension, 2. a debugging trick, or - a bookmarklet, anything really, doesnt have to be scraping. Did any of it make a difference in the numbers, like faster debugging or fewer failed pages?
+
+Thankyou r/WebScrapingInsider for organising this AMA.
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9o43b0gx28/)
+
+**The split:** for client pages it's almost all first layer. Nearly everything that's left only needs a fresh IP. Camoufox and the layers after it hardly ever run there, they are for the really hard sites. And what never makes it is mostly pages that don't exist anymore.
+
+For the report that's actually good news: a layer that doesn't run costs nothing. You only pay for the heavy ones on the pages that need them.
+
+**Obscura:** we tested it in November. It ignored the proxy we set per page and went out with our server's IP, without any error. We need every crawl to come from the client's country, so it was out. That was version 0.2.6, maybe it's fixed by now.
+
+**Debugging trick:** exactly because of that, check which IP you really come out of and which browser really opened the page. Both can go wrong without any error message.
+
+**Daily workflow:** Claude Code in Orca, so several agents can work in parallel, each in its own copy of the code. And Beads, a small issue tracker the agents read and write themselves, so they don't do the same work twice. I don't have a number for it, but I wouldn't want to go back.
+
+---
+
+<a id="q-19u70qzzi5en9"></a>
+## The design choice I keep poking at is that every page starts on a stealth browser behind residential proxies.
+
+*Topics: Stealth & headless browsers*
+
+**Asker:**
+
+The design choice I keep poking at is that every page starts on a stealth browser behind residential proxies. And that is a pricey first move.... well, maybe not at your volume.
+
+**Asker:**
+
+Why not try plain HTTP first and climb from there?
+
+And if page volume went up tenfold, would the first layer still look the same? I can think of reasons (rendered text for the chunks, one code path) but I would like yours, ranked.
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9n8ixzwb4x/)
+
+Fair poke! If you only want the content, plain HTTP is fine in most cases, and it's definitely faster and cheaper. We use it ourselves for scraping jobs in the agency.
+
+zued needs something else. Ranked:
+
+1. We want three versions of every page: what a real visitor sees, what an agent without JavaScript sees, and what a browser agent sees. One browser read gives us all three. HTTP only gives us the second.
+2. It runs automatically, every week, with nobody watching. So it has to be bulletproof. On 9 tougher test sites, plain HTTP from our server was refused by 8.
+3. One path keeps the weeks comparable. If the method changes, the text changes, and it looks like the client edited the page.
+
+Ten times the volume: still a browser first. I'd test dropping the proxy for easy sites before I'd drop the browser.
+
+---
+
+<a id="q-19u9kl9hn8l0g"></a>
+## One guest here a few weeks back said the public builds of CloakBrowser and Camoufox didnt hold up for them, and now CloakBrowser wants a…
+
+*Topics: Stealth & headless browsers*
+
+**Asker:**
+
+ok this one is killing me!!! one guest here a few weeks back said the public builds of CloakBrowser and Camoufox didnt hold up for them, and now CloakBrowser wants a license key AND Camoufox just got renamed Camoucat??
+
+do you run free or paid builds, how do you pin versions, and what did the last upgrade break? pls tell me its manageable
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9l52my4tb7/)
+
+Haha, it's manageable, I promise.
+
+**Builds:** CloakBrowser paid, Camoufox the free open source one. For our sites both hold up.
+
+**Pins:** exact versions, never "latest". Camoufox gets its own Python environment, because it needs a different Playwright version. Installed next to our other browser, it broke that one. The rename to Camoucat doesn't change anything for us today. We stay on our pinned version and switch once we've tested the new package.
+
+**What broke:** exactly that license key. An automatic update put the new CloakBrowser version on our staging server overnight, and staging had no key. The nasty part: nothing crashed. The crawler quietly fell back to a normal browser, and our test still passed. Production never got that version.
+
+So now the test also checks which browser really opened the page. That's the one thing I'd copy.
+
+**Asker:**
+
+yesss ok but which of the two needed more babysitting this year, and why??
+
+**Kevin Kirchhoff (noord)** · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9lphj6pbad/)
+
+CloakBrowser, clearly. But it's not really a fair fight: it opens every single page, so every little problem shows up there first. And Camoufox only joined in November.
+
+With CloakBrowser most of it wasn't even about the websites. It was everything around it: license, updates, two crawlers unpacking the same new version at the same time and one deleting it while the other was starting it.
+
+Camoufox needed its babysitting in the first two days. We shared one browser between several pages, and a really tough site kept giving us its waiting page. Since every page gets its own browser, it's been pretty quiet.
+
+---
+
+## Questions without an expert answer
+
+Asked during the AMA but not answered by a guest. Useful for future AMAs and content.
+
+- View in your timezone: [This Thursday, December 17, at 4:00 PM CET][1] [1]: · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u2gl822l201/)
+- Looking forward to this one. · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u2k9x45ftd0/)
+- Avengers premiere today / attend AMA? · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u99x3mfbof7/)
+- What is actually different the second time, new IP, new fingerprint seed, headed, longer waits, or just time passing? · [source](https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/comment/19u9o2nk0g6zo/)
+
+---
+
+## How to cite
+
+Credit the guest by name and the source AMA, with a link:
+
+```text
+Kevin Kirchhoff (noord), Web Scraping Insider AMA #19: "Layered Scraping: How We Crawl and Chunk Thousands of Websites at Scale Without Getting Blocked with Kevin Kirchhoff of noord" (r/WebScrapingInsider, 2026-12-14). https://www.reddit.com/r/WebScrapingInsider/comments/1yjyan4/
 ```
 
 To cite a single answer, use the `credit` field for that question in [`data/qa.jsonl`](../data/qa.jsonl), which links the exact Reddit comment thread.
